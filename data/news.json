@@ -1,5 +1,20 @@
 [
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "UNCTAD sees maritime trade stalling as container volumes grow",
+    "title_ja": "UNCTAD、26年の海上貿易は横ばい・コンテナ貿易は3.3%増と予測",
+    "source": "Container News",
+    "url": "https://container-news.com/unctad-sees-maritime-trade-stalling-as-container-volumes-grow/",
+    "published_at": "2026-11-29",
+    "summary_ja": [
+      "UNCTAD は2026年の世界の海上貿易量が前年比ゼロ成長にとどまる一方、コンテナ貿易は3.3%増と全体を上回る伸びを維持すると予測した。",
+      "海上貿易量は2025年に123億トン（前年比1.9%増、2024年は3.9%増）で、2027年には3.2%の回復が見込まれている。",
+      "荷量が横ばいでもトンマイルベースの輸送需要は1.5%増と予想され、主要航路の迂回による航海距離の長期化が燃料費上昇・輸送日数の伸び・港湾混雑の悪化を招いている。"
+    ],
+    "collected_at": "2026-11-29T13:22:09-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "House members introduce bill to ban use of remote-control locomotives outside of yards",
@@ -613,6 +628,21 @@
       "鉄道側ではインターモーダルの積載コンテナ数が前年同週比約9%増と5年来の高水準にあり、トラック契約運賃を約29.6%下回るインターモーダル運賃の価格差（前年のほぼ2倍）がモーダルシフトを促している。"
     ],
     "collected_at": "2026-11-29T06:25:59-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "France awards night-train locomotive lease and opts to rebuild Corail coaches",
+    "title_ja": "仏政府、夜行列車向けに機関車27両をリース調達へ",
+    "source": "International Railway Journal",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWNiZ2lSLVdjWVBKV0hkN0IwMUQ0LWNiSkdKbGlSc2RpekNLdUtVb19VTE9RU2t4SWlSRG1lRHdiRDZTcXEzSi10V0V0NTFVZU1EVzB2RThuekxEMlpYRTZlMFlDNnBBQl9zUjJvSU1oNUtuTjZnSGZMOUFncE9VMVZDVGt1UlAwbE5wb205cF9YUDBjLUc1eWNXTGYyajNjSmtxdmdaTlN4NzNlRm9JUXF3?oc=5",
+    "published_at": "2026-11-24",
+    "summary_ja": [
+      "フランス政府は夜行列車の車両更新策として、新造機関車27両をリースで調達し、客車は新造せず SNCF 保有の Corail 客車約180両を改修する方針を決めた。",
+      "2025年2月に開始された約11億ユーロ規模の入札では、民間が車両を発注・保有して国にリースする枠組みが想定されていた。",
+      "新造客車のリース案が見送られたため、欧州の機関車リース市場には新規需要が生じる一方、夜行用客車の更新は旧型車の改修にとどまる見通し。"
+    ],
+    "collected_at": "2026-11-29T13:22:09-08:00"
   },
   {
     "category": "alt_investment",
@@ -1348,6 +1378,21 @@
       "2020年2月の事前倒産手続開始から5年を経ており、欧州委員会が5億7,000万ユーロ超の違法な国家補助を認定した経緯があるほか、国の債権回収率は2%にとどまるとされ、事業は後継会社 Carpatica Feroviar へ移される計画となっている。"
     ],
     "collected_at": "2026-11-29T06:25:59-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Canadian Update: CPKC, CN, Ontario Northland",
+    "title_ja": "CPKC・CN、Tier 4 機関車の新規導入と改造を継続",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/freight/canadian-update-cpkc-cn-ontario-northland/",
+    "published_at": "2026-11-19",
+    "summary_ja": [
+      "CPKC は Progress Rail 製 SD70ACe-T4 の1号機を10月31日に運用開始し、65両の発注のうち30両を年内に受領する見込みとされる。",
+      "CPKC は Wabtec の Evolution Series ET44AC（Tier 4）170両の納入を6月に完了しており、今回の SD70ACe-T4 導入が次の機関車増備となる。",
+      "CN は直流機を交流機に改造する EMD SD70ACC の製造を継続しており、当初50両だった発注枠を拡大している。"
+    ],
+    "collected_at": "2026-11-29T13:22:09-08:00"
   },
   {
     "category": "rail_industry",
