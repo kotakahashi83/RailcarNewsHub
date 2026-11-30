@@ -1,5 +1,50 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "BNSF CEO says shippers want competition, not a megamerger",
+    "title_ja": "BNSF CEO、荷主の多数はUP-NS合併に反対と指摘",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/class-i/bnsf-ceo-says-shippers-want-competition-not-a-megamerger/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "BNSFのKatie Farmer CEOが11月20日のRailTrendsで、荷主の多数はUP-NSの合併に反対だが報復を恐れて声を上げられない状態にあると述べた。",
+      "UPとNSが申請書で示した支持顧客500社超は「現在動いている貨物の約6%にすぎない」と指摘し、180人超の連邦議員が懸念や反対を表明しているとした。",
+      "過去のClass I合併は顧客の要望・政策的要請・経営危機のいずれかが背景にあったが現在はどれも存在しないとして、運賃上昇と競争低下への懸念を強調した。"
+    ],
+    "collected_at": "2026-11-30T13:22:36-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Three million teu of box ship capacity unavailable to shippers last month",
+    "title_ja": "10月は約300万TEUの船腹が遅延で実質的に利用不能",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "Sea-Intelligenceの分析によると、10月はコンテナ船の遅延により約300万TEU相当の船腹が荷主にとって実質的に利用できない状態だった。",
+      "遅延は実効船腹の前年比増加率を3.6ポイント押し下げ、船隊と輸送量がともに年間約5%増える中で実効供給の伸びは1〜1.5%程度にとどまった。",
+      "需要の伸びが5%超と供給を上回るなかで定時性の悪化が需給逼迫を覆い隠しており、機材の回転悪化を通じてコンテナ需給にも引き締め圧力がかかりやすい。"
+    ],
+    "collected_at": "2026-11-30T13:22:36-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Will Dutch logistics secure €12 million in support for rail freight?",
+    "title_ja": "オランダ、鉄道貨物向け1,200万ユーロ支援を12月8日採決",
+    "source": "RailFreight.com",
+    "url": "https://www.railfreight.com/railfreight/2026/11/30/spoorgoederensector-kijkt-reikhalzend-uit-naar-8-december/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "オランダ議会が12月8日に、鉄道貨物向けの一時的な1,200万ユーロの支援措置を採決する見通しとなった。",
+      "可決されればProRailは留置・入換にかかる料金を直ちに2022年の水準まで引き下げられるとされる。",
+      "Port of Rotterdam、DB Cargo Nederland、RailGoodなど主要物流事業者が支持を表明し、2027年以降も料金引き下げを継続するよう求めている（ProRailは2027年からの線路使用料引き上げを公表済み）。"
+    ],
+    "collected_at": "2026-11-30T13:22:36-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "UNCTAD sees maritime trade stalling as container volumes grow",
@@ -373,6 +418,21 @@
       "すでにMSC、Ocean Network Express（ONE）、OOCLが運航する大型船を扱っており、タイ発着の基幹航路でのコンテナ機材の回転改善につながる可能性がある。"
     ],
     "collected_at": "2026-11-30T06:25:39-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "regulatory",
+    "title": "Rail groups urge 40-tonne cap on conventional cross-border trucks in EU",
+    "title_ja": "欧州鉄道6団体、越境トラックの40トン上限維持を要求",
+    "source": "Railway Supply",
+    "url": "https://www.railway.supply/rail-groups-urge-40-tonne-cap-on-conventional-cross-border-trucks-in-eu/",
+    "published_at": "2026-11-26",
+    "summary_ja": [
+      "CER・ERFA・UNIFE・UIP・UIRR・AERRLの6団体が11月26日にブリュッセルで共同声明を出し、道路単独の越境輸送では従来型トラックの重量上限を40トンに据え置くよう求めた。",
+      "2024年のd-fine調査を引用し、44トン車の越境利用が広がれば鉄道貨物の最大21%、複合輸送の16%が道路に流出しうると主張している。",
+      "複合輸送の端末輸送やゼロエミッション車への例外は容認する一方、重量・寸法指令の改正を複合輸送指令の見直しと整合させるよう要求しており、三者協議では未決着とされる。"
+    ],
+    "collected_at": "2026-11-30T13:22:36-08:00"
   },
   {
     "category": "rail_industry",
