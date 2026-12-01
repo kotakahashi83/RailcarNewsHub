@@ -1,5 +1,20 @@
 [
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Container freight rates diverge as Chinese indexes rebound and Transpacific weakness persists",
+    "title_ja": "中国発の運賃指標が反発、Drewry WCIは5週連続下落",
+    "source": "Container News",
+    "url": "https://container-news.com/container-freight-rates-diverge-as-chinese-indexes-rebound-and-transpacific-weakness-persists/",
+    "published_at": "2026-12-01",
+    "summary_ja": [
+      "11月27日時点のSCFIは前回の3,503.78から1.88%上昇して3,569.54ポイント、NCFIは6.07%上昇の2,491.33ポイントと、中国発の運賃指標が反発した。",
+      "一方でDrewryのWorld Container Index（WCI）は3%下落して40フィート当たり4,032ドルと5週連続の下落、Freightos Baltic Index（FBX）も3%安の3,395.20ドルとなった。",
+      "NYSHEXのNYFIは米国東西両岸でさらに下落し、太平洋航路の弱さが続いており、航路ごとの明暗が空コンテナの回転や機材配置の地域差につながりやすい局面となっている。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "BNSF CEO says shippers want competition, not a megamerger",
@@ -43,6 +58,81 @@
       "Port of Rotterdam、DB Cargo Nederland、RailGoodなど主要物流事業者が支持を表明し、2027年以降も料金引き下げを継続するよう求めている（ProRailは2027年からの線路使用料引き上げを公表済み）。"
     ],
     "collected_at": "2026-11-30T13:22:36-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "Trinity Industries, Inc. to Present at the 2026 Goldman Sachs Industrials and Materials Conference",
+    "title_ja": "Trinity、CFOが12月3日のGoldman Sachs産業会議で講演",
+    "source": "Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRllHcTRhQjZUVVVEdUk0cmdvak1qT09OZnJ5NF95cTR6elRnd1FBTXp3eHYtWVpzTUNwejJSckJDVlNDWlY4eHpQa0JJVFkyY0x1QXRRR2VRdTdjcHk2ekpaeklqOW5PT0pVcWRPLWh1YUFxeG13MVhkR0FTLXkxZ2l0bWdiaTlLT2Y2NWlHNUdnNGxKOER0dWQtRGVnekNrcC1zTnhZWjdJZjJQUVFydDBLbjlXT0w5b3hnOEM2S0lvSHR6MzZ1RVNRV0xlc3BoemxlWS1FcWRPamdGZVVFa0FmOWR6WkpYUnJFMENOZTkyS1JNWlNOUDFsSQ?oc=5",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "Trinity IndustriesはCFOのEric Marchetto氏が2026年12月3日にニューヨークで開かれる2026 Goldman Sachs Industrials and Materials Conferenceで講演すると発表した。",
+      "講演は米国東部時間午後3時30分開始で同社IRページでライブ配信され、録音は90日間アーカイブされる予定。",
+      "同社は直近3Qに貨車受注残16億ドル（前年同期18億ドル）、リース稼働率97%を示し2026年を業界納入の底と位置付けており、リース料率と2027年の納入回復見通しが論点となる。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "STB Rejects AAR Proposal",
+    "title_ja": "STB、AARの規則制定手続き見直し要求を却下",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/regulatory/stb-rejects-aar-proposal/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "STBは、規則制定手続きの大半で追加のデータ要件と費用便益分析の実施を義務付けるようAAR（全米鉄道協会）が求めていた請願を却下した。",
+      "AARの請願は2019年に提出されたもので、7年近く係属した末の判断となった。",
+      "認められれば新規則の導入ハードルが上がるところで、却下によりSTBは従来の手続きのまま貨車の取扱いや運賃関連ルールの検討を進められる。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "UP-NS Merger Proceeding Advances",
+    "title_ja": "UP・NS、対抗申請4社に追加情報の提出を要求",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/regulatory/up-ns-merger-proceeding-advances/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "Union PacificとNorfolk Southernは、対抗申請（responsive application）を提出したCFE・CUOH・IORY・TPWの4社に「significant」案件に必要な情報を補完させ、4件を一括して審査するようSTBに求めた。",
+      "STBの11月18日決定は、対抗申請の完全性に関する意見提出期限を11月27日正午（米東部時間）、反論期限を12月1日正午と定め、遅れて提出された4件の対抗申請予告も受理した。",
+      "対抗申請は統合の認可条件を左右する手続きであり、私有貨車の取扱いや荷主の輸送経路にも影響しうる論点となる。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Georgia Ports Authority endorses UP-NS merger",
+    "title_ja": "港湾機関の対応が分裂、Virginia・AlabamaはUP・NS統合に反対",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/georgia-ports-authority-endorses-up-ns-merger/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "Georgia Ports AuthorityのGriff Lynch CEOらはUP・NS統合への支持を表明し、支持書簡はUnion Pacificの11月20日付提出書類に添付された。",
+      "直近の提出書類では他の3つの港湾機関が反対または認可条件の付与を求めており、うちVirginia Port AuthorityとAlabama Port Authorityは明確に反対の立場を示した。",
+      "同局はSavannah・Brunswickの深水港と3つの内陸港を運営し、NSは両深水港（1港は短距離鉄道経由）とGainesville内陸港に乗り入れているため、東岸ゲートウェイの集貨競争が争点となっている。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Cambridge Associates to buy majority stake in German infrastructure manager",
+    "title_ja": "Cambridge Associates、独Palladioの過半数株式を取得へ",
+    "source": "Alternatives Watch",
+    "url": "https://www.alternativeswatch.com/2026/11/30/cambridge-associates-palladio-partners-majority-stake/",
+    "published_at": "2026-11-30",
+    "summary_ja": [
+      "Cambridge Associatesは、フランクフルトを拠点に運用資産110億ユーロ超を抱えるPalladio Partnersの過半数株式を取得することで合意した。",
+      "Palladioはインフラ・プライベートエクイティ・プライベートデットを手掛け、フランクフルトとルクセンブルクに約100人を擁する。取得条件は非開示。",
+      "取引は規制当局の承認を条件に2027年上期の完了を見込み、Cambridge側はAIやエネルギー移行を背景とするプライベートインフラ需要の拡大を狙いとして挙げている。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
   },
   {
     "category": "container_leasing",
@@ -433,6 +523,21 @@
       "複合輸送の端末輸送やゼロエミッション車への例外は容認する一方、重量・寸法指令の改正を複合輸送指令の見直しと整合させるよう要求しており、三者協議では未決着とされる。"
     ],
     "collected_at": "2026-11-30T13:22:36-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Tariffs return to haunt box shipping",
+    "title_ja": "米国の新たな関税措置、最短1月発動の可能性",
+    "source": "Seatrade Maritime",
+    "url": "https://www.seatrade-maritime.com/containers/tariffs-return-to-haunt-box-shipping",
+    "published_at": "2026-11-26",
+    "summary_ja": [
+      "Seatrade Maritimeは、米国の新たな輸入関税が最短で2027年1月に発動される可能性があり、コンテナ輸送を再び混乱させうると報じた。",
+      "これらの関税は米国際通商裁判所（CIT）で係争中で、先の「Liberation Day」関税と同様に違法と判断されるとの見方も紹介されている。",
+      "追加コストは当初米国の輸入者が負担するとみられ、発動前の前倒し輸送が再開すればスポット運賃と機材需要を一時的に押し上げる可能性がある。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
   },
   {
     "category": "rail_industry",
@@ -838,6 +943,21 @@
       "両社の発表では支持表明は2,000件を超えたとされ、STBへの意見提出期限（11月18日）を過ぎた後も荷主・港湾・州当局による賛否の表明が続いている。"
     ],
     "collected_at": "2026-11-30T06:25:39-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Ares Core Infrastructure Fund, Form 8-K — Amendment to ACI Portfolio Aggregator Credit Agreement",
+    "title_ja": "Ares Core Infrastructure Fund、借入枠を3.5億ドルに拡大",
+    "source": "SEC EDGAR (Ares Core Infrastructure Fund)",
+    "url": "https://www.sec.gov/Archives/edgar/data/2031750/000203175026000083/aci-20261118.htm",
+    "published_at": "2026-11-24",
+    "summary_ja": [
+      "Ares Core Infrastructure Fundは、ACI Portfolio Aggregator Credit Agreementの総コミットメント額を2億ドルから3億5,000万ドルへ引き上げる修正契約を締結した。",
+      "満期は2027年4月14日から2028年11月18日へ延長され、借入人による追加延長オプションも付与された。",
+      "信用状枠は総コミットメントの10%、未使用コミットメント手数料は年1.00%または0.50%で据え置かれ、インフラ実物資産の取得余力が広がる。"
+    ],
+    "collected_at": "2026-12-01T06:25:33-08:00"
   },
   {
     "category": "alt_investment",
@@ -4738,80 +4858,5 @@
       "北米貨車リース最大手 GATX がインドでも貨車リース事業の機材調達を続けていることを示すが、GATX 分は意向書段階で確定受注ではない点に留意が必要。"
     ],
     "collected_at": "2026-11-29T06:25:59-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Asia-US container rates mixed as capacity tightens, import demand slows; tanker rates mostly higher",
-    "title_ja": "アジア発米国向けコンテナ運賃、強弱混在で高値圏を維持",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/asia-us-container-rates-mixed-as-capacity-tightens-import-demand-slows-tanker-rates-mostly-higher/",
-    "published_at": "2026-11-01",
-    "summary_ja": [
-      "東アジア・中国発米国向けのコンテナ運賃は今週まちまちの動きとなり、西岸・東岸ともに2022年半ば以来の高値圏にとどまった。",
-      "西岸向けは1FEU当たり7,515〜8,365ドル、東岸向けは9,600〜11,500ドルで、Drewry指数は上海→ロサンゼルスが6%、上海→ニューヨークが5%下落した。",
-      "来週の欠便は今週の5便から6便に増え船腹は引き締まる一方、米国の輸入需要の鈍化が運賃をさらに押し下げる可能性がある。"
-    ],
-    "collected_at": "2026-11-02T06:32:04-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Drewry’s Intra-Asia Container Index (IACI) increased $46 to $1,504 per 40ft container",
-    "title_ja": "Drewryのアジア域内コンテナ指数、1,504ドルに上昇",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/drewrys-intra-asia-container-index-iaci-increased-46-to-1504-per-40ft-container/",
-    "published_at": "2026-11-01",
-    "summary_ja": [
-      "Drewryのアジア域内コンテナ指数（IACI）は40フィートコンテナ当たり46ドル上昇し、1,504ドルとなった。",
-      "大中華圏発の北東アジア・東南アジア・南アジア向けスポット運賃はおおむね横ばいで、船社は月前半の運賃を後半にも据え置いた。",
-      "中国の主要港や積替拠点シンガポールが混雑を吸収したことで滞船が緩和し、上海発の一部航路では小幅な値下がりもみられた。"
-    ],
-    "collected_at": "2026-11-02T06:32:04-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "earnings",
-    "title": "Trinity books 2,190 Q3 railcar orders, sees 2026 industry deliveries below 25,000",
-    "title_ja": "Trinity、Q3受注2,190両 業界納入は2.5万両割れ見通し",
-    "source": "Railway Supply",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmpXbC1VVm53Tlhmd1ZNRjMwSTZCcC1iWEN0RzhSZ3RMVks5azF2TUg3VVI1QnBrVmt4TmRjb0JnNUxPb21IRDVhZDZlLXhwT0RkUEloeTVBNEI4Tk44aVNTNGVNekNVTGpDYjMwRnF1cmpJN3h0SzVwWjRWOUhUcFpPNE9xSnR6S1h2ajhTN1ktQno2U2IyZEQ2M0VheFgwSEs5c3E3akx6Zw?oc=5",
-    "published_at": "2026-11-01",
-    "summary_ja": [
-      "Trinity Industries は2026年第3四半期に新造貨車2,190両を受注し、納入2,030両を上回った。受注が納入を超えたのは5四半期ぶり。",
-      "受注は前年同期の350両から急増、納入も前年同期1,680両から増え前四半期比では約29%増で、新造貨車の受注残は約16.5億ドル。",
-      "同社は2026年の業界全体の納入を25,000両未満（第3四半期までで約16,000両）と見込み、2026年が納入のサイクル底になるとの見方を示した。"
-    ],
-    "collected_at": "2026-11-02T13:20:53-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Talks continue with watchmen at ports of LA and Long Beach",
-    "title_ja": "LA・LB港の監視員労組、スト期限を11月5日に延長し交渉継続",
-    "source": "Trains Magazine",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX1Qwc1B6M1pQeHQ5QUgtVzYtN29fMklLdW43LVlWcGdtQ3FhSnBmcy03VVRnREk3TnU2Si1oQ0hOZzRFWkVQbmEwZjlxWlJsS3RNY0F0LXhrdktsMTk4SnhIMVk2cW9fS3pPYjItRVZmMkxWbXRHRS1wc2ZmTXhKYVBULUMyb0p0WVpXRmpiMVpBcFRnU0hUMGg1OGFrdUdybDZidm43QlQ?oc=5",
-    "published_at": "2026-11-01",
-    "summary_ja": [
-      "ロサンゼルス・ロングビーチ港の使用者団体 PMA と ILWU Local 26 は交渉期限を11月1日から11月5日に延長し、連邦調停局(FMCS)の支援下で交渉を続けている。",
-      "対象は監視員(watchmen)約250人で、両港の ILWU 労働者の約2%にすぎないが、担当ターミナルはロングビーチ貨物の約85%、ロサンゼルスの約33%を扱う。",
-      "ストに至れば他の ILWU 組合員がピケを尊重し本船・ヤード・ゲート作業が止まる恐れがあり、すでに滞留が発生している西岸のコンテナ機材回転をさらに圧迫しうる。"
-    ],
-    "collected_at": "2026-11-02T13:20:53-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Trinity books 2,190 Q3 railcar orders, sees 2026 industry deliveries below 25,000",
-    "title_ja": "ARCI集計、26年Q3の貨車受注6,763両で受注残25,326両",
-    "source": "Railway Supply",
-    "url": "https://www.railway.supply/trinity-books-2190-q3-railcar-orders-sees-2026-industry-deliveries-below-25000/",
-    "published_at": "2026-11-01",
-    "summary_ja": [
-      "RSI傘下のARCI(米貨車メーカー委員会)に報告したビルダーの2026年第3四半期の新造貨車受注は6,763両、納入は4,864両で、第2四半期に続き受注が納入を上回った。",
-      "四半期末の受注残は25,326両となり、前四半期末の23,427両から1,899両増加した。",
-      "Trinityは同四半期に2,190両・3億2,500万ドルを受注し受注残は16億4,670万ドル、2026年の業界納入見通しは7月時点の約25,000両から25,000両未満へ引き下げた。"
-    ],
-    "collected_at": "2026-11-08T13:24:25-08:00"
   }
 ]
