@@ -60,6 +60,21 @@
     "collected_at": "2026-12-02T06:22:17-08:00"
   },
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "U.S. Rail Traffic Rises 6.6% in Week Ending November 28",
+    "title_ja": "AAR週次輸送量、11月28日週は6.6%増",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/freight/class-i/u-s-rail-traffic-rises-6-6-in-week-ending-november-28/",
+    "published_at": "2026-12-02",
+    "summary_ja": [
+      "AAR集計で11月28日までの週の米国の貨車・インターモーダル合計は459,813個・両となり、前年同週比6.6%増加した。",
+      "内訳は貨車が202,934両で2.6%増、インターモーダルが256,879個で10.0%増と、機材需要はインターモーダルが牽引している。",
+      "年初47週の累計は貨車が2.7%増、インターモーダルが5.1%増、合計で4.0%増と増勢が続き、北米全体でも5.4%増となった。"
+    ],
+    "collected_at": "2026-12-02T13:24:44-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Container freight rates diverge as Chinese indexes rebound and Transpacific weakness persists",
@@ -133,6 +148,36 @@
       "AI関連投資がインフラ・クレジット市場の資金需要を押し上げており、担保や契約キャッシュフローの性質が異なる設備・輸送機材リース債権などの ABF への資金流入が続く可能性がある。"
     ],
     "collected_at": "2026-12-02T06:22:17-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "US investigates Greenbrier and TrinityRail over tank car imports from Mexico",
+    "title_ja": "Greenbrier と Trinity、タンク車の関税調査に反論",
+    "source": "Rolling Stock World",
+    "url": "https://rollingstockworld.com/freight-cars/us-investigates-greenbrier-and-trinityrail-over-tank-car-imports-from-mexico",
+    "published_at": "2026-12-01",
+    "summary_ja": [
+      "UTLX Manufacturing の申立てに基づくメキシコ製タンク車のAD/CVD調査で、Greenbrier と TrinityRail のメキシコ生産分が主な対象と報じられた。",
+      "申立書が主張するダンピングマージンは12.70〜32.58%で、ITC の予備判定は12月上旬（12月4日前後）に予定されている。",
+      "両社は申立てに反論しており、Greenbrier はアーカンソー州 Marmaduke 工場での国内生産、Trinity は米国製鋼材のメキシコ工場への供給を根拠に挙げている。"
+    ],
+    "collected_at": "2026-12-02T13:24:44-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Gemini partners to cut more port calls as congestion drags down reliability",
+    "title_ja": "Maersk・Hapag、混雑長期化で2027年網の寄港を一層削減",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/gemini-partners-to-cut-more-port-calls-as-congestion-drags-down-reliability/",
+    "published_at": "2026-12-01",
+    "summary_ja": [
+      "Gemini を組む Maersk と Hapag-Lloyd は、近く公表する2027年ネットワークで基幹航路の寄港数をさらに絞り込む方針を示した。",
+      "Hapag-Lloyd の CEO は寄港を12回から6〜8回に減らしたことが定時性改善に効いたとしつつ、航路によっては8回でも多すぎるとの認識を示した。",
+      "港湾混雑は今後数年で大きく解消しないとの見立てで、滞留の長期化はコンテナ機材の回転率と地域ごとの需給に影響しうる。"
+    ],
+    "collected_at": "2026-12-02T13:24:44-08:00"
   },
   {
     "category": "rail_industry",
@@ -2188,6 +2233,21 @@
       "2026年分は欧州司法裁判所の判断を受けて約12%引き下げられていたがその緩和は打ち消される見込みで、ケルン行政裁判所も引き上げを適法と判断したと報じられ、貨物事業者側は非現実的な値上げだと反発している。"
     ],
     "collected_at": "2026-11-29T06:25:59-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "TSB Reiterates Safety Concern Over Pre-2003 Railcar Wheel Failures",
+    "title_ja": "カナダTSB、2003年以前製の貨車車輪に安全懸念を再表明",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/regulatory/tsb-reiterates-safety-concern-over-pre-2003-railcar-wheel-failures/",
+    "published_at": "2026-11-18",
+    "summary_ja": [
+      "カナダ運輸安全委員会（TSB）は2025年2月のオンタリオ州Emoでの CN 脱線調査を踏まえ、2003年以前に製造された貨車車輪への安全上の懸念を改めて示した。",
+      "破損した車輪は1992年製でAARが2003年に導入した鋼清浄度基準の許容値を超えており、2003〜25年の車輪リム破損による脱線15件のうち8件が基準導入前の車輪だった。",
+      "在線する基準導入前車輪の数量は把握されておらず計画的な退役方針もないため、再プロファイル後の復帰はリム破損リスクを残すとTSBは指摘している。"
+    ],
+    "collected_at": "2026-12-02T13:24:44-08:00"
   },
   {
     "category": "railcar_leasing",
