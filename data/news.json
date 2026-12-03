@@ -1,5 +1,20 @@
 [
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Rail congestion worsens at America's busiest container gateway",
+    "title_ja": "LA/LB港、鉄道待ちの輸入コンテナが4.2万本超",
+    "source": "Splash247",
+    "url": "https://splash247.com/rail-congestion-worsens-at-americas-busiest-container-gateway/",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "ロサンゼルス・ロングビーチ両港で鉄道待ちの輸入コンテナが4万2,000本を超え、滞留が悪化していると報じられた。",
+      "最も長く滞留しているコンテナの約4分の3はBNSFの列車向けで、クリスマス前にさらに悪化する見通しという。",
+      "関税を見越した輸入の前倒し、鉄道機材の不足、10月下旬にBNSF網を襲った洪水の影響が重なったとされる。"
+    ],
+    "collected_at": "2026-12-03T06:25:17-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "Warren Buffett, who drove Berkshire Hathaway purchase of BNSF, dies at 96",
@@ -73,6 +88,66 @@
       "年初47週の累計は貨車が2.7%増、インターモーダルが5.1%増、合計で4.0%増と増勢が続き、北米全体でも5.4%増となった。"
     ],
     "collected_at": "2026-12-02T13:24:44-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "GATX at Goldman Sachs Industrials and Materials Conference 2026: growth ahead",
+    "title_ja": "GATX、北米貨車市場は需要より供給制約と指摘",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/news/transcripts/gatx-at-goldman-sachs-industrials-and-materials-conference-2026-growth-ahead-93CH-5062415",
+    "published_at": "2026-12-02",
+    "summary_ja": [
+      "GATXのTom Ellman CFOがGoldman Sachs産業・素材カンファレンスに登壇し、北米鉄道事業は需要不足ではなく供給制約が主因の市場だと説明した。",
+      "業界の貨車納入は年間約2万5,000両にとどまり、歴史的な更新需要とされる3万〜4万両を下回る水準が続くとした。",
+      "Rail North Americaは資産約120億ドル・約20万両の規模で、足元の貨車輸送量には小幅な改善が見られるという。"
+    ],
+    "collected_at": "2026-12-03T06:25:17-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "Trinity Industries at Goldman Sachs conference sees gradual railcar recovery",
+    "title_ja": "Trinity、貨車リース料率は足元で横ばいと説明",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/news/transcripts/trinity-industries-at-goldman-sachs-conference-sees-gradual-railcar-recovery-93CH-5062580",
+    "published_at": "2026-12-02",
+    "summary_ja": [
+      "TrinityのEric Marchetto CFOは同カンファレンスで、リース料率が足元では横ばいに転じたと述べた。",
+      "リースフリートは約15万両の規模で、業界の鉄道輸送量は前年同期比約3%増と説明した。",
+      "鋼材価格と人件費の上昇が将来の料率を支える一方、関税と通商調査の不透明感がタンク車需要を鈍らせているとした。"
+    ],
+    "collected_at": "2026-12-03T06:25:17-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Union Pacific at Goldman Sachs conference: merger case takes center stage",
+    "title_ja": "UP、司法省・運輸省が合併意見の期限延長を要請と説明",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/news/transcripts/union-pacific-at-goldman-sachs-conference-merger-case-takes-center-stage-93CH-5062081",
+    "published_at": "2026-12-02",
+    "summary_ja": [
+      "Union PacificのJim Vena CEOとJennifer Hamann CFOが12月2日に登壇し、NS合併審査が議論の中心となった。",
+      "司法省と運輸省は12月3日が期限の予備意見について、STBに1月15日までの提出延長を求めたという。",
+      "四半期の足元輸送量は全事業で約10%増（プレミアム17%増、産業財4%増、バルク1%増）で、年間設備投資は約35億ドル規模とした。"
+    ],
+    "collected_at": "2026-12-03T06:25:17-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "J.B. Hunt at Goldman Sachs conference: margins, growth in focus",
+    "title_ja": "J.B. Hunt、インターモーダル需要は10年来の強さ",
+    "source": "Investing.com",
+    "url": "https://www.investing.com/news/transcripts/jb-hunt-at-goldman-sachs-conference-margins-growth-in-focus-93CH-5062355",
+    "published_at": "2026-12-02",
+    "summary_ja": [
+      "J.B. Huntは同カンファレンスで、インターモーダルと専用輸送の需要が堅調に推移していると説明した。",
+      "第3四半期のインターモーダル輸送量は8.5%増で、第2四半期の10〜11%増に続く伸びとなった。",
+      "この水準の伸びは10年以上なかったとし、同部門では11年連続で2桁のGAAP営業利益率を維持しているとした。"
+    ],
+    "collected_at": "2026-12-03T06:25:17-08:00"
   },
   {
     "category": "container_leasing",
@@ -4678,140 +4753,5 @@
       "調達資金はリボルビング枠やコマーシャルペーパーと併せ、11月15日満期の3.450%シニア債の償還に充てるとされ、鉄道車両・機器大手の借り換えが足元の高い金利水準で固定される。"
     ],
     "collected_at": "2026-11-16T13:24:22-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Upswing in domestic demand gives railfreight operators a revenue boost",
-    "title_ja": "北米インターモーダル主要4社、トラック逼迫で揃って増収",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/upswing-in-domestic-demand-gives-railfreight-operators-a-revenue-boost/",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "The Loadstarは11月3日、北米の主要インターモーダル事業者4社が10月までの3カ月間に揃って増収となり、国内貨物需要の回復とトラック輸送能力の引き締まりが追い風になったと報じた。",
-      "Union Pacificは同四半期のインターモーダル収入が前年同期比27%増の15億2,000万ドル、輸送量は11%増の95万6,000カーロードで、同社はトラック輸送能力の縮小を増加要因に挙げた。",
-      "UPのKenny Rocker営業・マーケティング担当EVPは国内インターモーダルが輸送量・収入ともに5四半期連続で過去最高を更新したと述べ、UP-NS統合審査が続くなかでもモーダルシフトの受益が広がっていることを示した。"
-    ],
-    "collected_at": "2026-11-03T13:24:10-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Container freight rates diverge as NYFI rises and Drewry WCI falls",
-    "title_ja": "コンテナ運賃指標が分岐、NYFI上昇もDrewry WCIは下落",
-    "source": "Container News",
-    "url": "https://container-news.com/container-freight-rates-diverge-as-nyfi-rises-and-drewry-wci-falls/",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "最新の週次評価でコンテナ運賃指標の方向が分かれ、NYSHEX運賃指数(NYFI)は対象5航路すべてで上昇した一方、DrewryのWorld Container Index(WCI)とFreightos Baltic Index(FBX)は下落した。",
-      "太平洋航路で差が顕著で、NYFIは米国東西両岸で上昇したのに対し、Drewryは上海発ロサンゼルス向け・ニューヨーク向けでいずれも明確な下落を記録した。",
-      "中国系指標は小動きで、SCFIは10月30日時点で前週の3,681.34から0.16%上昇の3,687.35ポイント、CCFIは1,876.27から0.30%上昇の1,881.82ポイント、NCFIは下落した。"
-    ],
-    "collected_at": "2026-11-03T13:24:10-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "regulatory",
-    "title": "Vote opens on controversial Port of LA workforce disclosure rules",
-    "title_ja": "ロサンゼルス市、港湾リースの雇用情報開示義務を住民投票に",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/vote-opens-on-controversial-port-of-la-workforce-disclosure-rules/",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "ロサンゼルス市民は11月3日、市の空港・港湾・水道電力局に関する改正案Charter Amendment PRTの住民投票に臨み、同案には港湾局(Harbor Department)のリースに新たな雇用情報の開示義務を課す内容が含まれる。",
-      "可決されれば一部の新規リースおよび延長・変更の申請者は雇用と経済への影響に関する情報提出を求められ、港湾委員会(Board of Harbor Commissioners)がこれを審査する仕組みとなる。",
-      "Pacific Maritime Association(PMA)やPacific Merchant Shipping Association(PMSA)を含む50を超える業界・サプライチェーン団体が反対連合を組み、ターミナル用地のリース条件への影響が争点となっている。"
-    ],
-    "collected_at": "2026-11-03T13:24:10-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Allianz Infrastructure Credit Opportunities Fund II closes at €1.5b",
-    "title_ja": "AllianzGI、インフラ債務ファンド2号を15億ユーロでクローズ",
-    "source": "Institutional Real Estate, Inc.",
-    "url": "https://irei.com/news/allianz-infrastructure-credit-opportunities-fund-ii-closes-at-e1-5b/",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "Allianz Global Investors(AllianzGI)はAllianz Infrastructure Credit Opportunities Fund II(AICOF II)の最終クローズを15億ユーロ(約17億ドル)で完了し、当初目標の10億ユーロを上回った。",
-      "出資は欧州とアジアの機関投資家に分散しており、同ファンドはインフラ債務のシニアと劣後の各層に投資してリスク調整後リターンを狙う戦略を掲げる。",
-      "報道によれば既に約10億ユーロを案件にコミット済みで、AllianzGIは同戦略を継続する後継ファンドの立ち上げを計画している。"
-    ],
-    "collected_at": "2026-11-03T13:24:10-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Wabtec Announces Pricing of Senior Notes Offering",
-    "title_ja": "Wabtec、5億ドルの2037年満期シニア債を起債",
-    "source": "SEC EDGAR (Wabtec)",
-    "url": "https://www.sec.gov/Archives/edgar/data/943452/000114036126041841/ef20084613_ex99-1.htm",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "Wabtec が 2037年2月25日満期・利率5.900%のシニア債5億ドルの公募価格を決定したと発表した。",
-      "利払いは半年ごとで、同社の信用契約などを保証する現在・将来の子会社が連帯保証する。",
-      "調達資金とリボルビング・短期枠・CPでの借入を合わせ、11月15日満期の3.450%債の償還に充てる。"
-    ],
-    "collected_at": "2026-11-04T06:24:43-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Q3 traffic: Short lines' tallies still mostly in the black",
-    "title_ja": "米短距離鉄道、第3四半期の輸送量は概ね増加基調",
-    "source": "Progressive Railroading",
-    "url": "https://www.progressiverailroading.com/RailPrime/details/Q3-traffic-Short-lines-tallies-still-mostly-in-the-black--78072",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "RailConnect Index によると、10月3日までの39週で444社の小規模鉄道が約460万車を扱い前年同期比3.3%増となった。",
-      "14の品目群のうち7つが増加、7つが減少し、石炭は21%減と最も落ち込んだ。",
-      "持株会社では Watco の第3四半期車両数が11.8%増、一方 Alaska Railroad は砂利と石油需要の減少で6.7%減となった。"
-    ],
-    "collected_at": "2026-11-04T06:24:43-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Fears a strike at San Pedro Bay ports could worsen congestion",
-    "title_ja": "LA/LB港の監視員、11月4日夕にスト突入の構え",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/fears-a-strike-at-san-pedro-bay-ports-could-see-congestion/",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "LA/ロングビーチ港のコンテナターミナルで保安業務を担う監視員約250人が、交渉決裂なら11月4日午後5時（太平洋時間）に職場を離脱する構えを見せている。",
-      "PMA によれば労働停止が起きればロングビーチ港のコンテナ取扱量の85%が影響を受け、監視員は2025年7月の協約失効後も延長下で就労している。",
-      "荷主や物流事業者からは、既に悪化している同港の滞留をストが一段と深刻化させ機材の回転を阻害するとの懸念が出ている。"
-    ],
-    "collected_at": "2026-11-04T06:24:43-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "I Squared Capital hits $3bn for infra credit strategy",
-    "title_ja": "I Squared、インフラ債務2号を30億ドルでクローズ",
-    "source": "Alternative Credit Investor",
-    "url": "https://alternativecreditinvestor.com/2026/11/03/i-squared-capital-hits-3bn-for-infra-credit-strategy/",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "I Squared Capital がインフラ債務戦略の2号ファンド ISQ Global Infrastructure Credit Fund II を最終クローズした。",
-      "本体で24億ドル超、共同投資ビークルで約6億ドルを加え戦略全体で30億ドルとなり、当初目標15億ドルの2倍・前号の4倍の規模となった。",
-      "すでに7件の投資で資本の約37%をコミット済みで、同社は資本市場のリスク再評価を背景に柔軟な貸し手への需要が強いとしている。"
-    ],
-    "collected_at": "2026-11-04T06:24:43-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "CPKC sets new October grain records in Canada, U.S.",
-    "title_ja": "CPKC、10月の穀物輸送で加米ともに月間記録を更新",
-    "source": "CPKC",
-    "url": "https://www.cpkcr.com/en/media/Grain-Nov2026",
-    "published_at": "2026-11-03",
-    "summary_ja": [
-      "CPKCは2026年10月の穀物・穀物製品輸送でカナダと米国の双方で月間記録を更新したと発表した。",
-      "カナダでは326万トン・33,822車、米国では265万トン・27,739車を輸送し、両国合計の車数・トン数はいずれも単月の過去最高となった。",
-      "カナダは2026-27穀物年度の開始から3カ月連続の記録更新で、同社のJohn Brooks氏は北米の平年を上回る作柄とネットワークの広がりを要因に挙げた。"
-    ],
-    "collected_at": "2026-11-07T06:24:37-08:00"
   }
 ]
