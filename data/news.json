@@ -1,5 +1,20 @@
 [
   {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "US pension fund WSIB considers up to $350m for KKR’s third Asia infra fund",
+    "title_ja": "米WSIB、KKRのアジアインフラ3号に最大3.5億ドル出資を検討",
+    "source": "DealStreetAsia",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOelkxbDZfT0ZxZTdsbm5UZkU1TDExYmgtanZsMDZXTnFacHE0bGYwVHR3a2g4bXp3eU9uMTlhQnM0QkthSjd0SGFuMGFEaW1hUzJrYTg1RkFvbExfMjQxdlVqemRkeVpvTXlRdkJIem4yM2lWd2dqMGkyalNLLS1mREtNSmRoUQ?oc=5",
+    "published_at": "2026-12-04",
+    "summary_ja": [
+      "米ワシントン州投資委員会（WSIB）がKKRのアジア太平洋インフラ3号ファンドに最大3億5,000万ドルの出資を検討していると報じられた。",
+      "同ファンドは66億ドルで1次クローズを終え、64億ドルだった前身ファンドを上回る規模を目指しているとされる。",
+      "WSIBはこれまでKKR運用の28本のビークルに累計125億ドルを投じており、実物資産への大型配分が続いている。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Rail congestion worsens at America's busiest container gateway",
@@ -88,6 +103,111 @@
       "一連の規則は2023年のゴッタルドベーストンネル脱線を受けた措置で、同事故はトンネル2本のうち1本を1年以上使用不能にし、欧州の貨車リース業界に広く影響を及ぼしていた。"
     ],
     "collected_at": "2026-12-03T13:22:55-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "USITC Votes to Continue Investigations On Railway Tank Cars and Parts Thereof from Mexico",
+    "title_ja": "USITC、メキシコ製タンク車の調査継続を全会一致で決定",
+    "source": "USITC",
+    "url": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "USITCは12月3日、メキシコ製鉄道タンク車と同部品の輸入が米国内産業に損害を与えている合理的な兆候があると全会一致で予備判定した。",
+      "調査番号は701-TA-809および731-TA-1810で、申立人は9月30日に申立てたUTLX Manufacturing、対象はDOT・AAR基準に適合する圧力式・非圧力式タンク車と関連部品。",
+      "今回は予備判定で関税は発生せず、商務省の予備判定（CVDは2026年末〜2027年1月とされる）を経て最終局面に進む。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Trump signs permitting reform bill backed by rail and intermodal groups",
+    "title_ja": "トランプ大統領、鉄道業界が支持する許認可改革法に署名",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "トランプ大統領は12月3日、エネルギー・インフラ事業の許認可手続きを簡素化する超党派法案（BAAJA）に署名し成立させた。",
+      "同法案は下院が12月1日に249対176で、上院は11月に62対33で可決していた。",
+      "ATAなど貨物輸送業界団体は、事業が手続きで長期間遅延すれば建設コスト増を招くとして法案を支持してきた。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "regulatory",
+    "title": "FMC chair promises clampdown on ‘egregious charges’ by liners",
+    "title_ja": "FMC委員長、船社の不当課金への取り締まり強化を表明",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/fmc-chair-promises-clampdown-on-egregious-charges-by-liners/",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "米連邦海事委員会（FMC）のLaura Di Bella委員長は、米国で事業を行う船社やターミナルに規則を全面適用する姿勢を示した。",
+      "コロナ期の課金慣行をめぐり不公正請求の申立てが相次いだことを踏まえ、「不当な課金」を標的に執行を強めるとした。",
+      "同委員長は執行が「かなり強硬」になっていると認めつつ、規制対象事業者は米国で事業を行う以上規制を受けることに同意しているとの立場を示した。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Chile approves Hapag’s Zim takeover, but higher hurdles remain",
+    "title_ja": "チリ当局、Hapag-LloydによるZim買収を無条件承認",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/chile-approves-hapags-zim-takeover-but-higher-hurdles-remain/",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "チリの競争当局FNEは、Hapag-Lloydによる42億ドルのZim買収を無条件で承認したと発表した。",
+      "一部の南米航路で集中度の基準値を超えたものの、コンテナ輸送市場の競争を実質的に減じないと結論づけた。",
+      "Hapag-Lloydは買収完了時期を2027年第1四半期後半に後ろ倒ししており、チリのCSAVはKühne系と並ぶ同社の筆頭株主（30%）。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
+    "title_ja": "英Liverpool港、主要港の混雑で臨時寄港が急増",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "Felixstowe、London Gateway、Southamptonの混雑が続き、船社が代替港を求めて西岸のLiverpool港への臨時寄港を増やしている。",
+      "先週はHapag-Lloydの13,300TEU型「Al Riffa」がGemini協業のインド〜北欧州航路で、欧州側の初寄港地としてLiverpoolに寄港した。",
+      "港湾を運営するPeel Portsは、混雑が船腹スケジュールとサプライチェーンを圧迫する中で船社に代替能力を提供していると説明した。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Germany finalises 2027 rail budget amid mounting concern over track access charges",
+    "title_ja": "ドイツ、2027年鉄道予算を確定も線路使用料に懸念残る",
+    "source": "Railway Gazette International",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWS1hc2gtaGhpRy1TSWtkUWpyNFhLOVpLVUNFSms4RjQtM0ZfbFVLLWJNaWNXbndRcWl0cEFPcUR2akdGd3IyRU1WdEtOV3ZsRzZqaVhCbHRFdkdaeWtxdVdrMFloLUIxbFp3dkpUN1FEM1phVG1HSjFiQkc2NHBmbUV6SHJHamJyak1kT29jRlF5UTdCX0RlMkgwNW1MdUNQTzk4MGtid0hkT0hOMTF0dlg1clFzZndvUmdZWlFzdUhmZC1YX0dYbXdR?oc=5",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "ドイツは2027年の鉄道予算を確定させたが、貨物向け線路使用料をめぐる業界の懸念は解消していない。",
+      "DB InfraGOの2027年の貨物線路使用料は約12.9%引き上げられる見込みで、予算では使用料支援が約6,500万ユーロ削減されるとされてきた。",
+      "貨車保有者団体VPIは、使用料制度の改革が実現しない限り既存の支援を削減すべきでないと主張している。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "PEAC Solutions Closes Record $735.3M Securitization",
+    "title_ja": "PEAC Solutions、過去最大7.35億ドルの設備リースABSを完了",
+    "source": "Industry Analysts",
+    "url": "https://industryanalysts.com/peac-solutions-closes-record-735-3m-securitization/",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "設備リースのPEAC Solutionsは11月24日、同プラットフォーム6本目で最大規模となる7億3,530万ドルのABSを完了した。",
+      "発行体はPEAC Solutions Receivables 2026-2 LLCで、FitchがF1+/AAA、KBRAがK1+/AAAを付与した。",
+      "裏付資産はオフィス機器・産業機械・医療機器のリース債権で、新規投資家の参加もあり募集超過となった。"
+    ],
+    "collected_at": "2026-12-04T06:23:18-08:00"
   },
   {
     "category": "rail_industry",
@@ -4738,170 +4858,5 @@
       "入力値はブラウザ内で処理されサーバーに保存されない仕様で、RailPulse は2020年に GATX、TrinityRail、Norfolk Southern、Genesee & Wyoming、Watco など貨車保有各社が設立した取り組み。"
     ],
     "collected_at": "2026-11-21T13:22:09-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "AAR reports Rail Traffic for the week ending October 31, 2026",
-    "title_ja": "AAR週次輸送量、10月31日週は3.5%増に伸び鈍化",
-    "source": "Material Handling Wholesaler (AAR)",
-    "url": "https://www.mhwmag.com/nuts-bolts/aar-reports-rail-traffic-for-the-week-ending-october-31-2026/",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "AARによると10月31日までの週の米国鉄道輸送量は貨車とインターモーダルの合計で51万4,080単位となり、前年同週比3.5%増だった。",
-      "内訳は貨車が23万3,816車で3.0%増、インターモーダルが28万264個で3.9%増で、穀物が2,092車減の2万3,078車、雑貨が1,162車減の8,369車、石炭が224車減の5万5,042車と減少した。",
-      "前週（10月24日週）の7.8%増から伸びは大きく鈍化したが、年初43週累計は2,211万5,264単位で3.8%増、北米全体の週間輸送量は71万5,620単位の4.3%増を維持している。"
-    ],
-    "collected_at": "2026-11-04T13:23:33-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Freightos Weekly Update: Asia - US air rates already nearing last year's high on peak season volumes",
-    "title_ja": "Freightos週報、アジア発欧州向け海上運賃が1カ月で最大23%上昇",
-    "source": "Container News",
-    "url": "https://container-news.com/freightos-weekly-update-asia-us-air-rates-already-nearing-last-years-high-on-peak-season-volumes/",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "アジア発北欧州向けコンテナ運賃は1カ月で10%、地中海向けは23%上昇し、直近では地中海向けが前週比3%高の4,375ドル/FEU、北欧州向けが3,595ドル/FEUでほぼ横ばいとなった。",
-      "紅海経由への復帰が進みピーク後の需要減速が見込まれるなかでの上昇で、北欧州ハブの混雑や極東の積み残し、欧州各港での1日ストライキが押し上げ要因と指摘されている。",
-      "船社は月初に1,000〜1,500ドル/FEUのGRIを計画し中旬にも追加引き上げを予定するが、週初の実勢は横ばいで、浸透するかどうかフォワーダーの間には懐疑的な見方もある。"
-    ],
-    "collected_at": "2026-11-04T13:23:33-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Transpacific the most profitable container trade by far, says Alphaliner",
-    "title_ja": "太平洋航路の収益性が突出、1海里当たり1.30ドル",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/transpacific-the-most-profitable-container-trade-by-far-says-alphaliner/",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "Alphalinerの分析によると、中国発米西岸のスポット輸送は1海里当たり最大1.30ドルの運賃収入を生み、主要コンテナ航路で最も収益性が高い。",
-      "上海-米西岸のSCFIは7月以降3,063〜3,687ポイントのレンジで推移し、40フィート当たり約7,500ドルの水準を上海-ロサンゼルス間5,775海里で割った試算が根拠となっている。",
-      "2022年1月に記録したコロナ期のピーク5,110ポイントには届かないものの足元は高水準で、中国-欧州航路との1海里当たり収益の差が拡大している。"
-    ],
-    "collected_at": "2026-11-04T13:23:33-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Barking reopening recedes into mid November",
-    "title_ja": "Barking脱線の復旧、11月中旬以降にずれ込む",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/04/barking-reopening-recedes-into-mid-november/",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "10月23日に発生したBarkingでの貨物列車脱線の復旧が難航しており、旅客側の運休は少なくとも11月10日まで続くと公表された一方、貨物輸送の正常化時期は依然として不透明である。",
-      "運行会社GBR Angliaは信号設備やケーブルなどの損傷が大きく約1.2kmの線路更新が必要としており、再開日を示していない。",
-      "Tilbury および Tilbury2 では鉄道貨物の運行が止まり、鉄道が取扱量の27%を担う London Gateway も縮小運行が続いているほか、North London線などの旅客列車で迂回ルートの容量も限られている。"
-    ],
-    "collected_at": "2026-11-04T13:23:33-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "regulatory",
-    "title": "Regulators reject UP appeal seeking to keep Vena speech confidential",
-    "title_ja": "STB、UP の機密維持申立てを却下し講演動画の公開を命令",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/regulatory/regulators-reject-up-appeal-seeking-to-keep-vena-speech-confidential/",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "STB は11月4日、Vena CEO の講演録画の公開を命じた行政法判事の判断に対する Union Pacific の不服申立てを却下した。",
-      "UP は10月30日に Jenifer Soulikias 判事の決定を不服として申立てていたが、11月5日午後5時までに機密表示のない公開版を提出する必要がある。",
-      "STB は Vena 氏の発言が UP-NS 合併審査への当事者の参加意欲に影響している可能性に「重大な懸念」があると述べた。"
-    ],
-    "collected_at": "2026-11-05T06:24:18-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "CPKC’s Creel delivers 12-minute broadside against UP-NS merger",
-    "title_ja": "CPKC の Creel CEO、UP-NS 合併を12分間にわたり批判",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/class-i/cpkcs-creel-delivers-12-minute-broadside-against-up-ns-merger/",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "CPKC の Keith Creel CEO が第3四半期決算説明会で、UP-NS 合併について12分14秒にわたる批判を展開した。",
-      "条件付き承認や譲歩ではなく申請自体の却下を求める立場で、11月18日に提出する意見書でも STB に却下を要請する方針を示した。",
-      "米国史上最大の鉄道統合となる案件について「これほどの市場支配力を永久に生むリスクは全く不要だ」と述べた。"
-    ],
-    "collected_at": "2026-11-05T06:24:18-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Jupiter Wagons receives orders and commitments for nearly 3,000 freight wagons in India",
-    "title_ja": "GATX India、ACT2 自動車輸送貨車270両の LOI を発給",
-    "source": "RAILMARKET.com",
-    "url": "https://en.railmarket.com/news/rolling-stock/65718-jupiter-wagons-receives-orders-and-commitments-for-nearly-3-000-freight-wagons-in-india",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "GATX India が Jupiter Wagons に対し、ACT2 型自動車輸送貨車270両（10編成、約2,000万ユーロ）の基本合意書（LOI）を発給した。",
-      "同時に Chetak International が135両（5編成）を正式発注し、私企業向け2件は計405両・約32億4,000万ルピー規模となる。",
-      "ACT2 は SUV など車高の高い車両を運ぶ2階建て貨車で、Jupiter Wagons は10月28日のインド鉄道省向け2,583両と合わせ約1億3,800万ユーロの受注を公表した。"
-    ],
-    "collected_at": "2026-11-05T06:24:18-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Triton International Declares Quarterly Dividends on Preference Shares",
-    "title_ja": "Triton、優先株7シリーズの四半期配当を決議",
-    "source": "Triton International",
-    "url": "https://www.tritoninternational.com/news/press-release/106042/triton-international-declares-quarterly-dividends-on-preference-shares",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "コンテナリース大手の Triton International が、Series A から G までの優先株7シリーズについて四半期配当を宣言した。",
-      "支払日は2026年12月15日、基準日は12月8日で、1株当たり配当は Series A（年8.500%）の0.53125ドルから Series E（同5.750%）の0.359375ドルまで。",
-      "Series G（年7.500%）の0.46875ドルは7月の前回決議から据え置きで、Brookfield 傘下に入った後も優先株の配当は従来水準を維持している。"
-    ],
-    "collected_at": "2026-11-05T06:24:18-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Intermodal leads weekly gains as US rail traffic rises 3.5%, says AAR",
-    "title_ja": "AAR、10月31日週の米鉄道輸送量が3.5%増",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/intermodal-leads-weekly-gains-as-us-rail-traffic-rises-3-5-says-aar",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "AARによると10月31日までの週の米国鉄道輸送量は前年同週比3.5%増で、carloadsが3.0%増、インターモーダルが3.9%増となった。",
-      "10商品群のうち7つが前年を上回り、金属鉱石・金属が18.3%増で最大、林産品9.3%増、自動車・部品9.1%増、化学品7.9%増が続いた一方、穀物は8.3%減、石炭は0.4%減だった。",
-      "2026年の累計43週では総輸送量が3.8%増で、インターモーダル4.7%増がcarloads2.7%増を上回り、年初来では穀物が10.1%増と最も強い品目となっている。"
-    ],
-    "collected_at": "2026-11-09T13:21:39-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "earnings",
-    "title": "CIMC reports 14% growth in dry container sales",
-    "title_ja": "CIMC、1〜9月のドライコンテナ販売が14%増",
-    "source": "WorldCargo News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUU1QRkFpaVZIRHBqX1RNX0VwTlVSSFJDVm5URUZYZTd1d2YzdFlVN1Z5ZFhRT0lmLURCTVZaSnMzM1VkU3lNenZvYnhIRjRGY2NfR2FOQTF1Sl9CNnpIdXlBcUI1eGxDMHRjN0RoOEpCWUxYOTJ4eDNzZ0Nqa3VBcEdReVhETFVDeFdGRHU2RDdDUnRnbWxfOGR2aW55YjVnVWVEVlFudw?oc=5",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "CIMC の2026年1〜9月のドライコンテナ販売は2,055千TEUで、前年同期比約14%増となった。",
-      "第3四半期単独では約92万TEUと前年同期比・前四半期比ともに約35%増、リーファーは南米の果物輸送需要を背景に152,600TEUだった。",
-      "会社側は下半期にコンテナ製造事業の販売量と価格がともに回復したと説明しており、第3四半期の株主帰属純利益7.08億元（前年同期比146%増）の主因は海洋エンジニアリング等の他事業とされる。"
-    ],
-    "collected_at": "2026-11-11T13:23:39-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Wabtec: Form 8-K filed 2026-11-04",
-    "title_ja": "Wabtec、5億ドルの2037年満期シニア債発行を完了",
-    "source": "SEC EDGAR (Wabtec)",
-    "url": "https://www.sec.gov/Archives/edgar/data/943452/000114036126041966/ef20084907_8k.htm",
-    "published_at": "2026-11-04",
-    "summary_ja": [
-      "Wabtecは11月4日付でForm 8-Kを提出し、総額5億ドルのシニア債公募の完了を届け出た。",
-      "条件は利率5.900%・2037年2月25日満期で利払いは半年ごと、引受はBofA Securities、Citigroup、PNC Capital Markets、TD Securitiesの4社。",
-      "調達資金はリボルビング枠やコマーシャルペーパーと併せ、11月15日満期の3.450%シニア債の償還に充てるとされ、鉄道車両・機器大手の借り換えが足元の高い金利水準で固定される。"
-    ],
-    "collected_at": "2026-11-16T13:24:22-08:00"
   }
 ]
