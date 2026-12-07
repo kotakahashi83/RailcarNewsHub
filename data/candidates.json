@@ -1,14 +1,40 @@
 {
- "generated_at": "2026-12-06T15:39:55+00:00",
+ "generated_at": "2026-12-07T01:12:23+00:00",
  "window_days": 30,
  "counts_by_hint": {
-  "rail_industry": 48,
   "container_leasing": 45,
+  "rail_industry": 47,
+  "eu_railcar_leasing": 45,
   "alt_investment": 45,
-  "railcar_leasing": 45,
-  "eu_railcar_leasing": 45
+  "railcar_leasing": 45
  },
  "candidates": [
+  {
+   "title": "How importers are using stablecoins to pay suppliers on time",
+   "url": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/",
+   "source": "The Loadstar",
+   "published": "2026-12-07",
+   "category_hint": "container_leasing",
+   "feed": "rss:theloadstar.com",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "Flexport boosts supply chain finance funds for customers Flexport is to ease the path for customers with an additional $250m in supply chain ... Everything about a shipment can be booked in advance except the payment. The vessel has a sailing date, the haulier has a slot, the supplier has a loading window — and the wire arrives when it arrives. Take a German homewares importer with a $180,000 balance to settle before its Dubai supplier will load a container. The container is booked on Friday’s sailing; if the payment is late, the goods wait a week for the next one. The invoice is in dollars, the supplier wants dirhams, and the funds have been sitting in the importer’s account since Tuesday. Under the purchase terms, the importer can authorise payment only after final inspection at 3pm Dubai time on Thursday. The supplier has agreed the net dirham amount that settles the invoice and needs it before the haulier’s Thursday collection. The payment is the slow part, and slow by design: the "
+  },
+  {
+   "title": "CPKC plans to add five more hydrogen locomotives in 2027",
+   "url": "https://www.trains.com/pro/mechanical/locomotives/cpkc-plans-to-add-five-more-hydrogen-locomotives-in-2027/",
+   "source": "Trains",
+   "published": "2026-12-06",
+   "category_hint": "rail_industry",
+   "feed": "rss:trains.com",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "CALGARY, Alberta — CPKC plans to add five more hydrogen locomotives in 2027 to its current fleet of nine, the railroad has told the CBC, with the possibility of expanding that fleet to 200 by 2040. “We are the world’s leader in this space,” Kyle Mulligan, CPKC assistant vice-president of operations technology, told the broadcaster. “We can integrate them [the fuel cells] in a way that makes them reliable, safe, efficient, and we can achieve the same performance benefits as the diesel locomotives, which is quite exceptional.” The company is about to begin construction on a Ca$16.3 million refueling station in Calgary for use by locomotives and trucks. It is being described as the world’s first multi-modal refueling station. Canadian grocery retailer Loblaw will use the facility for a hydrogen-powered truck it plans to deploy for deliveries to Lethbridge, Alta., more than 400 kilometers (248 miles) away. That project has received a Ca$3 million grant from Alberta’s Fuel Innovation Fund. "
+  },
   {
    "title": "Sierra Northern reopens Southern California bridge washed out in 2023",
    "url": "https://www.trains.com/pro/freight/short-lines-regionals/sierra-northern-reopens-southern-california-bridge-washed-out-in-2023/",
@@ -19,8 +45,47 @@
    "category_hints": [
     "rail_industry"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": "Sierra Northern reopens Southern California bridge washed out in 2023 Sierra Northern reopens Southern California bridge washed out in 2023 By Trains Staff | December 6, 2026 FILLMORE, Calif. — The Sierra Northern Railway has restored full access to its Ventura Division following the Dec. 3 reopening of the Sespe Creek bridge just west of Fillmore on Dec. 3. A span of the bridge collapsed during heavy rains in 2023, isolating a locomotive and other rolling stock on the segment east of the bridge. Rail Pros of Irving, Texas, oversaw the reconstruction. “We are pleased the bridge is operational again and look forward to building up revenue across the railroad,” Sierra Northern CEO Kennan Beard said in a press release. Sierra Northern leases the 30-mile former Southern Pacific branch, which runs from Ventura to Piru, from the Ventura County Transportation Commission under a 35-year agreement. The line has long been popular for filming movies, television shows, and commercials. Sierra Nort"
+   "excerpt": "Sierra Northern reopens Southern California bridge washed out in 2023 Sierra Northern reopens Southern California bridge washed out in 2023 By Trains Staff | December 6, 2026 FILLMORE, Calif. — The Sierra Northern Railway has restored full access to its Ventura Division following the Dec. 3 reopening of the Sespe Creek bridge just west of Fillmore on Dec. 3. A span of the bridge collapsed during heavy rains in 2023, isolating a locomotive and other rolling stock on the segment east of the bridge. Rail Pros of Irving, Texas, oversaw the reconstruction. “We are pleased the bridge is operational again and look forward to building up revenue across the railroad,” Sierra Northern CEO Kennan Beard said in a press release. Sierra Northern leases the 30-mile former Southern Pacific branch, which runs from Ventura to Piru, from the Ventura County Transportation Commission under a 35-year agreement. The line has long been popular for filming movies, television shows, and commercials. Sierra Nort",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "title": "Classic Toy Trains Podcast: The starter set — track, locomotive, imagination",
+   "url": "https://www.trains.com/ctt/ctt-podcast/classic-toy-trains-podcast-the-starter-set-track-locomotive-imagination/",
+   "source": "Trains",
+   "published": "2026-12-06",
+   "category_hint": "rail_industry",
+   "feed": "rss:trains.com",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "A holiday movie classic holds one of the best records of what a department store train display really looked like. Classic Toy Trains Senior Editor Roger Carp starts with the Higbee’s window in A Christmas Story — where a Lionel Hiawatha passenger set and a steam freight set circle while Ralphie dreams of a Red Ryder — and uses it to break down the classic starter set: the oval of track, the tiered locomotive choices, and the carefully calculated freight car mix of gondolas, flatcars, and a caboose that got a generation hooked. Plus, why you should never throw away the original box. The Classic Toy Trains Podcast is also available on Spotify and Apple Podcasts. Share this article"
+  },
+  {
+   "title": "Department of Justice delays comment on UP-NS merger",
+   "url": "https://www.trains.com/pro/regulatory/department-of-justice-delays-comment-on-up-ns-merger/",
+   "source": "Trains",
+   "published": "2026-12-06",
+   "category_hint": "rail_industry",
+   "feed": "rss:trains.com",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "WASHINGTON — The U.S. Department of Justice has delayed offering its view on the Union Pacific-Norfolk Southern merger until January after the Surface Transportation Board granted its request for more time to address the matter. The DOJ and U.S. Department of Transportation originally faced a Dec. 3 deadline for comment, but in late November, the STB granted their request to allow a supplemental filing on or before Jan. 15. Given that opportunity, the DOJ essentially delayed any substantive comment in its Dec. 3 filing, saying only that the supplemental comment “will benefit from the Department’s further consideration of the views expressed by the participating parties,” and “intends to aid the Board’s determination under the [merger] statute’s ‘public interest’ standard.” To date, no Dec. 3 filing from the DOT has been posted to the STB website. — To report news or errors, contact trainsnewswire@firecrown.com. Share this article"
+  },
+  {
+   "title": "CMA CGM drops Huelva from weekly ALGOM service",
+   "url": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/",
+   "source": "Container News",
+   "published": "2026-12-06",
+   "category_hint": "container_leasing",
+   "feed": "rss:container-news.com",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "CMA CGM has removed Huelva from its Euronaf Loop Oran Mostaganem (ALGOM) service, which links Spain and France with Algeria. The weekly service uses vessels of around 1,100 TEU. Under the revised rotation, ships sail from Barcelona to Marseille and Valencia before calling at the Algerian ports of Oran and Mostaganem and returning to Barcelona."
   },
   {
    "title": "CMA CGM drops Antalya and Iskenderun from EMED2 service",
@@ -32,8 +97,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": "CMA CGM has removed the Turkish ports of Antalya and Iskenderun from its weekly East Med Express 2 (EMED2) service. The carrier operates the loop with two vessels of around 1,000 TEU each. The revised rotation is Beirut → Port Said → Alexandria → Alexandria → Limassol → Tripoli (Lebanon) → Lattakia → Beirut."
+   "excerpt": "CMA CGM has removed the Turkish ports of Antalya and Iskenderun from its weekly East Med Express 2 (EMED2) service. The carrier operates the loop with two vessels of around 1,000 TEU each. The revised rotation is Beirut → Port Said → Alexandria → Alexandria → Limassol → Tripoli (Lebanon) → Lattakia → Beirut.",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Namsung adds fortnightly Oita call to South Korea–Japan service",
@@ -45,21 +110,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": "Namsung Shipping will add Oita to its BJ1 service between South Korea and Japan. Oita will alternate with Hakata as the final Japanese port before the vessel returns to Busan, giving Oita a call every two weeks. Namsung operates the loop with one 1,000 TEU vessel. Under the revised schedule, the ship will sail from Busan to Hiroshima and make the first of two calls at Iyomishima. It will then visit Matsuyama and Imabari before calling at Iyomishima again and continuing to Mizushima. From Mizushima, the vessel will sail to either Hakata or Oita, depending on the rotation, before completing the round trip to Busan."
-  },
-  {
-   "title": "Maersk to launch Jakarta–Tanjung Pelepas shuttle and add Subic Bay to PH1",
-   "url": "https://container-news.com/maersk-to-launch-jakarta-tanjung-pelepas-shuttle-and-add-subic-bay-to-ph1/",
-   "source": "Container News",
-   "published": "2026-12-06",
-   "category_hint": "container_leasing",
-   "feed": "rss:container-news.com",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "first_seen": "2026-12-06",
-   "excerpt": "Maersk will expand its Indonesian feeder network in late December 2026 with a weekly shuttle between Jakarta and Tanjung Pelepas. The carrier will deploy a single 2,500 TEU vessel on the new service, which it will market as IN3. A second change will follow in early January 2027, when Maersk adds Subic Bay to its weekly Northeast Asia–Philippines service (PH1). The new call will give PH1 two successive stops in the Philippines, with vessels sailing from Manila to Subic Bay before heading to Nansha. Four vessels of around 2,400 TEU each will operate the revised PH1 rotation. From Busan, they will call at Tianjin, Qingdao and Ningbo before sailing to the Philippines. After Manila and Subic Bay, the ships will call at Nansha and Hong Kong before returning to Busan."
+   "excerpt": "Namsung Shipping will add Oita to its BJ1 service between South Korea and Japan. Oita will alternate with Hakata as the final Japanese port before the vessel returns to Busan, giving Oita a call every two weeks. Namsung operates the loop with one 1,000 TEU vessel. Under the revised schedule, the ship will sail from Busan to Hiroshima and make the first of two calls at Iyomishima. It will then visit Matsuyama and Imabari before calling at Iyomishima again and continuing to Mizushima. From Mizushima, the vessel will sail to either Hakata or Oita, depending on the rotation, before completing the round trip to Busan.",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "MTT Shipping orders four feeder ships from Linhai Huipu",
@@ -71,8 +123,60 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": "Malaysia’s MTT Shipping has ordered four containerships from China’s Linhai Huipu Shipbuilding. The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU. Linhai Huipu delivered six ships to MTT Shipping in 2024 and 2025, including four 500 TEU vessels and two 1,200 TEU vessels. A further four 1,400 TEU ships from an earlier order are due in 2026 and 2027. The latest order brings the number of 1,400 TEU vessels MTT Shipping has commissioned from the yard to six. MTT Shipping also has six larger containerships on order at Wuhu Shipyard. Those vessels, each with a capacity of 3,300 TEU, are due for delivery in 2028 and 2029."
+   "excerpt": "Malaysia’s MTT Shipping has ordered four containerships from China’s Linhai Huipu Shipbuilding. The order comprises two 1,100 TEU ships and two 1,400 TEU ships, with a combined capacity of 5,000 TEU. Linhai Huipu delivered six ships to MTT Shipping in 2024 and 2025, including four 500 TEU vessels and two 1,200 TEU vessels. A further four 1,400 TEU ships from an earlier order are due in 2026 and 2027. The latest order brings the number of 1,400 TEU vessels MTT Shipping has commissioned from the yard to six. MTT Shipping also has six larger containerships on order at Wuhu Shipyard. Those vessels, each with a capacity of 3,300 TEU, are due for delivery in 2028 and 2029.",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+   "url": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/",
+   "source": "The Loadstar",
+   "published": "2026-12-06",
+   "category_hint": "container_leasing",
+   "feed": "rss:theloadstar.com",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "https://youtu.be/nYn4ym2_uts In this episode of The Loadstar Podcast, we unpack the latest developments across ocean and air freight as the industry prepares for 2027. The Loadstar managing editor Gavin van Marle joins us to discuss the failure to reach an agreement on the IMO’s Net Zero Framework at MEPC 85, the gradual return of container shipping services through the Suez Canal, fears of vessel overcapacity and the looming increase in bunker adjustment factors. Meanwhile, Aevean’s head of consulting, Maarten Wormer, explores the evolving demand dynamics of ecommerce and AI-related shipments, why airfreight rates remain elevated, and how a fresh round of proposed US Section 301 tariffs could reshape global air cargo flows. Plus, the latest ocean and air freight rates and a look ahead at what could shape the market in 2027. Have an account? Enter your existing login details below. New to The Loadstar? Enter your email and choose a password. Not sure? Use the \"Forgotten your password?\""
+  },
+  {
+   "title": "Transnet declares force majeure after cyberattack hits five terminals",
+   "url": "https://splash247.com/transnet-declares-force-majeure-after-cyberattack-hits-five-terminals/",
+   "source": "Splash247",
+   "published": "2026-12-06",
+   "category_hint": "container_leasing",
+   "feed": "rss:splash247.com",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "Transnet declares force majeure after cyberattack hits five terminals South Africa’s Transnet Port Terminals (TPT) has declared force majeure after a cybersecurity incident disrupted operations across all five of its container terminals. The terminals affected are located at Durban, Cape Town, Ngqura and Port Elizabeth. The state-owned port operator detected malicious software on Friday, prompting it to isolate its Navis terminal operating system and quarantine affected servers. While the cyber threat has been contained, prolonged system downtime has forced Transnet to invoke force majeure provisions in its customer agreements. Cybersecurity specialists have begun restoring the affected systems, with reefer containers being given priority and alternative operational arrangements being made with customers at individual terminals. Transnet said its latest assessments indicated that no company data had been compromised. The independently operated Durban Gateway Terminal, run in partnershi"
+  },
+  {
+   "title": "Germany’s CST books MR tanker pair in China",
+   "url": "https://splash247.com/germanys-cst-books-mr-tanker-pair-in-china/",
+   "source": "Splash247",
+   "published": "2026-12-06",
+   "category_hint": "container_leasing",
+   "feed": "rss:splash247.com",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "German tanker owner and shipmanager Chemikalien Seetransport (CST) has ordered two MR product tankers at China’s Nantong CIMC Sinopacific Offshore & Engineering (CIMC SOE), stepping up its fleet renewal programme following a string of secondhand disposals. The Hamburg-based outfit, controlled by the Krämer family, signed the shipbuilding contracts in Shanghai, with the 49,900 dwt vessels scheduled for delivery in the fourth quarter of 2028 and the first quarter of 2029. The newbuilds will feature scrubbers and energy-saving devices, including fan ducts and propeller cap fins, designed to improve fuel efficiency. No contract value has been disclosed, although Clarksons figures in mid-November put the benchmark MR tanker newbuilding price at $52.5m, up around 8% year-on-year. CST is the previously unnamed European customer behind part of a 12-ship MR tanker programme revealed by the Chinese shipbuilder last month. Splash reported in November that the yard, part of Hong Kong-listed CIMC E"
+  },
+  {
+   "title": "Drewry: Intra Asia Container Index Up 1% Last Week",
+   "url": "https://www.hellenicshippingnews.com/drewry-intra-asia-container-index-up-1-last-week/",
+   "source": "Hellenic Shipping News",
+   "published": "2026-12-06",
+   "category_hint": "container_leasing",
+   "feed": "rss:hellenicshippingnews.com",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "Drewry: Intra Asia Container Index Up 1% Last Week Drewry’s Intra-Asia Container Index (IACI) rose 1% to $1,513 per 40ft container, its fourth consecutive weekly increase. The index went up mainly due to rate increases on the long-haul trades and transhipment hubs. The pre-Chinese New Year (CNY) peak season has started strongly, with space tightening on most Chinese export routes. See detailed commentary below. IACI increases for fourth consecutive week • The Drewry Intra-Asia Container Index (IACI), a benchmark widely used by procurement teams, rose 1% to $1,513 per 40ft container, its fourth consecutive weekly increase. The index went up mainly due to rate increases on the long-haul trades and transhipment hubs. The pre-Chinese New Year (CNY) peak season has started strongly, with space tightening on most Chinese export routes. • Spot rates from Greater China to South Asia and the Middle East remained elevated, while rates on most routes from Shanghai to Southeast Asia declined. This"
   },
   {
    "title": "CP, Consolidated Fastfrate tighten partnership bond (12/6/2001)",
@@ -85,22 +189,36 @@
    "category_hints": [
     "rail_industry"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
-   "title": "American dream in Germany: The Miniatur Wunderland U.S. layout",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkFONDR3eGIyTV9MLXBpeFFVQlBsYkJKazBNaWpHWGJyeWMxZE9FTnhVM1NhdDdKRWxtUTBGTDBrdGw2b2otTDBBdE5OeTN1UUdWc25GTmNwQS1JVXA4WXZWUi1jV0RHOXZiN3JBRjl1TnNpS3FSMTlNWEZYOUw5ZDJZUlEtNW9EcEdiUUZma3hiXzdKbDc0VWZrbXhySzRGcTdEeXg0VzhZX3BhLV82UDZJa0cwdw?oc=5",
-   "source": "Trains Magazine",
+   "title": "Akiem strengthens its long-standing presence in Czechia and Slovakia",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0hEXzZ5QVB5VWg0MVFWelFZeW1lZk1ETFpVMHVKWTl2dWliRW5KTE9nTjJUME5rVnBncTJlUHE1cURXRU40cUgzU3ZUWlpaMC0wSTZaLWNZeVpGSVJ6eGtIMUZicDhBOXQwUnpZWEU1aFhkSkc2dkVlYklRVUs4d3JUNHhwVU1ZUE5QMTJGX05oX2dPd1p2WjUwMDV4RktVODB2QUJSQUg5aE1NU2xfUQ?oc=5",
+   "source": "RAILMARKET.com",
    "published": "2026-12-06",
-   "category_hint": "rail_industry",
+   "category_hint": "eu_railcar_leasing",
    "feed": "gnews",
    "snippet": "",
    "category_hints": [
-    "rail_industry"
+    "eu_railcar_leasing"
    ],
-   "excerpt": "",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "European rail freight demands action, not targets",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2hOakNFbWFDZjRGWmJMRTRrUFFiVUphNXZfaW11RTVDaEoySm9kNjdXNFhaMGN2aS14bzB2REVUNy0xc3lrd3FSMk43S3ZLM1hfOElHR3BXRUFwV0ZzWll0M2hxQm9YQjhhRnRjanJEY29zWGJzYl9CcW5yczlmQmVuUk53cVpfZVUxR1JCa2txNGNfa09jTF9Scw?oc=5",
+   "source": "RAILMARKET.com",
+   "published": "2026-12-06",
+   "category_hint": "eu_railcar_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "eu_railcar_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "KKR Could Win $350M Washington State Commitment for Third APAC Infrastructure Fund",
@@ -113,8 +231,8 @@
    "category_hints": [
     "alt_investment"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "GATX Corporation (GATX) Stock Price, News, Quote & History",
@@ -141,8 +259,8 @@
    "category_hints": [
     "rail_industry"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Quang Ninh Customs intensifies control and combats smuggling during the year-end period.",
@@ -159,8 +277,8 @@
    "first_seen": "2026-12-05"
   },
   {
-   "title": "CU Lines to operate Red Sea Express alone after X-Press Feeders exits",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGtLNU40NmFsTl9HbGhOYTRCVzVmTlRFa1o3N0xCelhRX0k0LTZ6ajI3ZGVpd0JISVlOcnh6SVpmZjJqQVJiMzBGS2ZqdWtPeGpiXzUtRVdOck92Skt4WWxOYTQ3MmtCaUVSeTkyYmhrR1dEa0o2QzZwREZUamFRZ2ZOendTelBuN0pXQ1NnZWVjcmVidThZakdiVUZ4dw?oc=5",
+   "title": "Folk Maritime adds Yang Ming and Arkas as slot charterers between Egypt and Jeddah",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTMxTmVqZ1J5WWFOc2JmRHM3ZURrN3E1TWZzd3d0eXJCQVFMajEtTXlXcUFQbmtWSkZrcWpfVnAtT3pzbDB4UTRBU2NlOFkzWnFxLS14SjdUQ2ZaTU1wVG9QWGs1c0xxVVp3SlVyU0hqZ19jX1VWdy1sSDBRNjJlR0FFdm96VEd6M3VKWXNHZ2V1cEVOT0lRMG5pMzhaQV90NHBEVmxyUElzZnl2ZHRV?oc=5",
    "source": "Container News",
    "published": "2026-12-05",
    "category_hint": "container_leasing",
@@ -169,7 +287,7 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
+   "first_seen": "2026-12-07",
    "excerpt": ""
   },
   {
@@ -183,8 +301,8 @@
    "category_hints": [
     "eu_railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Brookfield Infrastructure Partners Inc. (BIP) Stock Price, News, Quote & History",
@@ -240,71 +358,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "title": "American dream in Germany: The Miniatur Wunderland U.S. layout",
-   "url": "https://www.trains.com/mrr/how-to/model-train-layouts/american-dream-in-germany-the-miniatur-wunderland-u-s-layout/",
-   "source": "Trains",
-   "published": "2026-12-04",
-   "category_hint": "rail_industry",
-   "feed": "rss:trains.com",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "Hamburg, Germany’s top tourist attraction is a model railroad. Miniatur Wunderland is not just any model railroad, but a 6,104-square-foot, 4.6-million-dollar marvel that attracts nearly a half-million visitors annually. Since Model Railroader’s previous visit (“Miniature Wonderland,” February 2004), the 65 modelers on Wunderland staff have added something new – a 1,076-square-foot “American room” that includes everything from 48-foot-long HO scale coal trains down to tiny animated vignettes, like a diver being chased by a shark. It’s a whimsical cross-section of the United States as seen through German eyes (a surprising number of us drive monster trucks, it seems). Pulling it off required some serious modeling. Miniatur Wunderland’s Erhard Baltrusch takes us inside the creation of the famed exhibit’s new attraction. – Carl Swanson Although our Miniatur Wunderland exhibit space, located on the fourth floor of an ancient brick warehouse has a great deal of room, we still had a difficul",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 49",
-   "url": "https://www.hellenicshippingnews.com/vhbs-new-contex-container-ship-time-charter-assessment-index-week-49-3/",
-   "source": "Hellenic Shipping News",
-   "published": "2026-12-04",
-   "category_hint": "container_leasing",
-   "feed": "rss:hellenicshippingnews.com",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "excerpt": "VHBS New ConTex Container Ship Time Charter Assessment Index Week 49 The container charter market is heading into the final weeks of the year in remarkably good shape. Despite the approaching festive season, Download PDF Source: Verband Hamburger und Bremer Schiffsmakler e.V",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "title": "Infinity Asset Management names two new equity partners",
-   "url": "https://alternativecreditinvestor.com/2026/12/04/infinity-asset-management-names-two-new-equity-partners/",
-   "source": "Alternative Credit Investor",
-   "published": "2026-12-04",
-   "category_hint": "alt_investment",
-   "feed": "rss:alternativecreditinvestor.com",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "Infinity Asset Management names two new equity partners Infinity Asset Management has named Elizabeth Dumbill and Paul Wogan as equity partners. The fund manager said the appointments come as it looks to strengthen its market position and expand. “I am delighted to welcome Liz and Paul into the ownership of the business as equity partners,” said Sarah Butler, managing partner of Infinity. “They have each made an enormous contribution to Infinity’s success and have consistently demonstrated the values, professionalism and commitment that define our firm.” Read more: Pimco hires former Apollo partner to lead global capital markets Dumbill has been investment director at the firm since 2020, while Wogan, its business development director, joined in 2018. “I am incredibly proud to become an equity partner at Infinity Asset Management,” said Dumbill. “It is an exciting time for the business, and I look forward to continuing to work alongside our talented team to deliver exceptional outcomes",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Vanguard to build private markets target-date fund with Blackstone and Wellington",
-   "url": "https://alternativecreditinvestor.com/2026/12/04/vanguard-to-build-private-markets-target-date-fund-with-blackstone-and-wellington/",
-   "source": "Alternative Credit Investor",
-   "published": "2026-12-04",
-   "category_hint": "alt_investment",
-   "feed": "rss:alternativecreditinvestor.com",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "Vanguard to build private markets target-date fund with Blackstone and Wellington Investment manager Vanguard is developing a target-date fund that includes both public and private market assets. The fund is being created in partnership with Blackstone and Wellington Management, following the establishment of its tie-up with the firms in spring 2025. The firm did not disclose a launch date, fees or target allocation. “As the needs of employers and retirement savers continue to evolve, Vanguard is exploring new ways to help investors save for retirement, including the potential role of private assets in retirement portfolios,” said Lauren Valente, managing director of Vanguard Workplace Solutions. The move comes as managers seek to offer private markets investments to retirement savers. Since an executive order aimed at widening access to alternative assets in 401(k) plans was signed in August 2025, firms have set up defined contribution teams, struck partnerships and launched new funds",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Woori launches second $250m global private debt fund",
-   "url": "https://alternativecreditinvestor.com/2026/12/04/woori-launches-second-250m-global-private-debt-fund/",
-   "source": "Alternative Credit Investor",
-   "published": "2026-12-04",
-   "category_hint": "alt_investment",
-   "feed": "rss:alternativecreditinvestor.com",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "Woori launches second $250m global private debt fund Woori Financial Group has launched its second global private debt fund, worth around $250m (£192m). The vehicle is backed by Woori Bank, Woori Private Equity Asset Management and Natixis Securities, according to South Korean press reports on Friday (4 December). Read more: Partners Group closes $1bn private credit mandate with Asia investor The firms said the launch follows their inaugural private debt fund, which has deployed around $250m into core infrastructure assets in North America, Europe and Australia, including data centres, power grids and renewable energy. The second fund broadens its investment currencies beyond the US dollar and euro to include the Japanese yen, Australian dollar and sterling. The firms said this would spread foreign exchange volatility risk and give the fund greater flexibility to invest in high-quality global infrastructure and energy assets. Read more: DWS expands APAC alts team with JP Park hire The ",
-   "first_seen": "2026-12-04"
-  },
-  {
    "title": "GATX Expects 2026 Earnings Above Guidance Top",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVmIwMXVZYTRBODlWZklmVHlxUWxLMVMxTUxrakRHLWVYbi04Qm9SWUpjWktMU1NsMUNoYzZPeTBGMUVnbW9rVmE3cm56dlJuNTNHT0JQMDY0NFRIUlVvMlNZWW5OUkpvMjk4Y0FYTlNEWUpkck1BZ2EyZXpSZkpaTUtmTGlLUms?oc=5",
    "source": "Wisevoter",
@@ -333,6 +386,20 @@
    "first_seen": "2026-12-05"
   },
   {
+   "title": "GATX Corporation to Present at Bernstein Insights - 5th Annual Industrials & Energy Forum",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVW1MbmRwbzlpcGVkdWRUczN4Zi1RREs3a010aUlhdkFBN2xVbnczUnlaTnZYWkVRNmpRV094Ym5Mb084VnZ0eTUyaERKMjcwQm4tTks2bFpSTGV1OFA3TTVicGM4aEEza2xodXB4c2lxR2taX0RDRlBwUHgyM1h3SWpVQzRyZTEwd2hCbjhoUlUyQ0U2RkNLSzFVenRHVkc2dXc?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-04",
+   "category_hint": "railcar_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "railcar_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "Trinity Industries Inc (TTA.SG) Seasonal Returns Chart - Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40dDd6a2pwdzJncDl1R0VOWUhDa2VVbUdTM2ZQS1BvZjVXYUJEVFNHMmdHT1FCMW1qdkVxNkJNUUp3cXN0bzRNSGpTMkhCdlZEWmlLTUpoU3VtWmJKNHlEUGJwc2o?oc=5",
    "source": "Yahoo! Finance Canada",
@@ -345,20 +412,6 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-05"
-  },
-  {
-   "title": "GATX Corporation to Present at Bernstein Insights - 5th Annual Industrials & Energy Forum",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdmNyYWtRYTU3cUk1RWZzWUR5QWt6VS1oSDlqV1QyLWRpQU51MjI2LU1ndUVyblJ2U2RNY01uNGVvcFl2d3Buc21hOFFoWmEzMUdSTWgxNy16UnhMeWZIa2NmLVJidGlxdnFKNDFrTlBLQWtZWFBfYURLU04xS2ZVR0w3a21jQzFzclhNUXFmdklydG5xRkR1eXluX3JzN1JtS3dxZHZaNVQycjh5TnFXM0Z5TXdvb3BOcU5lZmtJcmFjeUZtVDJQejAwcUdnOWdZMl9kMFZmZGgwYS1S?oc=5",
-   "source": "Business Wire",
-   "published": "2026-12-04",
-   "category_hint": "railcar_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "railcar_leasing"
-   ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
   },
   {
    "title": "TSB: Broken Rail Caused CPKC Derailment, LPG Release in B.C.",
@@ -417,34 +470,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "title": "Wooden Signs",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UTk9NV25Hb1FoSllRXzF3Y1oyYVZtX1p1UlVUNGZXNVdnQVZSUV9Jc3hURnkwZlk1MGVib2o1MTlVcVRfUFZ4dC1zWXJpVlItMTNkdHB6enJiTG94?oc=5",
-   "source": "Trains.com Store",
-   "published": "2026-12-04",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Wooden Signs – Page 2",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SdlM5SkFfOUxqS2MydURrMGluLTQ3SjBGN2Z0bWE5NkxrVTdmMmNYOUpwVFRsVnhtWVhRckZ5RXRwM2ZmZ3JlWHA3My1wUXl0bFZwRTdQSm55ZHJMMDR5OG9YV2hLQQ?oc=5",
-   "source": "Trains.com Store",
-   "published": "2026-12-04",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
    "title": "17-Ton Weight Limit Posted on Washington Crossing-Pennington Rd Bridge Over CSX Railroad",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2Ukk3V2VjRk5aRUtyQnBoQjNXeG9wNmdwbm01ZHJvc1JaU0N1Q2dHcHM4Vlo4M0Z2NHdHeGFDT0E1bGc1R1VPWkFpS01FZHFOREVSVEYzQWdfZzEtTm1DUHgwSVBmWWs?oc=5",
    "source": "Township of Hopewell",
@@ -485,34 +510,6 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Final two LNG carriers in QatarEnergy series named Al Mazrooah and Qaffal",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUFVTQWRuaC1mOEpmYXl1bVlUdERPUkRjY3RZenEwbW5TQm5GZ2QtZjViNG1BYkR2UmtEenBndWVlcXNCRjVKT2VPUksxcHhPdnNSYlhTNUw4VS1sRVRjRVNNbzY0eUZPTjFJd1g2TElKM3h4NElJdWFUUW0xdzlIWlZNZ0ZlQ3JsaWkyODJMM1hwNWlhWmV6b2xLTXc2ckVrbVpF?oc=5",
-   "source": "Container News",
-   "published": "2026-12-04",
-   "category_hint": "container_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "title": "CMA CGM launches new rail service connecting Montoir and Le Havre",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLUkxbXlicDYzV3lRZFA3ZnM3Wmt4YThsZHl1TnRibHNudWJJb2NlVy1aQ0l4SzUxMmZQNGRZWmtNZk9PRklNb0xJYVZfaS1IdGE2VWJwZ3BxU2t2eUxEdmhXS1FOcUh0aE9NeWZvc09rM1R4T0J3OVI2emlGYlozLU84RFoxc1ZaLWp3N1FHNmwwRmpiZGRZMw?oc=5",
-   "source": "Container News",
-   "published": "2026-12-04",
-   "category_hint": "container_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-06"
   },
   {
    "title": "MSC and Zim Could Face FMC Civil Penalties Over Non-Disclosed Agreements",
@@ -585,20 +582,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "title": "How Switzerland gives standard freight wagons a piggyback ride on metre-gauge track",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0hGcEtlMUFGY1Q5TEZKSnBPd1Y0VFFMVE9FWndJSXpURzhwSXhFUGFKOFN2WWgzcFRqbWZYWXhJNEpWZnJVWnZvekR2REJhYmRVQjZ1VlFucVh3UjR5LXoxR05CQ3Y0WDc0WnhYOENIZGxXdkpJLThQNGw3cnVIejctM0lwb0lMcGgwSFM5VWRzM2tiUkhVMzYtcTA1RUtBSzQ3Ym5kSUN5WURGWmt5Nl9vakI4eW5iUVlnd08xeHRDY3M?oc=5",
-   "source": "Interesting Engineering",
-   "published": "2026-12-04",
-   "category_hint": "eu_railcar_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "eu_railcar_leasing"
-   ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
-  },
-  {
    "title": "Rastatt tunnel finally opens, clearing a Rhine-Alpine freight bottleneck",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVTVOanJWMHRlYnVINlVGNklVUEZCWmY1M1dSdWhkMHBEQ2lSemhOT2w3MWJoamxEYzhIaS1BelMtMDh2REsyV1dpQjRMZkxNeU5aS1JUN1MxWl9YTFc4REdMTkxBRlRLUDVtQjB2WVk5VFNyZlRSZmp0ak1yT2hNRHY5ZUptaHVGZTZPSWs5THVra0g3cER2SFlnNFZCV0lucjBQV2FZbjZyTU9oa3Y4dUtEbGNTN2JmaXNEb2FlTTc?oc=5",
    "source": "RailFreight.com",
@@ -616,20 +599,6 @@
    "title": "Two derailments in a single day put Bulgarian rail safety in doubt",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONHF2S0x4M1h5NmEyUFl2YVBsSkREanJLZkt3S3h5M1ZCOXJPdWNCZEFTb0twLW5Hc1pRQUtvZmtRZ1JKX0RWbzNhZEw3azdSbE9yTEhOemFNTDd0NHdmbFVYVnVRVHNMUU1MWnpHZDdyR1dQNWZaWTNhRXh0ZVo0TFBGa19IaVUydlFsUlloZE5Qc3JLMWlIcXhqWTZpaW1JNDFzX2UzSFdDb0JMZ3pncU1wV0VUTlJ5TXc?oc=5",
    "source": "RailFreight.com",
-   "published": "2026-12-04",
-   "category_hint": "eu_railcar_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "eu_railcar_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Topic: Josef Meyer Rail",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2bjlReF9ndUQwdEFJOWJfM3U0eks4YUdxNjRILVBrQ0FweTZBZWwtc0dod1Z2TVB2MUx1MnBJNWkyVl9LSjF0Y2szb1BRUnh5UndDWnJQLUNOQTdZMEpxclVB?oc=5",
-   "source": "Railway Gazette International",
    "published": "2026-12-04",
    "category_hint": "eu_railcar_leasing",
    "feed": "gnews",
@@ -669,6 +638,20 @@
    "first_seen": "2026-12-05"
   },
   {
+   "title": "Log in - Railway Gazette International",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOemd1aXNCVklLaEVMU3NzT2p4ZWM0SDUxNk5hN1VBYzBzU3hxcC1TOFdBdjAyUzNVYk9FYnpoeUlnS0didDFEVTZzWDgzREJPOUc5VmM2QVl5OHlqbWltTmpaQUNNR1R4a0Y4QjVZU2dHZ0lNMFdEUk5aMktPY1hfRUdoWWFfeDl4aHR6N2FCb2FmbFUxMzBNWlFNM2dIUGoyNUFwTEgxU3FxVG9PdHJYbUdES3ZyT1h0MjVublY4SXlXMTF2b3JTdldWRHVUTm5tOEJjSThB?oc=5",
+   "source": "Railway Gazette International",
+   "published": "2026-12-04",
+   "category_hint": "eu_railcar_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "eu_railcar_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "Pathward Secures Spot on Monitor’s 2026 Bank 50 for Equipment Finance Excellence",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUC03c3J5RmpQY1pUNnNUYWtCYXZwbDR0MGxEMV90clpadzZvSlJDOC02a0RrbnFxak9hVmVRbTBDOFdBNWtoLXJVNzFjRFJvY21BendhVWgyY1pQQXd4SnNjOG9aTDI0ekFEOEVlbk84T0JhUGI1VFFTV1RnS3hPWFVkNzlOLThw?oc=5",
    "source": "FF News",
@@ -679,8 +662,8 @@
    "category_hints": [
     "alt_investment"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Woori launches second $250m global private debt fund",
@@ -707,8 +690,8 @@
    "category_hints": [
     "alt_investment"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Union Pacific CEO looking to make deals to help advance rail merger with Norfolk Southern",
@@ -762,45 +745,6 @@
     "container_leasing"
    ],
    "excerpt": "",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "title": "NXT Capital provides senior credit facility to Trinity Hunt",
-   "url": "https://alternativecreditinvestor.com/2026/12/03/nxt-capital-provides-senior-credit-facility-to-pe-firm-trinity-hunt/",
-   "source": "Alternative Credit Investor",
-   "published": "2026-12-03",
-   "category_hint": "alt_investment",
-   "feed": "rss:alternativecreditinvestor.com",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "NXT Capital provides senior credit facility to Trinity Hunt Private credit firm NXT Capital has closed a senior credit facility, supporting the expansion of advisory platform Stonefield Economics, which is backed by private equity firm Trinity Hunt Partners. “We are pleased to partner with NXT Capital in support of our investment in Stonefield Economics,” said John Martin, principal, Trinity Hunt Partners. “We look forward to working together as the company continues to expand organically and through add-on acquisitions.” Read more: Silverstreak provides $20m private credit facility to Fingular NXT Capital acted as administrative agent on two acquisitions by Stonefield Economics. The amount underpinning the credit facility was not disclosed. Read more: NXT partners with $50bn wealth firm Stonefield Economics is an economic consulting and dispute advisory platform specialising in economic damages analysis, forensic accounting, and business valuation. Its clients include law firms, corpo",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Partners Group launches alternative evergreen fund with Canadian BMO",
-   "url": "https://alternativecreditinvestor.com/2026/12/03/partners-group-launches-alternative-evergreen-fund-with-canadian-bmo/",
-   "source": "Alternative Credit Investor",
-   "published": "2026-12-03",
-   "category_hint": "alt_investment",
-   "feed": "rss:alternativecreditinvestor.com",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "Partners Group launches alternative evergreen fund with Canadian BMO Private markets firm Partners Group has launched a new alternative evergreen fund with Canadian asset manager BMO Global Asset Management (BMO GAM). The Altitude Partners Group Diversified Royalties Fund is designed to provide Canadian accredited and institutional investors with exposure to an existing diversified portfolio of global royalty-based investments. The fund is structured as an open-ended mutual fund trust and is expected to offer monthly subscriptions and quarterly redemptions. Read more: Partners Group rolls out global special opportunities strategy It will provide exposure to royalties and royalty-related investments across sectors such as entertainment, pharmaceuticals, energy transition, brands, sports and other emerging areas where royalties may be possible. “Investors are increasingly seeking alternative sources of return and diversification beyond traditional stocks and bonds, and royalties have eme",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Goldman: “AI has entered its credit era”",
-   "url": "https://alternativecreditinvestor.com/2026/12/03/goldman-ai-has-entered-its-credit-era/",
-   "source": "Alternative Credit Investor",
-   "published": "2026-12-03",
-   "category_hint": "alt_investment",
-   "feed": "rss:alternativecreditinvestor.com",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "Goldman: “AI has entered its credit era” The artificial intelligence (AI) build-out is increasingly relying on borrowing, with hyperscalers’ cash flows increasingly insufficient to fund their capital expenditures, according to Goldman Sachs Asset Management’s (GSAM) 2027 investment outlook. “We believe 2027 is the year AI has to prove the spending pays off,” the report said. Read more: AI infrastructure buildout ‘reshaping’ private credit opportunity set GSAM notes that to protect itself against any risks, it lends against binding contracts and hard assets, in deals built to hold up and deliver income even if the AI story disappoints. “The critical question in AI financing is whether the structure can hold up if revenue growth falls short of expectations,” said James Reynolds, GSAM’s global co-head of private credit. “We look for contracted cash flows, strong counterparties, adequate equity cushions and debt that is repaid within the life of the underlying assets,” he said, adding that",
    "first_seen": "2026-12-03"
   },
   {
@@ -917,20 +861,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "title": "CPKC’s Creel hails growth of MMX service, sees similar future for SMX",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkdNYTJoc1pvWm5BMDJZc1QyTkxfZ2t0VUkwWHR6VXZaZk5aN2NEVWlINnBTZXZGUEhMMC1FVXV0RW83cTV4THZKVFoxbGU5eWRQU3AzTi1zdU4zX2R2Wjl3UlpTVzNfNkpQMVdubWZ0cndiNnlIX3VSVTRZem02dmdmdTBLVElpX3FSQnMwZm4tN2ZYLWJBdmE5RjY0SEJaVTNxZnBNQlpaLXo1bWw1Nw?oc=5",
-   "source": "Trains Magazine",
-   "published": "2026-12-03",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-06"
-  },
-  {
    "title": "Union Pacific CEO looking to make deals to help advance rail merger with Norfolk Southern",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUx1alRIZGhnUTVjMUpLeV9HMktoSVM0eDl6Q2pTbl9hVFlQOWk5a3VteVZkMmdkMVhBSEY3c0dPZlRQTnAwZWl3S3VmU2UwTlNrdUQtR1FHQ3p3YmUwd2NHSlktY2hPajN5UkVkbkszX2NJSDQwUHNqYk9KSXdhYmQxMktyVEU2Yk5DYTNQb2xKdFdWZWRQRnN6bGs?oc=5",
    "source": "Yahoo Finance",
@@ -941,8 +871,8 @@
    "category_hints": [
     "rail_industry"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Suez Canal container ship traffic hits post-crisis high in October",
@@ -957,20 +887,6 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-03"
-  },
-  {
-   "title": "Asian delegates tour liquefied CO₂ carrier EXCOOL in Yokohama",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSm0wdnVELTBNblh1UnFtd0VZYmZtOWFEak50eTY4STVLMDA4aGtjaERmMXd6RjhBRUlaMFlUdy1hWUY3Rmp0aTE1TUVOdTgxUkpsS1B6T2dIcm1kcDFlMndsN0h3MFdmaTF0dl82TjdLU2JhM3hDSExxUnNtdXkxZHNfU0RKR2xqVldxeDdURmdxR2M0aW01bC1ROEhWZw?oc=5",
-   "source": "Container News",
-   "published": "2026-12-03",
-   "category_hint": "container_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-06"
   },
   {
    "title": "News FMC chair promises clampdown on 'egregious charges' by liners",
@@ -1067,8 +983,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Switzerland drops unilateral wagon wheel rules in favour of European regime",
@@ -1113,20 +1029,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "title": "Topic: FOT",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pVW9UM3VvM21Wbzk4QmxDcG1XV2xkTWdvTUVzSUpncmFXcDVNYzJvYV9VRklGOHJ5RXFGTV9wZzNaZ3Y2Z2pES1BXWHlweVZY?oc=5",
-   "source": "Railway Gazette International",
-   "published": "2026-12-03",
-   "category_hint": "eu_railcar_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "eu_railcar_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
    "title": "Log out - Railway Gazette International",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1duTHNzc0g5WVF5RTVBSFRaVG5Ic1hQRHRTOGEtTUNDS1phYVVjSG1LSW8yTkRySUVhZHg1Wng5dUZwbXkycDlmOWNaUks1VUJJZmUybUh6OC1KVHZGNXh0TzR0ZW1rbHNLbnB0ZUI0R2xqVmFHcXFfakVQWVpQbkgtSmRWaURNMUxXSl9JdnNTc0VtZTZB?oc=5",
    "source": "Railway Gazette International",
@@ -1139,6 +1041,34 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-05"
+  },
+  {
+   "title": "Log in - Railway Gazette International",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmZPZHFxdS16MDhOTVlROVdpTzNVT0xERTc5bTJxT2xEeDVvcmVfMHM0S3hVWFQ1WUJFdXR0LTFtdHlxckI3MG5SNkdGMnQzdmhkR2s1eEhRcWFUc3pwSVk5UHB0VlpaLURlejBuWXhfb2ZPd0duRFRWTzB4Z2tYdUx0Uk5HTmQtaVNuZ0VfWE5OMDBHNVIxc2hIM0pIZ2szUVdGejVwdWoxR05YOTc0X2RVbzJkT2JSWDdZWWhVWTh5Rl9oZFcxTWxRelJ4cEEtbmZ0TENuS09TZTMtbnc?oc=5",
+   "source": "Railway Gazette International",
+   "published": "2026-12-03",
+   "category_hint": "eu_railcar_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "eu_railcar_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "Log out - Railway Gazette International",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFRVUDRxZDBBdmlmd3AwMnQtNGg0TC1JWnhKb2JGYTg0Q3liMXFLblpsTG5PVkUzX0dyd0RnS3dpc0pveWx4UUwzVGdGREs0TEpFVFBZWUI0ekljZnl3NGZnOXB3RVBPcVpEeTN6OURVNS1pZnNZWWZINEV5Y2paYzFRSnI3Y1dJc21qclktNDMyMTc5ZlI4bFk2TGVDZ1B3aUZoNExpVXpRUkpXQUdmTkVaejh1VEptRDBHcXl4ZVpfYkhIVU1ydUw1azJmeVJObE9jY3hlUnh4ZzU1ZFdGVnFFVGpfaEtDcUt6MmVDWVlVRUl0N3FTNQ?oc=5",
+   "source": "Railway Gazette International",
+   "published": "2026-12-03",
+   "category_hint": "eu_railcar_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "eu_railcar_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "Why Pre-Committed Assets Help Infrastructure Flagships Win Allocators",
@@ -1157,7 +1087,7 @@
   {
    "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFdqRm5PSDN5VHlLQmw3WlFfeFpzMlhWelMtOUtEMFRuU01OLUtxcG4zcHNKU2pkZFUxc3YxY05rVTR1WEt2d2FOam5ldWxXMEFDYzIzeFpFNmJIR0p6b3FTWTFPdk5HeFk0Qy1uS2thajRpLUNpYmJYSEJPc0FNaFc2eWpvZkN6VEV6b05hbzBZMEZMZV9VSHJVY2JBUFRNX1J4VEVDQldhWlVMMVNYcw?oc=5",
-   "source": "Bloomberg.com",
+   "source": "Bloomberg",
    "published": "2026-12-03",
    "category_hint": "alt_investment",
    "feed": "gnews",
@@ -1181,20 +1111,6 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-03"
-  },
-  {
-   "title": "PEAC Solutions Closes Record $735.3M Securitization",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWG1iZ2RfN0JsT1pWLWZndUtVSEpMQWFfYjVoZXlMbkhqN2ItdjUwZUtrNzFZa3BNSVB1RDViSFZtNUlyUldxWHp2UHdEcHJDemFGXzhOeWx4RkxvaG1xMWNNdnEwSVRWUk1yRVpmR1RTWnZtdXJleFdlZk9xNUpMSGRzT1QwNjA?oc=5",
-   "source": "industryanalysts.com",
-   "published": "2026-12-03",
-   "category_hint": "alt_investment",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
   },
   {
    "title": "SEC Staff Says Data-Center Bonds Aren't Asset-Backed",
@@ -1295,34 +1211,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "title": "Jacobs Appoints Mark Fallon President and COO",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM2tCb3RjNGtqRlJqN2hRY1dQZTBFVlRKX3U1clZsaDdCUllydFZMUmlqNTZjdENMNjA4cHF4T0xHOEVKbXJ0S3lHSzY5NTMwTTJNcF96Z21tUlJRRUdsR3l4eE9lMEpqQWVGM0tuWVIyMmxRMkhLNFZIX3dLRjAxUnJBd3Q?oc=5",
-   "source": "Railway Age",
-   "published": "2026-12-02",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Rail News - Alaska Railroad approves record capital budget. For Railroad Career Professionals",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMlF1Zjg0dlJ1Y250Q2huWU4zNzk5czFFdXJENUlHMU5TR0diellRZ0VIWGRPc25WV3VYbmh2NnlZYzdkWC05YWxQbGVYeUFZYXM5NHRfZkp4ZERsSmxBSWpxak5pTk9HSTEzTDRIYWtpM1BOVzdVU0lzZ3JDcE1WVm83ek5WcGpLd1hPR3dhVTRtOTJneGdJcUY0WEZkbmFWbkEyQzdDQ1lzRzJtX19SejhTdWdzQnVYRzlZ?oc=5",
-   "source": "Progressive Railroading",
-   "published": "2026-12-02",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "IANA's Reinke a believer in 'taking the bank shot'",
    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYXFvV2xiYlhpQ1ZpQ3JEbW5FQzlxckZvcTVJd0Y4WjVEZ2ZFZEI3TmlNVVFpUnJ1LW53S3FRdWhKQURhdk5aYjdfbFNXOTc3WmpyMm1kMklJNzBNemFycDA1ZW1aVi1tXzF0Y0pnak5Dc255enZheWp6VG95RkI3a1lMbmJNdWlRQktTMkZGYUhNMEFUU2NHWmQtb0djYzZXOTJ0VE83WHZtMUc1Z3d6bktiTEROMmZPZ2FSYTE5UnRPeldJZndybzExa1JTM0NILXpJZHJLWFRQTFlRZlJPbXcxMXJOcGQwZUJuWDFuakpsLUZIempOb1dwTzB3Q2pIWWM1dXJlUENaTXliR0E?oc=5",
    "source": "Progressive Railroading",
@@ -1351,34 +1239,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "title": "Grassroots effort seeks to save endangered Conrail GE diesel",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYU13Z2xnUGJFSjhmNXJ0dFVQbnFXakt3ZG5LLWU0cjZhOU5ZdjFpcWhyenNPQXAxQlBnYkdrTGg0NHN4Q28wYldFZ0oyektpZ1c2OGYxaFM5UUlUWndnOHc5bEJBMHl6dkRHWFhqSWZPN2ZRZG1yRlliUC1hSFlLc3FyZ2pUS0lPTkFQSGllNWVSUDJhTUhqY290Sk12a3pCM0t1bzk0Q25fcmJkVUVBdHZmQUZGdGU3Y2FhSHlkTHZuU1E?oc=5",
-   "source": "Trains Magazine",
-   "published": "2026-12-02",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "Visibility issues led to crew member’s death during shoving at Alabama rail yard, NTSB says",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX1Q5SjQzYm85UXpwbkxjd0pBMk1YZmRXd3lrY0p4OHFlRTJJS2g5ZVZvakFOTHlXazVzWVhpU0NBekRoRTBHUURXaXdpRmFuSkRWLXNmdjczc29FdG5nRjk4UEh0MUY0X0FSRlBvUDUyMTVMNk9EX2JTaWNCOHd3Nkc3NEZ4TTc5NHZic2tIazg0Y0NYNnNlRVZ4anJhQlUyZHJGNzV0c2NUSXZ5Vkd6dnFhVi1TMTJqWHJrVkliNC1vVlBjdXd1WUdxc19Ca1hIcUoxR3RSZFFIbkZj?oc=5",
-   "source": "Trains Magazine",
-   "published": "2026-12-02",
-   "category_hint": "rail_industry",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "rail_industry"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-05"
-  },
-  {
    "title": "NTSB investigating death of CPKC freight train crew member in Bates County, Missouri",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ3hwY25KTmVObllKcEVMZERaUHJHeUlVLTdVX2htQmJwZG5EX0J4bzhhdVlwSzJqNWhIYkhDcF9nQlZ5blphY1JZTGJicmlheW1YdXBTcjltSnlhM2VOdnlOYzFBVnFuRWFMSGlUQUwzd2t1aTRtT0FJWXY4a08tZDd4YWRnX2NoTS02MTZkcS0wS2ZpdDd2akFQUThpclhieDRpbW04aVJCQlBibURJ?oc=5",
    "source": "KMBC",
@@ -1393,20 +1253,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "title": "Gearing up for US-built cranes, PCA gets ready",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQczRYTVpkRE9Gb0VYSmxrNE9TajBrcjFnX0tNQ1gtQ2M4REN3QWZiVWVCVjNYdXZJY3pfaXFyaUhLQlQ0djlrdngydk5URFVCdE81OVFpaG1GcW1DMUN5ckt5M0JvTm9OVkg5blk0M01xR0tvdTRHS1EtRHl6d3EtNUFKS1J5TDVhZU5lMkhrbXdfZDF0WnBqeG02NmFkTTBTX3dhV0tCTTZaMWEzQlh3?oc=5",
-   "source": "WorldCargo News",
-   "published": "2026-12-02",
-   "category_hint": "container_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
-  },
-  {
    "title": "A queen without heirs: why Moscow’s jumbos are lost to the world",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1FnUDRlTGVEdmJZejhNaGl4bHRpbHZFREwwUzRQbmxzQkRQZUJ2MzBZWlZIYmEzYkdSV2hZNG54c19wSlNndEx1aU1Va2xZcDNCZTRoaFRDUjFIUWNZZ0JmV2VEMW1GM0hIWjNMQTVhaWVVV2g1WUcwV3VvQ0FaWm16SUp2WlFfek9JZ1N1Nmg?oc=5",
    "source": "The Loadstar",
@@ -1417,8 +1263,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "US Government Urged to Take Action Against Spain Over Anti-Israel Maritime Policies",
@@ -1574,20 +1420,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "title": "Companion Petition Joins Union Tank Car Co. Tariff Request",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vdzdmZ2dWcUliNjA0b1RBTGpPS0hjeUJUZi0xYzFBclZqc1RyNjFNamt5bmZUUGw2RkpKb3Y2SlNsaldhZTM3OC04RkNzWkh1Rl9reS1kWmJveHh5WW4zYkluLVRua1Jleld0NXV6OFRWSS1NRVJmRWFSS0tIZw?oc=5",
-   "source": "Legis1",
-   "published": "2026-12-01",
-   "category_hint": "railcar_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "railcar_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-02"
-  },
-  {
    "title": "NCRR Invests $150,000 in Rail Infrastructure for JBB Packaging Expansion",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGVkM19wbUF2TmFueVJ5M1hZdVdQOG9EdXJVUUtlQXJmVFIxVHV5azFCd0lPNkFpYllaRDFiMTl4TjJfemZ3Q3pXY19UOVUzYjI1dHBxNV9qOFY1MlpJenkxNlVNWjJyNmZQZlZLM080cnc4QUtpc2VMOFNNWUFaQ2drbEk2eDR4b3g4VWluWDRVN3hwRlQyTzVET0RadVh4MUNqR193SXVidGhIeGpIWVRFQWgwSWJzS3FZV3FhTlRmaHFwcms4?oc=5",
    "source": "Railway Age",
@@ -1683,8 +1515,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "IFSCA weighs container leasing through GIFT City",
@@ -1697,8 +1529,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "SUARDIAZ expands automotive logistics with new RoRo terminal in Gijón",
@@ -1715,34 +1547,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "title": "How changing sources of capital are reshaping the asset class",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa0JnODlCaWszV2EyNlVlaVRRT0NBT3VHZWZEam9PdFJBQWQ4RWpLRzBkelVFdTZVQUxhWW1Xd01PdjA4STZCd2I4OHViSzJwS01WY2l1Z2xKeGQwUWNzdmVUWmRoSjl2SWNxVHFNb1lyWVdIdVBtcmY2YWhlaS0weUdNUlA2dUNaMmZhSkJpQ19CT3I4a1hua1k1SWpuNVJERFFz?oc=5",
-   "source": "Infrastructure Investor",
-   "published": "2026-12-01",
-   "category_hint": "alt_investment",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "title": "The great refinancing wall",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xSFhVTVp2Uk9ORVFVbkZNRlBVUFdCXzR5d09EX0dYZFl0cTVPUllaSENiX1VLc3plZFM0eFg4azZzc0hqS25KTDJxdVhkQ2wzUTM2ZDVvRVExclZYUl85aFBHZndXQWJ4M2VnVWpsUkRIYlB2?oc=5",
-   "source": "Infrastructure Investor",
-   "published": "2026-12-01",
-   "category_hint": "alt_investment",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-01"
-  },
-  {
    "title": "PE-backed Thermal Concepts acquires commercial HVAC and food service equipment firm Hunter Mechanical",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVEU3WjR1YTM1WmtpNDNwWF9mR1ZnQ3hYYktkeHpxdFI3eVFuZHk5aDJPQlRMWTRoaGU2eTBkNHdoQkdDYTdvMkRMMzVSUGp4NjZXVkRNS1d0NHRzSjRZd3k0ZHVpekRDZU5jUEdveGlaX1V6RGxsOGFwRUtJZFpCVERRR1pNMFFiRUxTNER6YjFHS0h3UThHRk0zdmhKSDhLdlJITjgta0w2UnBMQ2VseFBHNUVPSGJ0RFlIYVF4MVVpd09WWXlaY3AweXVpNTM2ZEE2U1o1bV9DSE9GMkE?oc=5",
    "source": "PEI Private Equity",
@@ -1757,6 +1561,20 @@
    "first_seen": "2026-12-04"
   },
   {
+   "title": "WhiteHorse Capital and Stratos Announce Aircraft Leasing Venture",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hZ29vTW1PbVFfeGhnaldHbk5TLWFDVnh4d2JMTkVaZUFKV2VqWjAybWpMTjBEVjFwdzN6VnZhYVVydWFsdnd1MTBpVGtPTTJkemNKNU53Ylk?oc=5",
+   "source": "Webull",
+   "published": "2026-12-01",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "AI firms are increasingly using asset-backed fi...",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRGVlTS1oYVhZckltUF9ENTdwek0wcGx1dHpDa1lrVFhLZWtMbkdyOVBUVzljelFDaVNZbUNxSnlYdW01QU5fLWRXRjBROFM2WFdYQVlvX3FSdXVNOG9GTWZfd21vTm15dEdmY3pobXptdzdUdE5xZFZBTDRBeGl6ZjhRcVlQOW9XRTc5M3JFQUU1dw?oc=5",
    "source": "Pluang",
@@ -1769,20 +1587,6 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-02"
-  },
-  {
-   "title": "Rewriting the rules of infrastructure investing",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNHJnUFpmbmFLR0pjSi04Z0tpUENtalhpUWoxc0RRZHBrTV8zZ3YwUGk5X0haUjlUSUVHeVZISGszNGRWRHVHMVlwTU51TVRyRFZLTmk4enpZU2lva3F0b3NYaXY2QTBHS0Y1b1A0TjFFNTl5dVFtMXdvSGVBR0U1b096LUFlT3ZVNDdPU3p5Q0I?oc=5",
-   "source": "Infrastructure Investor",
-   "published": "2026-12-01",
-   "category_hint": "alt_investment",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-03"
   },
   {
    "title": "Meet the Rising Stars class of 2026",
@@ -1811,20 +1615,6 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-02"
-  },
-  {
-   "title": "The valuation conundrum",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxbEF2RDBXcjVEelkwRW9SRXNBdXVBX1cxTUhxa1lQYkQzMlRLQWktVEQtdXdfYXJmTS04TklfLXpQeDVldkdDY04zTVJ0YlAtVE9WSWZrbmRScG00ZF8tbFkzZWJoSlpmY0ZLakhQdjg?oc=5",
-   "source": "Infrastructure Investor",
-   "published": "2026-12-01",
-   "category_hint": "alt_investment",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "alt_investment"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-01"
   },
   {
    "title": "Schroders on the end of the beginning for the energy transition",
@@ -1967,6 +1757,48 @@
    "first_seen": "2026-12-04"
   },
   {
+   "title": "Out with the old, in with the new on fundraising says Threadmark",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUQyTHVSNEtIYWZWc3pzcEFBVnJDcVhhbG0wR1k2QzJ0MGhWNEhTWXNMQkd4YjRDZzVSNUFLS3BjX2JJaU1oNnBRMDdmQ3FKYmt6NTN2X2w2bUt2UmtTM1hUZS00Q3hBcjkwZEpJLWhSNDJNU3U3ZHRNMkdESF9EU2VyUjl1TnJtOWhMcVNPX1pNV2U4TmdzX0tXakZDVFZUVzRKREhB?oc=5",
+   "source": "Infrastructure Investor",
+   "published": "2026-12-01",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "I Squared Capital on the intelligent future of the built world",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0ZFZG1SVjhudzFncXZuTWpnYml3dG5IWXBxQnJlVVo4X1FzcFRuTldtMkRpOFpINktoZlRIRmVHTU4xU1Y4czVIMW1xMjlHTjQtZ0VvLVlYNG9aTDRZbGRCYmItOWJUUlI5VGZMV1VqUkRJcnI5Mlp0NWI2ejRXREhfN2RwVEdZcVdUUXVYeHcxZnJRSHdQbGlkMGdrSkdHaEZtNA?oc=5",
+   "source": "Infrastructure Investor",
+   "published": "2026-12-01",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "The Rising Stars of Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SOTNfeElmZkd4cmlTUk9DU0tFeUEwZWVvQ2pNaElsSTR0LVpISld6OEN4cVlheGdSQ3JCUzFrZlh4ZktTZEd5andqT0FCcWFTS3paRVFqWU8wanNVbEFRZXV2aTFRZXUwcHAtWUtQYV9KdnNHZ0pHaDFB?oc=5",
+   "source": "Infrastructure Investor",
+   "published": "2026-12-01",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "Colesco Capital AUM surpasses €1.5bn amid backing from European investors",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSE81V2hsa3JCVkNWbDNEOHRZRWxDdW1FeThoeDI1LURLMlNLb1hlLXcyUXRuOXJzdGVTbGg1bWswVllJZnJUcXhRaERoVDlMRklKeXY1VkFYYVA5M2R2M2lrd1gxNUhZZ0RsSzdzanlDeTdKOElaSWpuZTI3WndjeEJoZ0lGYzRlVm5CNXA1aUpGdHRtbUg0eDVUeHVjbkhXYzh6UXVSMExJTGZud3JxY0hPemxVdF9UZkhDQzJyTm5TbkFlSTNTNUtRQmtjYTl5blRrclgzWQ?oc=5",
    "source": "Alternative Credit Investor",
@@ -1977,8 +1809,8 @@
    "category_hints": [
     "alt_investment"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "FreightCar America posts Q3 adjusted loss, reaffirms FY26 guidance",
@@ -2089,8 +1921,8 @@
    "category_hints": [
     "container_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Will Dutch logistics secure €12 million in support for rail freight?",
@@ -2117,8 +1949,8 @@
    "category_hints": [
     "eu_railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Beyond Liquidity: The Evolving Role of Infrastructure Secondaries",
@@ -2131,8 +1963,8 @@
    "category_hints": [
     "alt_investment"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "From data centres to hydrogen: Managing risk in European infrastructure debt",
@@ -2191,6 +2023,20 @@
    "first_seen": "2026-12-03"
   },
   {
+   "title": "CVC prices fourth US CLO of 2026 at $550m",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMFBZcGNkU1ZQb0lJSWZMc3k4bjlLa0ZRTHJiZ1IwYVM2NmotZ2Y2NXVVMUV0ZFNuc3k4RkQ4LXhBYk9hLUtETXotNS01akM3ZWxzc1ZmQ0wtSEZJeHZjUmwxbGlCQmR0X2phUGRsck01OUVGTzFtTXRSUWNxWEVDRlB4dS1US2Rwbk1zRDI5WWhrZDVJ?oc=5",
+   "source": "Alternative Credit Investor",
+   "published": "2026-11-30",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "Trinity Industries (TRN) Stock Could Be 30% Overvalued As Dividend Value Falls Short",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXR0SWRsQkYwMXhjLXlBaDZvUm1LQ2FnMF9uOUg5Y0tOQWdXUXRVMEJxb1VOUURNOFk5U0s3Zm1UOFlTaTJnU2x2YnNlUEpKcnhsb2dGajh6T3hQdHAycEI1LW5QSDJDQnZDSWV2Y0cxNDhYZ3lkc1lLeXl3YWI2RTlpcXVEdDRWWE9RenhoYmt0WF9jblNQRktGY2FLOEE5?oc=5",
    "source": "Yahoo Finance",
@@ -2229,8 +2075,8 @@
    "category_hints": [
     "rail_industry"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Federal Railroad Administration Opens Comment on Locomotive Crashworthiness Engineering Standards",
@@ -2243,7 +2089,21 @@
    "category_hints": [
     "rail_industry"
    ],
-   "first_seen": "2026-12-06",
+   "excerpt": "",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "title": "FRA Ohio DOT NEPA Audit: Final Report Released",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaXRqaWl4LVZlZWtvOFZyOEpMSmdVZXU0T2dmWlFfT3lsTE5wd3JhbUotMkpwdXAxQW5XY3VnYjJRcDhVZWMzbUFJd1BzcVdiRURlOTdKM1J4bUNVYjBiZ1VGMFR5OUkyNF9CNVRoM19PbGVYRThvTWFlRy1zYXF6UGNON1NNWjcwR3BJSl9wamRBdHNFUlZieGxHSDVBSDQ1ektHSTJ2MF8?oc=5",
+   "source": "CASRAI",
+   "published": "2026-11-29",
+   "category_hint": "rail_industry",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
    "excerpt": ""
   },
   {
@@ -2259,6 +2119,19 @@
    ],
    "excerpt": "",
    "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
+   "url": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3",
+   "source": "FreightWaves",
+   "published": "2026-11-27",
+   "category_hint": "rail_industry",
+   "feed": "rss:freightwaves.com",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": "U.S. rail traffic rose 4.7% for the week ending November 21 from a year ago, the Association of American Railroads said, as intermodal volume again drove gains. Containers and trailers improved 8.3% compared with the same week in 2025, while commodity carloads edged up 0.5%. Six of the 10 carload commodity groups posted gains. Metallic ores and metals used in steelmaking led at 17.9%. Forest products rose 11% despite real estate market issues; petroleum and petroleum products improved 11.2%, and motor vehicles and parts rose 8.3% as year-end sales promotions outweighed higher interest rates. Farm products excluding grain and food were up 6.2%, and chemicals increased 2.1%. Four groups declined as grain fell 17.4%, the steepest drop. Coal was off 4.4%, while unspecified carloads were off 2.1%, and nonmetallic minerals such as sand and stone dropped 0.9%. Through the first 46 weeks of 2026, total U.S. rail freight traffic is up 4% from last 2025. Carloads are better by 2.7% and intermoda"
   },
   {
    "title": "Container fleet correction set for 2028",
@@ -2317,6 +2190,20 @@
    "first_seen": "2026-11-28"
   },
   {
+   "title": "HarbourVest joins Allfunds private markets programme in wealth push",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNml0b1NvYTBVVjFDcXNPREJBN3dsWUg5cEpGQ0FnT2NhOWlmZjBQOWtqYldEZ3ZuZWEtcUpEQmQ1bzFMTG9lRm4xMXlHYTF6V282LU5DN1Y2R3otQkItWjlYRVpqOGNDdGtQekI4a0VHQkx4VTZYaG9CZzlLRndLWDFyWlFZU3FtZDl3Q3RMazJnWU5WcDRfbVZmVHJ2eEs4Mmw3TVNLb3Q2enJkZVUzLUhhRWlVQzJN?oc=5",
+   "source": "Alternative Credit Investor",
+   "published": "2026-11-27",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "FreightCar America: 3 Key Takeaways for Long-Term Investors",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVBDNUdHa1dTalR3YlQ2bUhPNzJYc3B5MTg5bVFBNS1hOUVxLXhtb1VsdFF0bE1Sci12cHpmV25CMkphRHFLak8yS0VUblZIOW5NTGZraE9TVTJabk44WmlhbHZjMExVN2FkcHRFc1E0cllKM1loY1AzU3plcFRFN2NfOWtybEFjLXQwanZxOVBYZ1FaUVhnbU1QUEFlaDR4?oc=5",
    "source": "Yahoo Finance",
@@ -2329,6 +2216,20 @@
    ],
    "excerpt": "",
    "first_seen": "2026-11-28"
+  },
+  {
+   "title": "Canadian court rejects CN's, CP's appeal of federal grain revenue ruling (11/26/2008)",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNU2p0aWdsaTlCSWRyejRHY1RhZ2ZDN3AtUnhBWW1pNXFXZ1pmS3FwRUsxQ3lGLWJ2SGRoYjRHSXFOcUJ6YTFDdG5BUUZuNXE5aV9RZjRtMjF5THg0VTVqRE1JVUVlWTZ3ZzlHVU0yOHp4ZGk3Q0lPQXliQ1JoTWVjSk5rZzMyRWxENkRRUUhkcU1pRjRkQkpHalhUeUMyX3Q5Vjk4VUNCZnN6N1hyOVN2WUZtbkdwbHc1QlNMTUNnejZ2alVnR0F5dXNzcnBKOHFSWVpnaHpub3hJQQ?oc=5",
+   "source": "Progressive Railroading",
+   "published": "2026-11-26",
+   "category_hint": "rail_industry",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "Copenhagen Malmö Port begins relocation to new container terminal",
@@ -2345,20 +2246,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "title": "Viking takes delivery of first hydrogen-powered cruise ship",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRCSHZTOHZxdXB1MF9Fdk1wNVZBdkRPblA4SW12WDBIQTVRcjdGSld6Z05MbzR5eHZBYmZ5MVMxMjZ5Ykp4MjE1RjR3WFpyeGNQd2pNdVg2REpMMkdHRjI0SFFNMnR5YVNHRExIeWZ6VXFob0xJS3ZZdGctbGplalJGMTRqb3JSMU1KV3FXbHc?oc=5",
-   "source": "Container News",
-   "published": "2026-11-26",
-   "category_hint": "container_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "container_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-06"
-  },
-  {
    "title": "Wascosa Backs PJM's Automated Freight Brake Test",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlwVXluMmIyNHBqX0YzOUg3OC1XRDhuU19xVFQ1RGlrVERXckJYYlUzUHZaS2ZVVkpHLV9wRFVxUHlVSmtVR1lGLW1uNi1lMV9lUnlBS3RwN2xqWDFEZWJKN284RlFUV010bFI5SlBqVWZ2M1RMRllwVVVvQUpESmVJWG1ZQQ?oc=5",
    "source": "Wisevoter",
@@ -2373,18 +2260,60 @@
    "first_seen": "2026-11-28"
   },
   {
-   "title": "Driverless tram testing expands in Yekaterinburg",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFpIbGhJc0ZBRm9JVUx1TFdlZlBqWWF0YVN6UFgyWHFVTjlGeXVlajg3aEhqVWlzR0Qwc3Vhc0g0c3BVLV9DRE5SMk5fLWhWWUxaS3UwOTU4UGk1MTdTT3RfamRCZnRNbjZNQUtZaDEwdTZzYTVGRk5Mb3hDdml6S08wa2FhLW5Wb01LbXl0YmNmZ2RWTTZpeHZocE5vNFd3VzYzQQ?oc=5",
-   "source": "Railway Gazette International",
+   "title": "Aiga Capital eyes year-end first close for $500m sophomore fund",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSl93UnBZUkxVMkY2aHBmUlNBeThzMmZQQWtlbURQR051TmZ0M09wVDFLdl81aVUwa2VwazVtWEl6bGs5b21ZY2Q0VTlaMGNsbDItYzJqM3haVENkbkxfa0hteWgwcDhGUEV0UjAydlpoeEZ0YThDZ0tpdlIxWmJlbmVYX2hoN3dJaDBqMi1QUGF1ZXpvaFMyQnRzRDIyclhzOGRJdw?oc=5",
+   "source": "Infrastructure Investor",
    "published": "2026-11-26",
-   "category_hint": "eu_railcar_leasing",
+   "category_hint": "alt_investment",
    "feed": "gnews",
    "snippet": "",
    "category_hints": [
-    "eu_railcar_leasing"
+    "alt_investment"
    ],
-   "excerpt": "",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "Water Finance Exchange launches first-of-its-kind blended finance fund",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90RzZFQUtuQlRsUFJfWmFqdGhRNkNxSXFOQklQSm1XQS1rS3ZFeDFvRllCMDc0cHhzeXRjS0x1T2ttZjN5M3p6VE1PVzlKOFA2b0VBaTMtWlhycl8tVUFfMXpfSUtDQVIzUEkxNUNUVnhoZ0pwZmFmSXhTaklkZw?oc=5",
+   "source": "Water Finance & Management",
+   "published": "2026-11-26",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "Blackstone merges credit and insurance groups into new unit",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbE9sVFVWQkVQRmphNlg0ajlyZzBlMkwySldwRGRhaFRxa0FjNjctMVI0eU53bjI1MFdJcjRGbXZEQ2gtUWxrOFp0Q2NXVUxrQUdaeXhCeTVYSFVhU2NGbzJfeVlZRUI2TDRUUHhEUU5oTlpwXzJWdEZ3NENibFBRUjRaXzFJTFR5cUYxcWF3Sk92YjBZWEFZa0FiN29fUjBuMUI2WlN3?oc=5",
+   "source": "PEI Private Equity",
+   "published": "2026-11-26",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "ABF market reaches \"new equilibrium\" after shocks",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWlYNTBacnJNRjBFR1ZjSUtFcUdlZW52d2JFc3VxdnQza0pkMThjcU9VNGdGbG91YnFPSUc5Zm9NOFRrRW1TV0gzcmFyN1M2WXhXUE9UclVWN0tFZzg4X1VkMHB0QW5lRExGQm90SkxkQThhb25HMzV0TlBJSWVQd1pnUkV5MFM3WXA4VzQ0TFI3RGs5MWprTDVHRHVxQQ?oc=5",
+   "source": "Alternative Credit Investor",
+   "published": "2026-11-26",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "Maersk confirms new 12-ship order",
@@ -2409,11 +2338,52 @@
    "feed": "gnews",
    "snippet": "",
    "category_hints": [
-    "railcar_leasing",
-    "rail_industry"
+    "railcar_leasing"
    ],
    "excerpt": "",
    "first_seen": "2026-12-05"
+  },
+  {
+   "title": "NS turns to wind turbine to help power up second yard (11/25/2008)",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1E0Nk01ZHBxMm9yUTQ2Y0NscnR3aUNwb0hsaGY3dmY2Qld1TmNVUXZYYkExaTR0dHJLWTUyZUpfYlJ4TUw0aGs0amVKMXhIcU1YTUxHTW1mRmFHbWJPMkJwTjNLM3FtT1BPWDJZSFBLZjFoT1BCSURiLWpBeE1zN05KRlhMNzRZZ19heXI1Q3NhZVdxa1RxdDg0Z2RCNEJHWW5PT2MyUjhMRklCZzEwZnh1WTdfM2RkOXFtZTZseXk0b2d1?oc=5",
+   "source": "Progressive Railroading",
+   "published": "2026-11-25",
+   "category_hint": "rail_industry",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "Automaker groups join those opposing UP-NS merger",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzNYMXlUUnRhb3ZnTWtuYS1BdU1rc0Z2MFQ0MHlQbnN5Q0cxcGtTTW5sSHpfNjNOUHBQeG1QX2k0S2E2TzhidFVKS3VxUGhjcFBINTdEOUdxTFlCX0RqLWZITnFmeDVjY0NSdFJJbW5zMXYxTmZWbXhQNmVhbzlxTS1xcW5FMWNqX29sRDRSd3BKZw?oc=5",
+   "source": "Trains Magazine",
+   "published": "2026-11-25",
+   "category_hint": "rail_industry",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "Consortium of state attorneys general asks regulators to reject merger",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEV0UnZ5Y3d0emU1eVNxdGdWOVYwY21jbHhYd0pmcG5PRWFGZGFDOUY2SThjRS1pRkplSzYxWTFEWTU1ajNLVzkxNEUybjh4eFlIazE5YmFKLVlKbVNka1ZjNGNKdjQ3ZE9yQWQ1OS1VRFFNWnhZVkUzUjV1azk0aG1lWTlZWU5Jb2R1QzRPVDJXXzE2a0tVZFMtOGhBREFJc1I2NnVaZGM3RFl2UE0xZnN1WXo?oc=5",
+   "source": "Trains Magazine",
+   "published": "2026-11-25",
+   "category_hint": "rail_industry",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "rail_industry"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "Operators gain representation as EU Commission approves European Rail Platform",
@@ -2428,6 +2398,20 @@
    ],
    "excerpt": "",
    "first_seen": "2026-11-28"
+  },
+  {
+   "title": "Orange County pension targets energy infrastructure amid performance rebound",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYS1lTE5iLWc1dkVSSHFGTnFGdjlrbEtLNG9KT01DeHYxcnYzT0pRY2l2bGxVZnpRR1A4VUtIRnl6NDFMNVBoU0ZENWVMWFRkZXBLRTJWNXFRUUdma1lpVlZlMXZyQVVydUFyVVN6My0wUUZQb2ZtMXRCQm41NkZhVXlsM3ZyOXVJRUxyN0JJanpXV054eGZTZC1iaFlGM21SOWw5LVR6RFRLYnp5ejRTSGhvQ1VHeXM?oc=5",
+   "source": "Infrastructure Investor",
+   "published": "2026-11-25",
+   "category_hint": "alt_investment",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "alt_investment"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "Tackling congestion at the Freeport of Monrovia",
@@ -2528,6 +2512,20 @@
    "first_seen": "2026-11-28"
   },
   {
+   "title": "Trinity Industries Sees Railcar Deliveries Rebounding in 2027, but Tariffs Cloud Outlook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcmF5OUZTR0pEeFhYeTFuc0JIM01YZkFkeHhINWNKeWJndDRtUDd1MWI1aTh4LThYTDRFdk1lM3Nrc3poUnU5MUk5N3FRSUhOa0FGc0xwUzZNUVB0VTZLVXFlOVRYZHdPM0RhRmI3dFA5R2t1elZHNmxqYUpjWU5PTHp6Q21lc3haY1Z2OGxLNmRldFNEWHhBN3l4b2pFdW85UDdSXzM4VGhxalJQMlVmQ1VPeUJDQVpMWnZaOXFybmlJZzNzdUltLVhBSm5zaXN5dlhublRCQ2c3VF9jVktMUnZ3?oc=5",
+   "source": "TradingView",
+   "published": "2026-11-23",
+   "category_hint": "railcar_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "railcar_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
    "title": "ÖBB Rail Cargo Group invests in 500 modern freight wagons for scrap metal and recycling transport",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZXBibXY0N2pKVFlxUlk5M0haSUo5bDNfNzZiMWg0Z3ZVMEo4VGtPb1dDcW9hYlJTdkJyQjVJVzFPSDZ3R19wcFQ2OGZPSmdKUlJ3cXpRZ0ltUUhELUtxRzQ5MGtVWVI3REhZTXc2VV9RN1F1OENQaEIzemE0TTlpb3drOUVoczJtRzZiRW9URzFLYmtmVzdkWVM5aWhERVZBRmswb1N5dEZFUFM1eThUTUczZS1LdDhRUXpnYWszeVFPbHBybUUwWDIyRzY2eEdEbS1BRm9xVnhpdU5WcE9KdEtpc1RhR2NJZGxfckpHTktVZw?oc=5",
    "source": "presse-oebb.at",
@@ -2538,8 +2536,8 @@
    "category_hints": [
     "eu_railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Jupiter Wagons wins ₹128.61-crore JSW order for 302 freight wagons",
@@ -2668,9 +2666,9 @@
    "first_seen": "2026-11-28"
   },
   {
-   "title": "USDA Rail Data Shows Container Carloads Leading U.S. Railroads - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDZlOW5OcXFkS2JqWGlvU1RwV0xoT3RwVHZmeXk3OUNSdUkzaWtzdmVpUUxoSFZydUlDR1RicjRwc2UzNDFEektla2FvUXFzWG4yMmF1bzdpZS1Sa3UxNlVfY1JCRENVeHVSVlRCdjNJOGUtaWpoTHRZdEpVcTVOak1NZ1FERG1aZHdWUHpJeFd1aHpj?oc=5",
-   "source": "IndexBox",
+   "title": "Los Angeles and Long Beach face strike action this weekend",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFFwMlY0bTRlUmRJZVd4WTl0aUVMS3JGU215Z0JNVUFCdy1hMUZ6R0RTN3BMNWhZeUU2Y1NMdUVVVkZweGJaMkcya3dsektsemdySVRKODZKZWEyS3lLQTVzTEZDY2NySnRvSGdYUHhwaElBMDc5b25zbnFWSnhYRThaT3BkZzkteVhiaWhXOFZGeVRmZ0w4WDlpUU9MSFZoX2tYN05NbC1kTzdZQ0dyTTVacEI?oc=5",
+   "source": "WorldCargo News",
    "published": "2026-11-19",
    "category_hint": "container_leasing",
    "feed": "gnews",
@@ -2678,8 +2676,22 @@
    "category_hints": [
     "container_leasing"
    ],
-   "excerpt": "",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-07",
+   "excerpt": ""
+  },
+  {
+   "title": "Transnet responds to congestion in Durban with “urgent measures” and “interventions”",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMm1wUGZUbWVBUUJlZ1JxMFJKc2t6TVBsYi1sWkhuNnJoUE9hSE53dFExNjM2OVJmSTZaZmIyZkxIX1ZFWVdhcUhfWDQwUWo2OXh5VXl2eXZVb05NR1pldWN1QkRwM3JnZ2gwTFp3WWtxQ3JidW4xYzYyU05JU292cmpQYTFCTV96Y0JkalpHOUljb2pBNGFtU0V6YzBGbzl5WU1ndThYT1ZaTXJlX3E3NHRlYVo2aHlad053Qjl5MVEzQVRJNUNVN053TV9IY2JEcHc?oc=5",
+   "source": "WorldCargo News",
+   "published": "2026-11-19",
+   "category_hint": "container_leasing",
+   "feed": "gnews",
+   "snippet": "",
+   "category_hints": [
+    "container_leasing"
+   ],
+   "first_seen": "2026-12-07",
+   "excerpt": ""
   },
   {
    "title": "UK rail industry news round-up",
@@ -2734,8 +2746,8 @@
    "category_hints": [
     "eu_railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "TSB Reiterates Safety Concern Over Pre-2003 Railcar Wheel Failures",
@@ -2762,8 +2774,8 @@
    "category_hints": [
     "railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Rail Freight Fraud: Organized Crime’s New Tactic?",
@@ -2888,27 +2900,13 @@
    "category_hints": [
     "eu_railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Industry seeks to raise male well-being awareness",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNlVYcmlRVUdCa0RrM05lS2dBNWJVWlppazMwWkU4a3R3N0NIRmFXTklFV1lGcjEtVlE2dWJVM0pWZXJhT0NNNWlVdzlzT2ZLNUw0QUxxVWtpUmlRR1RSZXVYdlREYVFVRzAwVk96WXlsalRhRDJCX1ljRk03d0h4YW8zMVhjNGk3MnBmSkJR?oc=5",
    "source": "Modern Railways",
-   "published": "2026-11-16",
-   "category_hint": "eu_railcar_leasing",
-   "feed": "gnews",
-   "snippet": "",
-   "category_hints": [
-    "eu_railcar_leasing"
-   ],
-   "excerpt": "",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "title": "RAIB reveals Barking freight train’s derailed wagon ‘travelled’ for 1.1km",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZEJkdDVncHQ5X1Jzalp2cUZXSGVLOTdSd3NPUTdSM3pod24xQ1NZVFVJaVp6OU5meWNFcVBKemNiQlRUWGlCV01rTnloR0pUM0Q2ZDVmSVV4RG5ZRWx2YWhMQXlnUU1yRjgyZDNIbWxDVDJ0RG1nZ1RPT2EwMkk4WVpTOVBYMGsxR2pFX2tjNjAyQWstOVZiLUQ2ZVpsZDQ3aTFoelpJS3QteXBoSDB1UUxmeklaZG11WVN3MlNwNA?oc=5",
-   "source": "RailFreight.com",
    "published": "2026-11-16",
    "category_hint": "eu_railcar_leasing",
    "feed": "gnews",
@@ -3072,8 +3070,8 @@
    "category_hints": [
     "railcar_leasing"
    ],
-   "first_seen": "2026-12-06",
-   "excerpt": ""
+   "excerpt": "",
+   "first_seen": "2026-12-06"
   },
   {
    "title": "Watch: Pullman Cars ‘Homeward Bound’",
