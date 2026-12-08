@@ -1,5 +1,20 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Intermodal sets another U.S. record in November",
+    "title_ja": "米インターモーダル、11月に過去最高を更新",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/intermodal-sets-another-u-s-record-in-november/",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "AARの月次集計で11月の米インターモーダルは週平均約29万個となり、前年同月比10%増で11月としては過去最高を記録した。",
+      "貨車輸送は全体では1.9%増にとどまったが、石炭を除くと3.4%増で、11月としては2014年以来の高水準となった。",
+      "ディーゼル価格の高止まりとトラック運転者規則の厳格な執行がトラック輸送力を削り、国内インターモーダルへの転移を促している。"
+    ],
+    "collected_at": "2026-12-08T06:23:17-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Maersk routes cargo via Indjija and Leget amid Rijeka congestion",
@@ -103,6 +118,36 @@
       "両国では自社の整備拠点を持たず提携工場網を活用し、スロバキアでは顧客が自社車庫で一次検査を行うための認可取得を支援している。"
     ],
     "collected_at": "2026-12-07T06:21:03-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "CMA CGM drops Huelva from weekly ALGOM service",
+    "title_ja": "CMA CGM、ALGOM航路からHuelva寄港を削除",
+    "source": "Container News",
+    "url": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/",
+    "published_at": "2026-12-06",
+    "summary_ja": [
+      "CMA CGMはスペイン・フランスとアルジェリアを結ぶ週1便のALGOM航路から、スペインのHuelva寄港を削除した。",
+      "同航路は約1,100TEU型船で運航され、新ローテーションはBarcelona発Marseille、Valencia経由でOranとMostaganemに寄港しBarcelonaへ戻る。",
+      "イベリア半島側の直航拠点が減ることで、Huelva周辺の空コンテナ需給や機材回送の負担に影響する可能性がある。"
+    ],
+    "collected_at": "2026-12-08T06:23:17-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "CMA CGM drops Antalya and Iskenderun from EMED2 service",
+    "title_ja": "CMA CGM、EMED2航路からトルコ2港を削除",
+    "source": "Container News",
+    "url": "https://container-news.com/cma-cgm-drops-antalya-and-iskenderun-from-emed2-service/",
+    "published_at": "2026-12-06",
+    "summary_ja": [
+      "CMA CGMは週1便のEast Med Express 2（EMED2）航路から、トルコのAntalyaとIskenderunの2港を削除した。",
+      "同航路は約1,000TEU型船2隻で運航され、新ローテーションはBeirut、Port Said、Alexandria（2回）、Limassol、Tripoli、Lattakiaを巡る構成となる。",
+      "トルコ発着の直航サービスが減るため、同地域では積替が増え、コンテナ機材の滞留時間が伸びる可能性がある。"
+    ],
+    "collected_at": "2026-12-08T06:23:17-08:00"
   },
   {
     "category": "container_leasing",
@@ -598,6 +643,21 @@
       "UPはすでにCanadian Nationalとカンザスシティ周辺の懸念に対応する合意に達しており、顧客が抱える問題の緩和が審査の鍵になるとの立場を示した。"
     ],
     "collected_at": "2026-12-07T13:27:38-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Class I Briefs: CPKC, NS",
+    "title_ja": "CPKC、11月のカナダ産穀物輸送で月間記録を更新",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/freight/class-i/class-i-briefs-cpkc-ns-7/",
+    "published_at": "2026-12-03",
+    "summary_ja": [
+      "CPKCは11月のカナダ産穀物・穀物製品の輸送が304万トン・31,058両に達し、11月の月間記録を更新したと12月3日に発表した。",
+      "2026-27穀物年度入り後は4カ月連続で月間記録を更新しており、前年度も過年度平均を大きく上回る水準で推移していた。",
+      "同欄ではNorfolk SouthernのCharlotte Roadway Shopが無災害100万労働時間を達成したことも報じられた。"
+    ],
+    "collected_at": "2026-12-08T06:23:17-08:00"
   },
   {
     "category": "rail_industry",
@@ -4723,80 +4783,5 @@
       "FRA も vertical split rim（VSR）破損が夏より冬に多いとしており、冬季の車輪シェリング増加が一因との見方を示している。"
     ],
     "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "earnings",
-    "title": "BNSF third-quarter revenue and profits rise",
-    "title_ja": "BNSF、第3四半期の税引前利益18.5%増",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/class-i/bnsf-third-quarter-revenue-and-profits-rise/",
-    "published_at": "2026-11-08",
-    "summary_ja": [
-      "親会社Berkshire Hathawayが11月7日に公表した第3四半期で、BNSFの税引前利益は18.5%増の22億6,000万ドル、売上は14.7%増の68億7,000万ドル、純利益は19.3%増となった。",
-      "営業費用は燃料費の60%増を主因に14%増えたが、オペレーティングレシオは63.8%と前年同期から0.3ポイント改善した。",
-      "輸送量は全体で3.9%増、1単位当たり収入は燃料サーチャージと単価上昇で10.5%増。インターモーダル・自動車を含む消費財が5.6%増、農産品・エネルギーが8.3%増と西岸輸入とトラック供給の引き締まりが効いた。"
-    ],
-    "collected_at": "2026-11-08T06:28:26-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Drewry: Intra Asia Container Index Down Last Week",
-    "title_ja": "Drewryのアジア域内コンテナ指数、1,478ドルに下落",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/drewry-intra-asia-container-index-down-last-week/",
-    "published_at": "2026-11-08",
-    "summary_ja": [
-      "Drewryのアジア域内コンテナ指数（IACI）は前週から40フィートコンテナ当たり26ドル下落し、1,478ドルとなった。",
-      "上海〜シンガポールやホーチミン〜上海などの航路では運賃が上昇した一方、他の航路は下落し、域内スポット運賃は強弱が混在した。",
-      "下落の背景には港湾混雑の改善とオペレーション上の制約の緩和があり、地域の運賃市場では引き続きボラティリティが高いと指摘されている。"
-    ],
-    "collected_at": "2026-11-09T06:30:43-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Asia-US container rates largely stable; liquid tanker rates steady to higher",
-    "title_ja": "アジア発米国向けコンテナ運賃、横ばいで高値圏を維持",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/asia-us-container-rates-largely-stable-liquid-tanker-rates-steady-to-higher/",
-    "published_at": "2026-11-08",
-    "summary_ja": [
-      "東アジア・中国発米国向けのコンテナ運賃は今週ほぼ横ばいで、西岸向けが1FEU当たり7,540〜8,340ドル、東岸向けが9,300〜11,500ドルと、いずれも2022年半ば以来の高値圏にとどまった。",
-      "Drewry指数は上海→ロサンゼルスが前週比変わらず、上海→ニューヨークが3%下落した。",
-      "中国の港湾混雑は和らぎ上海の平均待機時間が35時間に改善、船社の欠便も今週の5便から来週は3便に減る見通しで、船腹の引き締め圧力は弱まりつつある。"
-    ],
-    "collected_at": "2026-11-09T06:30:43-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "KKR Q3 overview: $19.2bn infrastructure close, USI sale and Asia deals",
-    "title_ja": "KKR、192億ドルのインフラ5号ファンドを最終クローズ",
-    "source": "Alternatives Watch",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFVnOGczbk5GRm1uOVhWSzlFbkVqb1EzUTl2MXhEQzVBTUpCdFhEbFRKY0c1Y0FDMFkwSWdwQ2I0ZlJqR2cxRFl4NEkyTkh0bE0xdE9KX2ZVaV9rdk8zZTJLM1kxOVg0clFHUUN0eHd2eXYxZVpqQjloQk8wSzdUaHFXeVBvNWlJM3kzV0E4WllGaHRILXFSYUhsMTRtUFFwaERYdGRMRjl3aXdDOHZyMWFlOA?oc=5",
-    "published_at": "2026-11-08",
-    "summary_ja": [
-      "KKRの2026年第3四半期は、旗艦インフラファンドGlobal Infrastructure Vが192億ドルで最終クローズし同社史上最大のインフラファンドとなったことが柱で、クローズ時点で90億ドル超を投資にコミット済みとされる。",
-      "四半期の新規調達は250億ドル、直近12カ月では1,160億ドルに達し、運用資産残高は前年同期比11%増の8,040億ドル、フィー関連利益は27%増の13億ドルとなった。",
-      "保有事業の売却も進み、8月末に合意したUSI Insurance ServicesのAonへの170億ドルでの売却は第4四半期のクローズが見込まれ、10月には貨車リース会社Infinity TransportationをAresへ約29億ドルで売却する合意も公表している。"
-    ],
-    "collected_at": "2026-11-09T06:30:43-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Steve Angel aims to transform CSX into a more profitable, productive Class I",
-    "title_ja": "CSX、Angel CEO の下で生産性改革を加速",
-    "source": "Progressive Railroading",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaGd3eTIxQ1NIaFdRRzVicDJGVlJvR3pkSDZ1TnNmSW4xTVhISjVpX3gzdFBhRm83QjVVcm95bkdKbWxsTXpnTHA3UkpjalN4ZVVVZFEyb1ZsTjFicDJ2SzZPQ0FzdDRsejdYUXhsdHZMazV1QmVjeUctdU9GcVBfRWhPUEdtamVJTDBrTTNwMjhJVEw4UGxqWVl1ZlBsSzFBODQ0WktkdWMyc3JPNExFc1V0RG1nTFZCRFktenZLRVpGSUxqZXVsSTZ1TDZubnZHWEZDVkNmNjlpLTUwSnc?oc=5",
-    "published_at": "2026-11-08",
-    "summary_ja": [
-      "2025年9月末にCSX史上8人目の社長兼CEOに就任した Steve Angel 氏が、同社をより収益性と生産性の高いClass Iへ転換させる取り組みを進めている。",
-      "同氏は自らを「ファシリテーター」と位置づけ、継続的改善と「生産性のパイプライン」構築を柱に、優先課題・業績管理・報酬を財務成果に紐付けて実行力を高めてきた。",
-      "2026年上期の実績を踏まえ通期見通しを上方修正し、売上は中〜高一桁%の増加、営業利益率は350bp超の改善、フリーキャッシュフローは80%超の増加を見込む。"
-    ],
-    "collected_at": "2026-11-11T13:23:39-08:00"
   }
 ]
