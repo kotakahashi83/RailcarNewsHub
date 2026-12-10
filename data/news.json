@@ -1,5 +1,20 @@
 [
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Retailers raise cargo import forecast, December to be busiest on record",
+    "title_ja": "NRF、12月の米コンテナ輸入を過去最高の232万TEUと予測",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record",
+    "published_at": "2026-12-10",
+    "summary_ja": [
+      "全米小売業協会(NRF)らのGlobal Port Trackerは、12月の米主要港のコンテナ輸入を前年同月比15.5%増の232万TEUと予測し、12月としては過去最高になるとした。",
+      "11月の実績見込みは前年同月比10%増の223万TEUで、11月9日時点の予測(11月205万TEU・12月203万TEU)から大幅な上方修正となった。",
+      "2026年通年は前年の2,540万TEUから4.4%増の2,660万TEU(従来予測は2,600万TEU・2%増)へ引き上げられ、旺盛な消費需要と追加関税前の前倒し輸入が背景とされる。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "Weekly U.S. rail traffic continues to beat 2025 levels",
@@ -148,6 +163,51 @@
       "紅海はスエズ経由の基幹航路と域内市場の二層構造で、船舖を追加せず商圏を広げる戦略が中心のため、域内の機材配置と回転に影響しうる。"
     ],
     "collected_at": "2026-12-10T06:24:02-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
+    "title_ja": "STB、UP-NS合併の環境審査で1月に公聴会14回",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "STBの環境分析室(OEA)が12月4日に環境影響評価書(EIS)作成の意向通知を出し、UP-NS合併の環境審査が正式に始まった。",
+      "2027年1月4日から21日にかけて対面12回・オンライン2回の計14回のスコーピング会合を開き、EISと安全統合計画(SIP)の範囲に関する書面意見は1月29日が期限とされる。",
+      "850億ドル規模の東西横断鉄道構想について一般が当局者と直接意見交換できる初の機会で、競合他社が異議を唱える「トラックから鉄道への貨物転移」効果が論点になる見通し。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Norfolk Southern completes Georgia siding project",
+    "title_ja": "NS、アトランタ-メイコン線で待避線の延伸を完了",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/class-i/norfolk-southern-completes-georgia-siding-project/",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "Norfolk Southernはジョージア州McDonough-Locust Grove間の待避線を従来の10,160フィートから倍の長さに延伸する工事を完了した。",
+      "ジョージア州運輸局との協業で州の補助金840万ドルを活用し、当該区間の線路最高速度は時速25マイルから40マイルへ引き上げられた。",
+      "Savannah港の取扱増加で輸送量が伸びるアトランタ-メイコン貨物回廊の線路容量を広げる投資で、港湾発着貨物の流動性改善が狙いとされる。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "The cold economics of the reefer transition",
+    "title_ja": "リーファー冷媒転換、年10〜20万台の入替が必要との試算",
+    "source": "Splash247",
+    "url": "https://splash247.com/the-cold-economics-of-the-reefer-transition/",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "コンテナ所有者協会(COA)の推計では既存リーファーコンテナの96%が冷媒R134aを使用しており、次の機材選定で不利になりつつあると指摘された。",
+      "COAは2024年から2030年にかけて年10万〜20万台の老朽リーファーを廃棄・入替する想定を示し、既存のR134a機を整備し続けられるよう20年の移行期間を規制当局に求めている。",
+      "2027年3月12日からEUで対象リーファーへの漏洩検査義務が拡大される一方、世界のリーファーコンテナの約半数はリース会社保有で、主要コストは運転電力のため冷媒の種類だけで経済性は決まらないとされる。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
   },
   {
     "category": "rail_industry",
@@ -435,6 +495,36 @@
     "collected_at": "2026-12-10T06:24:02-08:00"
   },
   {
+    "category": "container_leasing",
+    "kind": "personnel",
+    "title": "CS Leasing appoints Anthony Hutchins and Justin Dineen to UK-based leadership roles",
+    "title_ja": "CS Leasing、欧州事業開発VPにAnthony Hutchins氏",
+    "source": "Container Management",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTNfNkVqQTFUcmJ5bHNBai1LZzFhWXp4b05yMlR2dEhKbXF0ZDFOeDFzSXFmQmViQ0dpTncxV21ZYUs1ZkxndlM1WklacGRwM2hubXZEc004bERMZ2dIc0tLcHF2RUNFT201cnFPemJWNUpPeHRoYTU3SDZoajVSM2RpUy1lbXZpY25EWGxXQmVmSE5QSi1kWlBJYW45TDVkX0hRZg?oc=5",
+    "published_at": "2026-12-08",
+    "summary_ja": [
+      "タンクコンテナリースのCS Leasingは、Anthony Hutchins氏を欧州事業開発担当バイスプレジデントに任命した。",
+      "同時にJustin Dineen氏を財務報告担当ディレクターに起用し、いずれも英国拠点の役職とされる。",
+      "同社はITE Management傘下のプラットフォームで、2026年7月にTritonのISOタンクコンテナ事業を取得して保有規模が約7万台に拡大しており、欧州の営業体制強化の一環とみられる。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "CrowdStreet Expands Beyond Real Estate with Hamilton Lane Private Infrastructure Fund",
+    "title_ja": "CrowdStreet、Hamilton Laneのインフラファンドを取扱",
+    "source": "FF News",
+    "url": "https://ffnews.com/news/hlpif-onboards-crowd-street-platform-hamilton-lane-8c42a815",
+    "published_at": "2026-12-08",
+    "summary_ja": [
+      "不動産クラウドファンディングのCrowdStreetが、Hamilton Laneのプライベート・インフラファンド(HLPIF)を自社プラットフォームで取り扱うと発表した。",
+      "適格なCrowdStreet会員は同ファンドへ直接投資できるようになり、空港・データセンター・再生可能エネルギー施設などを組み入れたポートフォリオに接続する。",
+      "HLPIFは2025年3月に米個人投資家向けに提供が始まり、2026年4月にインターバルファンドへ転換済みで、Hamilton Laneのインフラ運用基盤は1,117億ドル規模とされる。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "Intermodal sets another U.S. record in November",
@@ -508,6 +598,21 @@
       "BNSFは新たに3カ所の産業用地を認定し、沿線への荷主誘致を進めている。"
     ],
     "collected_at": "2026-12-10T06:24:02-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger until January 15",
+    "title_ja": "司法省、UP-NS合併の本意見を2027年1月15日に延期",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/doj-delays-comment-on-high-stakes-union-pacific-norfolk-southern-railroad-merger-until-january-15",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "司法省は12月3日にSTBへ提出した書面で実質的な見解を示さず、反トラスト局の意見表明を2027年1月15日までの補充提出へ先送りした。",
+      "12月3日は司法省・運輸省による予備意見の当初期限で、STBは感謝祭直前に延長を認めた(Finance Docket No. 36873の決定第50号)。",
+      "司法省は11月18日期限までに提出された200件超の実質的意見の精査に時間を要すると主張しており、本意見ではSTBの公共利益基準の下での競争問題に絞ると説明している。"
+    ],
+    "collected_at": "2026-12-10T13:22:40-08:00"
   },
   {
     "category": "container_leasing",
