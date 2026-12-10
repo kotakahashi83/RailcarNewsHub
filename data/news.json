@@ -105,6 +105,51 @@
     "collected_at": "2026-12-09T13:20:57-08:00"
   },
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Freightos Weekly Update: Asia–Europe rates surge as Transpacific prices continue to ease",
+    "title_ja": "Freightos、アジア欧州運賃の急騰と太平洋航路の下落を報告",
+    "source": "Container News",
+    "url": "https://container-news.com/freightos-weekly-update-asia-europe-rates-surge-as-transpacific-prices-continue-to-ease/",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "Freightosの週次更新で、アジア－地中海が前週比20%高の6,663ドル/FEU、アジア－北欧州が16%高の4,071ドル/FEUとなった。",
+      "一方で北米西岸向けは9%安の6,824ドル/FEU、東岸向けは6%安の8,509ドル/FEUで、11月中旬からそれぞれ19%、14%下落した。",
+      "欧州航路の上昇は船社の値上げ（1FEUあたり1,000～1,500ドル）と抜港、港湾混雑が主因で、機材の回転悪化がコンテナ需給を引き締める可能性がある。"
+    ],
+    "collected_at": "2026-12-10T06:24:02-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Europe-LatAm trades remain stable, with a note of caution on costs",
+    "title_ja": "欧州－中南米航路、10月も荷動き増だが運賃はまちまち",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/europe-latam-trades-remain-stable-with-a-note-of-caution-on-costs/",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "Container Trade Statistics（CTS）の10月実績で、欧州発中南米向けが前年同月比10%増と18万4,000TEUとなり、5カ月連続の増加となった。",
+      "逆方向の中南米発欧州向けは1.8%増の21万3,900TEUで、9月の2.4%減から持ち直した。",
+      "ブラジルのフォワーダーは、北欧州発南米東岸の運賃が足元で低下しており、双方向の伸びが続くかは数カ月は判断できないと指摘している。"
+    ],
+    "collected_at": "2026-12-10T06:24:02-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Beyond Suez: How container carriers are reshaping the Red Sea market",
+    "title_ja": "紅海域内航路の再編、船社が新サービスとVSAで拡大",
+    "source": "Container News",
+    "url": "https://container-news.com/beyond-suez-how-container-carriers-are-reshaping-the-red-sea-market/",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "スエズ復帰をめぐる議論の陰で、船社が新規サービスやVSA（船舖共同運航協定）、商業提携を通して紅海の域内ネットワークを再編している。",
+      "Emirates Shipping Line、Wan Hai、Folk Maritime、Yang Ming、Arkas などアジア・中東系船社の動きが目立つという。",
+      "紅海はスエズ経由の基幹航路と域内市場の二層構造で、船舖を追加せず商圏を広げる戦略が中心のため、域内の機材配置と回転に影響しうる。"
+    ],
+    "collected_at": "2026-12-10T06:24:02-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "CPKC announces 25 tentative agreements with U.S. unions",
@@ -375,6 +420,21 @@
     "collected_at": "2026-12-09T13:20:57-08:00"
   },
   {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Birdwood Energy targets €1bn in debut commingled fundraise",
+    "title_ja": "Birdwood Energy、初の混合型ファンドで10億ユーロを目標",
+    "source": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/birdwood-energy-targets-e1bn-in-debut-commingled-fundraise-exclusive/",
+    "published_at": "2026-12-08",
+    "summary_ja": [
+      "豪Birdwood Energy が初の混合型（commingled）ファンド「Renewable Energy Security Fund」を立ち上げ、10億ユーロの調達を目指すと報じられた。",
+      "投資対象は豪州と一部欧州市場の発電・蓄電資産で、同社は年金・スーパーアニュエーション資金向けの運用を手掛ける。",
+      "インフラ・実物資産ファンドの新規立ち上げが相次いでおり、エンジニアリング主导型の運用会社が単独ファンドに移行する動きを示す事例。"
+    ],
+    "collected_at": "2026-12-10T06:24:02-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "Intermodal sets another U.S. record in November",
@@ -433,6 +493,21 @@
       "投資対象はデジタル・エネルギー・輸送・公益のインフラ向け融資で、北米・欧州・アジア太平洋の借り手を対象とする。輸送機材向けデットの資金供給余力も拡大する。"
     ],
     "collected_at": "2026-12-08T13:21:11-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Class I Briefs: CN, CSX, BNSF",
+    "title_ja": "CN、11月の穀物輸送で4カ月連続の記録更新",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/freight/class-i/class-i-briefs-cn-csx-bnsf/",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "CNは2026年11月の穀物・穀物製品輸送が304万トン・3万1,058車と月間記録を更新し、2026/27穀物年度は4カ月連続の記録となった。",
+      "CSXは踏切の占有情報を消防・救急機関と共有する取り組みを米鉄道で初めて開始したと発表している。",
+      "BNSFは新たに3カ所の産業用地を認定し、沿線への荷主誘致を進めている。"
+    ],
+    "collected_at": "2026-12-10T06:24:02-08:00"
   },
   {
     "category": "container_leasing",
@@ -4738,275 +4813,5 @@
       "海外からの新品部品は納期が長期化する一方、部品再生なら3〜5日程度で完了する例もあるとされ、稼働率を重視するリース事業者には現実的な代替手段になりつつある。"
     ],
     "collected_at": "2026-11-20T06:24:06-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Suez return could limit November freight rate increases, Sogese warns",
-    "title_ja": "Sogese、スエズ復帰で11月の運賃値上げは限定的と警告",
-    "source": "Container News",
-    "url": "https://container-news.com/suez-return-could-limit-november-freight-rate-increases-sogese-warns/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "イタリアの物流企業Sogeseは11月の欧州コンテナ市況レポートで、スエズ運河経由の船腹がアジア-欧州航路に戻るなか、船社が打ち出した11月の運賃値上げを満額確保するのは難しいと指摘した。",
-      "Drewryの世界コンテナ指数は11月5日時点で40フィート当たり4,389ドルで、10月22日の4,585ドルから下落している。",
-      "短距離のスエズ航路への回帰がスケジュール遵守率の改善を上回る速さで進んでおり、荷主・物流事業者にとって新たな課題になっているとしている。"
-    ],
-    "collected_at": "2026-11-10T13:25:36-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "WH Davis to build 56 MWA box wagons for GBRf scrap traffic to Cardiff",
-    "title_ja": "Porterbrook、GBRf向け大容量貨車56両をWH Davisで製造",
-    "source": "RailFreight.com",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUlUSVZqaGZDelM2OC1PWV9YZ2hmanlWX1dvVzNlMVAyekdtcGZFNURPaUQtYVdrb1AzN1RCRHBkZlVLaVprTXo5TTYyY0hVWDdMazA0YjVfZTc4YTZwS3pxRm8xWk9iNENmeXJzdEFkdnMxbkVkTDB0dV92ODFOejhoQTlfeG5LUEJ0UkpDMmZIYnQ2cjlRSGQzdGtrTWxnYWlCRVJaQkxLUFQwOFo3RXREZ0s4Zw?oc=5",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "リース会社PorterbrookがGB Railfreight（GBRf）向けにMWA型ボックス貨車56両を供給する契約をまとめ、製造は英ノッティンガムシャーのWH Davisが担う。",
-      "容量は75立方メートルで標準的なボックス貨車より約25%大きく、車輪摩耗を抑えるTF25対応台車を装備し、初号車は2027年9月完成予定とされる。",
-      "貨車はカーディフの7Steel向けにリサイクル原料を運ぶ用途に充てられ、英国産鉄鋼の生産を支える輸送に投入される見通し。"
-    ],
-    "collected_at": "2026-11-10T13:25:36-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Rising Q3 transportation costs squeeze manufacturers, reward railroads and reshape trade",
-    "title_ja": "燃料高による輸送コスト上昇、鉄道には競争上の追い風",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/rising-q3-transportation-costs-squeeze-manufacturers-reward-railroads-and-reshape-trade",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "FreightWaves は、第3四半期決算での Ford・Union Pacific・XPO・Valero の経営陣7人の発言を基に、燃料高と運賃上昇が企業ごとに異なる形で表れていると報じた。",
-      "Ford の Sherry Ann House CFO は、燃料価格の上昇が同社の輸送・エネルギーコストを押し上げている一方、トラックやフリート向け車両の需要には現時点で影響は出ていないと述べた。",
-      "輸送インフレの影響は輸送距離・自社で握る輸送網・競合が負う運賃負担の差で決まり、長距離でコスト優位を持つ鉄道には競争上の機会が生じているとされる。"
-    ],
-    "collected_at": "2026-11-11T06:26:41-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Memphis-area town asks STB to require UP to keep NS intermodal terminal open",
-    "title_ja": "UP-NS統合、Rossvilleターミナル5年維持をSTBに要請",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/class-i/memphis-area-town-asks-stb-to-require-up-to-keep-ns-intermodal-terminal-open/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "テネシー州 Rossville 町が、UP-NS 統合後も少なくとも5年間は NS のメンフィス近郊インターモーダルターミナルを開け続けるよう UP に義務づけることを STB に申し立てた。",
-      "UP-NS の運行計画はミシシッピ川対岸のアーカンソー州 Marion のターミナルを優先し Rossville を閉鎖する前提で、Rossville は2012年に1億2,560万ドル（うち連邦補助5,250万ドル）で開設され1日約500リフトを扱う。",
-      "同町は、貨物の Marion 移管で Marion 周辺のトラック交通が57%増え、年間で約430万トラックマイル・1,000万ドルの輸送費・7,200トンのCO2が上乗せされると試算している。"
-    ],
-    "collected_at": "2026-11-11T06:26:41-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "NTSB releases preliminary report on UP derailment in Kansas",
-    "title_ja": "NTSB、カンザス州でのUP脱線について暫定報告書を公表",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/class-i/ntsb-releases-preliminary-report-on-up-derailment-in-kansas/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "NTSB は、10月15日にカンザス州 Greensburg 付近で起きた Union Pacific 列車の脱線について暫定報告書を公表し、37両が脱線、損害額は約240万ドルと推定した。",
-      "列車は機関車3両・中間DPU2両に積載インターモーダル車とオートラック171両を連結して西行中、午前8時25分ごろ脱線したが、負傷者と危険物の流出はなかった。",
-      "脱線前に約56mphで走行中にペナルティブレーキで停止し、ブレーキ管圧を回復して再出発した直後に非常ブレーキがかかって脱線が判明しており、NTSB は脱線車両と軌道構造の調査を続けている。"
-    ],
-    "collected_at": "2026-11-11T06:26:41-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "C.H. Robinson warns of persistent port and drayage constraints",
-    "title_ja": "米港湾の内陸輸送制約が継続、シャーシ不足と鉄道遅延",
-    "source": "Container News",
-    "url": "https://container-news.com/c-h-robinson-warns-of-persistent-port-and-drayage-constraints/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "C.H. Robinson は11月版 Edge Report で、輸入需要の落ち着く兆しが出ても米コンテナ港の内陸輸送の制約は続くとして、鉄道接続・シャーシ確保・ターミナル予約の逼迫を指摘した。",
-      "Pacific Merchant Shipping Association のデータでは、9月のロサンゼルス/ロングビーチ両港で鉄道搬出待ちの輸入コンテナのターミナル滞留は平均7.19日に達した。",
-      "本船荷役が順調でも、入港の偏りやコンテナ滞留の長期化がトラック・機材・ターミナル予約の需要を押し上げるため、輸入量の減少が直ちに内陸能力の改善につながらないと同社は警告している。"
-    ],
-    "collected_at": "2026-11-11T06:26:41-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Cargo surge and port congestion send Far East–Middle East rates climbing",
-    "title_ja": "極東-中東/インド航路の運賃指数、年初来250%上昇",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/cargo-surge-and-port-congestion-send-far-east-middle-east-rates-climbing/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "Container Trades Statistics（CTS）によると、極東-中東・インド亜大陸航路の運賃指数が年初来250%・前月比25%上昇し、主要航路で今年最大の伸びとなった。",
-      "ホルムズ海峡の手前に貨物を急いで運び込む動きが重なって今年のピークシーズンの同航路運賃は過去に例のない高水準に達し、新たな港湾混雑の波を招いた。",
-      "同航路の荷動きは中東情勢の悪化以降で初めて9月に回復しており、CTS の Nigel Pusey CEO は足元でも非常に強い価格が続いていると述べている。"
-    ],
-    "collected_at": "2026-11-11T06:26:41-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "El Niño transport chaos hits LatAm perishables exports",
-    "title_ja": "チリ港湾ストで、さくらんぼ輸出シーズンの出足に遅れ",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/el-nino-transport-chaos-hits-latam-perishables-exports/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "南米南部の農産物輸出業者が、天候不順による作柄悪化に加え、輸送路の寸断・ゲートウェイの問題・高い輸送コストに同時に直面していると The Loadstar が報じた。",
-      "チリでは運送業者が運賃の停滞・燃料高・港とサンティアゴを結ぶ幹線道路の新たな課金に抗議してストを行い、San Antonio 港のコンテナターミナルへのアクセスが遮断された。",
-      "San Antonio はチリの海上さくらんぼ輸出の主要ゲートウェイで、11月9日出航予定だった今季初の「Cherry Express」（積み込みは2日前開始予定）に影響が及んだ。"
-    ],
-    "collected_at": "2026-11-11T06:26:41-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "regulatory",
-    "title": "India’s box building business gets green light",
-    "title_ja": "インド、1,000億ルピーのコンテナ製造振興策が始動",
-    "source": "WorldCargo News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaVQ2MjFvRThnTDdaVC1TYTAxMTZpT1lsc183VmxUZzl4NEhxbE43bGZvVmVtaG9uTTZTaDdIM2FzRFlEQUlXZXBBdXotTk9IVjlDSUdUSThMTWk0NUNSbzBzMGJDUFU2ZVl0S0plZnlsZVNHdkJUVzVkUmNaTDk0ZGNxd0VBZEpHMmwxNDZDYld3cnNLODV6N0hqUVZqbm1kRzh3Zkkxbw?oc=5",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "インドのコンテナ製造振興が認可段階に入り、国産コンテナの量産に向けた枠組みが動き出したと報じられた。",
-      "政府は10月28日に総額1,000億ルピー（₹10,000 crore）規模の Container Manufacturing Promotion Scheme を閣議決定し、2039〜40年度までを対象に新設・増設を支援する。",
-      "年産能力を現状の約10倍となる75万TEUへ引き上げて世界生産の約95%を占める中国への依存を下げる狙いで、個別工場は原則として承認から3年以内の稼働が条件とされる。"
-    ],
-    "collected_at": "2026-11-11T13:23:39-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "DP World shifts 1m teu through alternative corridors amid Hormuz closure",
-    "title_ja": "DP World、約100万TEUを代替回廊へ振り替え",
-    "source": "Seatrade Maritime",
-    "url": "https://www.seatrade-maritime.com/ports-logistics/dp-world-shifts-1m-teu-through-alternative-corridors-amid-hormuz-closure",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "ホルムズ海峡の閉鎖が続くなか、DP World が約100万TEU相当の貨物を代替回廊経由に振り向けたと報じられた。",
-      "代替ルートはホルムズ海峡外の Fujairah・Khor Fakkan 両港と Jebel Ali からの陸上回廊が軸で、同社は約250万TEU分の新ターミナルを建設する50年コンセッションを Fujairah で取得したとされる。",
-      "内陸輸送を含む代替ルートのコストは従来の4〜5倍に達するとの指摘があり、Jebel Ali の取扱量減少に伴う湾岸での空コンテナ配置や機材回転への影響が続いている。"
-    ],
-    "collected_at": "2026-11-11T13:23:39-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "earnings",
-    "title": "FreightCar America (RAIL) Q3 2026 Earnings Call Transcript",
-    "title_ja": "FreightCar America、受注残の金額が28%増",
-    "source": "The Motley Fool",
-    "url": "https://www.fool.com/earnings/call-transcripts/2026/11/10/freightcar-america-rail-q3-2026-earnings-call-transcript/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "11月10日の第3四半期決算説明会で、9月末の受注残が2,660両・2億8,450万ドルとなり、金額ベースで前年同期比28%増になったと説明した。",
-      "四半期の納入は662両で前年同期の1,304両から半減した一方、2026年通期の納入3,100〜3,300両・売上3億7,000万〜4億1,000万ドル・調整後EBITDA1,500万〜1,900万ドルのガイダンスは据え置いた。",
-      "経営陣は2027年のガイダンス提示を見送ったが、11月初時点の受注残高は過去最高水準に近く、アフターマーケット事業の拡大が収益を支えるとした。"
-    ],
-    "collected_at": "2026-11-12T06:25:07-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Boom rolls on for dry box builders",
-    "title_ja": "ドライコンテナ生産、2026年は約800万TEUの見込み",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/container-industry/2026/11/boom-rolls-on-for-dry-box-builders/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "WorldCargo Newsによれば、2026年のドライコンテナ生産量は約800万TEUに達する見通しで、過去最高の2021年（813万TEU）に迫る水準となる。",
-      "船社による発注が高水準で続いていることが背景で、2026年上半期だけで約300万TEUが生産された。",
-      "生産が高水準で続けば、新造価格や中古価格を通じてリース会社の機材調達環境にも影響しうる。"
-    ],
-    "collected_at": "2026-11-12T06:25:07-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "regulatory",
-    "title": "Commerce Initiates Antidumping Duty and Countervailing Duty Investigations of Certain Railway Tank Cars and Subassemblies Thereof from Mexico",
-    "title_ja": "米商務省、メキシコ製タンク車のAD/CVD調査を開始",
-    "source": "U.S. Department of Commerce (ITA)",
-    "url": "https://www.trade.gov/ec-adcvd-case-announcements",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "米商務省は11月10日付で、メキシコ産の鉄道タンク車と組立部品に対する反ダンピング（AD）・補助金相殺（CVD）調査の開始を公表したとされる。",
-      "申立人は Union Tank Car 系の UTLX Manufacturing で、9月30日に提出した申立てではダンピングマージンを12.70〜32.58%と主張している。",
-      "ITCは開始通知の受領から25日以内に予備判定を行う日程で、商務省のCVD予備判定は12月24日が予定とされ、Greenbrier は関税賦課に反対する立場を示している。"
-    ],
-    "collected_at": "2026-11-12T13:21:39-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Touax to acquire composite boxes",
-    "title_ja": "Touax、Aelerの複合材コンテナを取得しリースバック",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/container-industry/2026/11/touax-to-acquire-composite-boxes/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "Touax Global Container Solutionsが、Aelerの複合材コンテナ「Unit One」の初期フリートを取得・保有し、Aelerへ長期リースすることで合意した。",
-      "Aeler共同創業者のNaïk Londono氏によれば初期フリートは2,500基超の新造ユニットで、生産は2026年10月に南アフリカの工場で始まった。",
-      "両社はTouaxが自社保有分と第三者保有分の双方のUnit Oneを管理する枠組みも整備中で、将来的な運用フリート拡大の余地があるとされる。"
-    ],
-    "collected_at": "2026-11-13T13:23:04-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Alaska Permanent eyes shift to ‘lower risk’ infra after slower deployment year",
-    "title_ja": "Alaska Permanent、低リスクのインフラ投資へ軸足移行",
-    "source": "Infrastructure Investor",
-    "url": "https://www.infrastructureinvestor.com/alaska-permanent-eyes-shift-to-lower-risk-infra-after-slower-deployment-year/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "運用資産880億ドルのAlaska Permanent Fundは、投資ペースが鈍化した1年を経て、より低リスクのインフラ資産へ軸足を移す方針を示した。",
-      "インフラとプライベートクレジットを合わせた「private income」の目標配分は10%から9%へ引き下げられる。",
-      "大型機関投資家が実物資産の配分を絞る動きは、インフラファンドやインフラデットの募集環境にとって逆風となる可能性がある。"
-    ],
-    "collected_at": "2026-11-14T13:22:52-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Rail Vision Completes AAR Technology Roadmap Testing Phase",
-    "title_ja": "Rail Vision、AAR技術ロードマップの試験段階を完了",
-    "source": "Railway Age",
-    "url": "https://www.railwayage.com/cs/rail-vision-completes-aar-technology-roadmap-testing-phase/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "Rail Vision は、AARの研究・試験子会社 MxV Rail が運営する Train Control, Communications and Operations (TCCO) 技術ロードマッププログラムで、本線用 TrackScout システムの試験段階を完了したと発表した。",
-      "今回の試験は restricted speed enforcement (RSE) の実現に向けたもので、同社のAIは線路上および周辺の障害物を最大2km先まで検知・分類し、映像と音声でリアルタイム警報を出す。",
-      "同社は2024年12月に同ロードマッププログラムへ参加し、2026年9月に機関車センサーの事前統合試験段階へ選定されており、北米貨物鉄道の自動化進展を測る指標となる。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Blackstone Infrastructure Announces Acquisition of Portland Natural Gas Transmission System from Morgan Stanley Infrastructure Partners and Global Infrastructure Partners",
-    "title_ja": "Blackstone、ガスパイプラインPNGTSをGIPらから買収",
-    "source": "Blackstone",
-    "url": "https://www.blackstone.com/news/press/blackstone-infrastructure-announces-acquisition-of-portland-natural-gas-transmission-system-from-morgan-stanley-infrastructure-partners-and-global-infrastructure-partners/",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "Blackstone Infrastructure が運用するファンドは、Global Infrastructure Partners と Morgan Stanley Infrastructure Partners の運用ファンドから Portland Natural Gas Transmission System (PNGTS) を買収する最終契約を締結した。",
-      "PNGTS はニューイングランドおよびカナダ大西洋岸に供給する全長296マイルのFERC規制対象パイプラインで、報道では輸送能力は日量46万Dth、取引対価は非開示ながら未償還のシニアノート2.5億ドルを含むとされる。",
-      "クロージングは規制承認等を条件に2027年前半を見込む。売り手2社は2024年にTC Energy らから約11.4億ドルで取得しており、インフラ実物資産のファンド間売買が続いていることを示す。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "regulatory",
-    "title": "Notice of Modification of Section 301 Action: China's Targeting of the Maritime, Logistics, and Shipbuilding Sectors for Dominance",
-    "title_ja": "USTR、中国船への港湾手数料の停止を2027年1月まで延長",
-    "source": "Federal Register (USTR)",
-    "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and",
-    "published_at": "2026-11-10",
-    "summary_ja": [
-      "USTRは11月10日の官報告示で、中国の海運・物流・造船分野を対象とする301条措置の停止を2027年1月9日午後11時59分（米東部時間）まで延長した。",
-      "停止期間中は海上輸送サービス手数料の支払い義務が生じず、中国製のship-to-shoreクレーンなど荷役機器への追加関税も停止対象に含まれる。",
-      "2025年11月10日に始まった1年間の停止に続く措置で、約60件の意見提出を経て、停止の前提となる状況が継続していると判断された。"
-    ],
-    "collected_at": "2026-11-26T13:25:19-08:00"
   }
 ]
