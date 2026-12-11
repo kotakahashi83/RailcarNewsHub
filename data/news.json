@@ -1,5 +1,35 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "STB accepts applications seeking trackage rights if UP-NS merger is approved",
+    "title_ja": "STB、UP-NS合併に条件を求める21者の申請を受理",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/stb-accepts-applications-seeking-trackage-rights-if-up-ns-merger-is-approved/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "STBは12月11日、UnionPacificとNorfolkSouthernが4月30日に提出した修正合併申請に対し、トラッケージライツなどの運行条件を求める21者の対抗申請（responsive applications）をすべて受理した。",
+      "受理は申請が手続規則に実質的に適合していることを認めたもので、内容の是非を判断したものではなく、一部の申請には追加情報の提出を求め、異議が出ていた提出物の一部は対抗申請ではなく意見（comments）として扱う。",
+      "今後の日程は2027年1月6日に追加情報、2月16日に対抗申請への意見、3月29日に反論の提出期限が設定され、最終意見書は5月28日期限。貨車所有者や荷主が求める合併条件の審理が本格化する。"
+    ],
+    "collected_at": "2026-12-11T13:21:55-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "CN Files a Notice of Dispute",
+    "title_ja": "CN、保線労組USW Local 2004について紛争通知",
+    "source": "CN",
+    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419923/0/en/cn-files-a-notice-of-dispute.html",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "CNは12月11日、カナダ全土の保線・橋梁作業員約2,800人を代表するUnited Steelworkers（USW）Local 2004との団体交渉について、連邦労働大臣に紛争通知（Notice of Dispute）を提出したと発表した。",
+      "現行の労働協約は12月31日に失効する予定で、紛争通知の提出を受けて通常は調停官が任命される。CNは交渉過程における通常の手続きだと説明している。",
+      "数日前にはTeamsters Canada Rail Conference（TCRC）もCNとの交渉決裂を通知済みで、組合側の説明によればCNは両組合のストライキ・ロックアウト可能時期をそろえ、輸送への影響を抑える狙いがあるとされる。"
+    ],
+    "collected_at": "2026-12-11T13:21:55-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Retailers raise cargo import forecast, December to be busiest on record",
@@ -88,6 +118,21 @@
       "サイドレター合意により、同ファンドはInvest Internationalの出資額の150%以上をオランダ関連の海運案件に投じることを目指し、老朽船隊の更新と脱炭素の資金ギャップ解消を狙う。"
     ],
     "collected_at": "2026-12-11T06:21:19-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Transnet cyberattack - when ports invoke force majeure, who's left holding the cargo?",
+    "title_ja": "Transnetの不可抗力宣言、滞留コスト負担に波紋",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/transnet-cyberattack-when-ports-invoke-force-majeure-whos-left-holding-the-cargo/",
+    "published_at": "2026-12-10",
+    "summary_ja": [
+      "Transnet Port Terminalsは12月6日のサイバー攻撃で南アフリカのコンテナターミナル5カ所の運営が混乱したことを受けフォースマジュール（不可抗力）を宣言し、12月10日時点でも宣言は継続している。",
+      "コンテナ荷役は12月8日までに通常能力の約70%まで回復したと報じられたが、ダーバンなどでは滞貨が残り、荷主側では「工場が停止している」との声も出たとされる。",
+      "インフラ事業者が不可抗力を宣言した場合に、滞留したコンテナのデマレージ・ディテンションや保管費を誰が負担するのかが契約上明確でなく、3PLや荷主が価格に織り込めないリスクとして浮上している。"
+    ],
+    "collected_at": "2026-12-11T13:21:55-08:00"
   },
   {
     "category": "rail_industry",
