@@ -107,6 +107,51 @@
   {
     "category": "container_leasing",
     "kind": "news",
+    "title": "Drewry: World Container Index Slightly Higher Last Week",
+    "title_ja": "Drewry WCI、1%上昇し40フィート4,358ドル",
+    "source": "Hellenic Shipping News (Drewry)",
+    "url": "https://www.hellenicshippingnews.com/drewry-world-container-index-slightly-higher-last-week/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "Drewry の World Container Index（12月10日時点の評価）は前週比1%上昇し、40フィートコンテナ当たり4,358ドルとなった。",
+      "上海→ロッテルダムが6%上昇して4,244ドル、上海→ジェノバが4%上昇して5,793ドルと、欧州向け航路が指数を押し上げた。",
+      "旺盛な需要と欧州各港の混雑が続くなか、船社は契約更改期と春節前の駆け込み需要をにらんで12月中旬の FAK 値上げを進めており、機材の回転悪化と調達コスト上昇につながりやすい局面にある。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "'Peak season that just won't stop' piles pressure on US intermodal system",
+    "title_ja": "南カリフォルニア港湾で鉄道待ちコンテナ4.2万本超、ピーク季が長期化",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "米輸入の4割超を扱うロサンゼルス／ロングビーチ港で取扱量の記録更新が続き、11月のコンテナ取扱量は前年同月比9.8%増、ロングビーチの年初来は950万TEUを超えて年間1,000万TEU突破の勢いにあると報じられた。",
+      "12月3日時点で両港には鉄道輸送を待つ輸入コンテナが4万2,000本以上滞留し、鉄道での滞留時間も伸びており、内陸へ運ぶ鉄道側の処理能力が需要に追いついていない。",
+      "小売の需要見通し、関税、春節前の出荷期間の短さが重なるため、ゲートウェイと鉄道ハブの混雑圧力は当面続くとみられ、空コンテナの回転と機材調達に影響しうる。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Carriers in line to develop new Panama Canal transhipment terminals",
+    "title_ja": "パナマ運河の新トランシップ拠点、大手3船社が事前資格を通過",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/carriers-in-line-to-develop-new-panama-canal-transhipment-terminals/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "パナマ運河庁（ACP）は、運河の両側に設ける新トランシップターミナル2件のコンセッション事前資格審査が終了したと発表した。",
+      "通過したのは CMA CGM（CMA Terminals）、Maersk（APM Terminals）、MSC（Terminal Investment）の世界大手3船社系ターミナル事業者で、対象は太平洋側の Corozal と大西洋側の Telfers Island、合計で年間約600万TEUの取扱能力追加が見込まれる。",
+      "2件は別々のコンセッションとして公募されているが1社が両方を開発することも可能とされ、中米のトランシップ機能と空コンテナの再配置ルートに影響しうる。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
     "title": "Retailers raise cargo import forecast, December to be busiest on record",
     "title_ja": "NRF、12月の米コンテナ輸入を過去最高の232万TEUと予測",
     "source": "FreightWaves",
@@ -450,6 +495,21 @@
     "collected_at": "2026-12-12T06:24:16-08:00"
   },
   {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "FreightCar America, Inc. to Attend Noble Virtual Equity Conference",
+    "title_ja": "FreightCar America、12月16日の投資家向け会議にCFOが登壇",
+    "source": "GlobeNewswire (FreightCar America)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/09/3418734/0/en/freightcar-america-inc-to-attend-noble-virtual-equity-conference.html",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "FreightCar America は12月9日付リリースで、Noble Capital Markets 主催のバーチャル株式会議に参加すると発表した。",
+      "会議は12月16日に開催され、同社CFOが投資家との個別面談に応じる予定としている。",
+      "同社は貨車および貨車部品の製造・供給を手がけ、直近1年で部品サプライヤーの買収を重ねており、部品事業の収益貢献が投資家の関心事となっている。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "CPKC announces 25 tentative agreements with U.S. unions",
@@ -765,6 +825,36 @@
     "collected_at": "2026-12-10T13:22:40-08:00"
   },
   {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform",
+    "title_ja": "Wabtec、顧客共同出資型の技術開発ブランド「Forgeworks」を始動",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/wabtec-launches-forgeworks-targets-customers-as-co-investors-in-rail-innovation-platform",
+    "published_at": "2026-12-08",
+    "summary_ja": [
+      "Wabtec は、ピッツバーグ拠点の Advanced Technology Group（ATG）が手がける先行開発を「Forgeworks」として新ブランド化したと報じられた。",
+      "顧客が開発初期から費用を分担する「SPARK」契約を軸とし、個別の買い手と用途に紐付けた設計を進める仕組みで、AI・自動化・設計・電気・機械・サイバー・クラウドの各エンジニアリング人材を集約している。",
+      "2024年の InnoTrans で公開した軌道走行型の検査ロボット「RailGhost」や、既存機関車にデジタル機能を後付けする「Pathfinder」などが対象で、多くは試作・開発段階とされ、サプライヤーが開発リスクを顧客と分担する動きとして注目される。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "BNSF's BIG Project Faces Hurdle",
+    "title_ja": "加州裁判所、BNSFのBarstow大型ターミナル計画に差し止め判断",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/regulatory/bnsfs-big-project-faces-hurdle/",
+    "published_at": "2026-12-08",
+    "summary_ja": [
+      "カリフォルニア州サンバーナディーノ郡上位裁判所は12月4日、BNSF の Barstow International Gateway（BIG）を承認した Barstow 市の環境審査が州環境品質法（CEQA）に適合していないと判断した。",
+      "判決は大気質への影響評価が更新されていない点を問題とし、同市と BNSF に対する差し止め的救済を含むとされる。事業規模は約40億ドルで、完成すれば世界最大級の貨物鉄道ヤードとなる計画。",
+      "BNSF は控訴の方針を明らかにしており、西海岸の港湾からの内陸輸送能力拡張スケジュールに不確実性が加わる。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "Intermodal sets another U.S. record in November",
@@ -853,6 +943,36 @@
       "司法省は11月18日期限までに提出された200件超の実質的意見の精査に時間を要すると主張しており、本意見ではSTBの公共利益基準の下での競争問題に絞ると説明している。"
     ],
     "collected_at": "2026-12-10T13:22:40-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "CPKC reaches 25 new tentative bargaining agreements covering various US employees",
+    "title_ja": "CPKC、米国の労組と25件の暫定労働協約に到達",
+    "source": "BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/international/2026/12/07/cpkc-reaches-25-new-tentative-bargaining-agreements-covering-various-us-employees/",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "CPKC は12月7日、米国の複数労組との間で25件の暫定労働協約に達したと発表した。",
+      "対象は約1,400人で、保線部門の BMWED と9件、信号通信の BRS と7件、機械工の IAMAW と6件、列車指令の ATDA と2件（カンザスシティの指令員約90人を対象とする5年契約を含む）とされ、主要協約は5年の長期契約となっている。",
+      "いずれも組合員による批准が前提で、米国側の労務コストと運行安定性の先行きを左右する内容となる。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Ares raises $8.1bn for infra debt fund",
+    "title_ja": "Ares、インフラデット戦略で134億ドル超を調達",
+    "source": "Alternative Credit Investor",
+    "url": "https://alternativecreditinvestor.com/2026/12/07/ares-raises-8-1bn-for-infra-debt-fund/",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "Ares Management は、グローバル・インフラデット戦略で134億ドル超を調達したと発表し、Ares Infrastructure Debt Fund VI（IDF VI）の最終クローズを完了した。",
+      "IDF VI の規模は約81億ドル（エクイティ約72億ドルに約9億ドルのレバレッジを想定）で、60億ドルの目標を約20%上回り、前号の約50億ドルから大きく積み増した。",
+      "同ファンドはデジタル・エネルギー・輸送・公益の借り手に直接融資する戦略で、すでに23案件に27億ドル超をコミット済み。プラットフォームの運用資産は2026年9月末時点で約160億ドルに達し、輸送インフラ向けデットの資金供給が厚みを増している。"
+    ],
+    "collected_at": "2026-12-12T13:22:30-08:00"
   },
   {
     "category": "container_leasing",
