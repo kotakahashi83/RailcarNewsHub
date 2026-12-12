@@ -30,6 +30,81 @@
     "collected_at": "2026-12-11T13:21:55-08:00"
   },
   {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "Amendments to Brake System Safety Standards Governing Operations Using an Electronic Air Brake Slip System",
+    "title_ja": "FRA、電子ブレーキ記録を使う列車の制動試験要件を緩和",
+    "source": "Federal Register (Federal Railroad Administration)",
+    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25227/amendments-to-brake-system-safety-standards-governing-operations-using-an-electronic-air-brake-slip",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "FRAは12月11日、電子エアブレーキスリップ（eABS）システムを用いる運行に柔軟性を認める最終規則を公示した。",
+      "有効なeABS記録を持つ貨車は、ブレーキ試験のための停止を挟まずに走行できる距離が延長される。",
+      "eABS記録を持つ貨車のみで編成された列車では追加のブレーキ試験なしに増解結が可能となり、FRAは同記録の閲覧により機械検査の順守監督を強化する。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Intermodal demand brings container congestion at Southern California ports: Analysis",
+    "title_ja": "南カリフォルニア港、鉄道待ちコンテナが4.5万本規模に",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/intermodal/intermodal-demand-brings-container-congestion-at-southern-california-ports-analysis/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "LA港では12月9日時点で1万7,000本超が鉄道積み込みを待ち、うち5,000本超が9日以上滞留、今季の滞留日数は最大13.4日に達した。",
+      "Long Beach港でも12月10日時点で約2万8,000本が待機し、9日以上の滞留が9,000本を超えた。",
+      "滞留はUnion PacificとBNSF双方向けの貨物に及び、BNSFは記録的な輸入量と豪雨・洪水による一時的なアクセス障害が影響したと説明している。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Spot rates diverge, but costs set to rise during 'pre-peak season ramp-up'",
+    "title_ja": "アジア欧州のスポット運賃が続伸、太平洋航路は小幅下落",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "Drewry WCIの上海－ロッテルダムは前週比6%上昇の40フィート4,244ドル、上海－ジェノバは4%高の5,793ドルとなった。",
+      "アジア－北欧州は2週連続の上昇で、直近2週間でスポット運賃は40フィート当たり740ドル上昇した。",
+      "アジア－地中海は4週連続でそれを上回る伸びとなった一方、太平洋航路は小幅下落し、主要東西航路で方向が分かれている。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Schedule reliability plummets as shippers face paying elevated rates for deteriorating service levels",
+    "title_ja": "定時性悪化でも運賃は上昇、荷主の負担が二重に",
+    "source": "Hellenic Shipping News (Xeneta)",
+    "url": "https://www.hellenicshippingnews.com/schedule-reliability-plummets-as-shippers-face-paying-elevated-rates-for-deteriorating-service-levels/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "Xenetaの週次市場更新によると、極東－欧州では運賃への上昇圧力、極東－米国では下落圧力が続いている。",
+      "12月中旬の欧州向け値上げは12月初旬より小幅になる見込みだが、地中海向けスポットは1FEU当たり7,000ドルに迫り2026年の最高値となる可能性があるとしている。",
+      "同時に定時運航率は悪化しており、荷主は高い運賃を払いながらサービス水準の低下に直面していると指摘している。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Balder becomes first IoT provider certified under DCSA Track & Trace 3.0",
+    "title_ja": "Balder、DCSAのIoT追跡規格で初の認証取得",
+    "source": "Container News",
+    "url": "https://container-news.com/balder-becomes-first-iot-provider-certified-under-dcsa-track-trace-3-0/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "ノルウェーのBalder Technologyが、DCSAのTrack & Trace 3.0規格でIoT事業者として初の「Event Producer」認証を取得した。",
+      "同規格は2026年9月に導入され、位置情報・ジオフェンス通過・扉の開閉などIoT由来のイベントを従来の輸送イベントに統合する。",
+      "同社の追跡機器Northstarは位置・扉開閉・温度・衝撃を監視し、標準形式でのデータ連携により船社システムへの個別マッピングが不要になる。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Retailers raise cargo import forecast, December to be busiest on record",
@@ -133,6 +208,21 @@
       "インフラ事業者が不可抗力を宣言した場合に、滞留したコンテナのデマレージ・ディテンションや保管費を誰が負担するのかが契約上明確でなく、3PLや荷主が価格に織り込めないリスクとして浮上している。"
     ],
     "collected_at": "2026-12-11T13:21:55-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "Trinity Industries, Inc. Increases Quarterly Dividend to $0.32 / Share",
+    "title_ja": "Trinity、四半期配当を0.32ドルに増配し8年連続",
+    "source": "Trinity Industries (press release)",
+    "url": "https://stockhouse.com/news/press-releases/2026/12/10/trinity-industries-inc-increases-quarterly-dividend-to-0-32-share",
+    "published_at": "2026-12-10",
+    "summary_ja": [
+      "Trinity Industries は12月10日、四半期配当を1株0.31ドルから0.32ドルに引き上げると発表した。",
+      "増配率は3.2%で年率換算1.28ドルとなり、配当の引き上げは8年連続となる。",
+      "支払日は2027年1月29日、株主確定日は同1月15日で、貨車リース事業の収益を背景に株主還元を継続する姿勢を示した。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
   },
   {
     "category": "rail_industry",
@@ -343,6 +433,21 @@
       "Die GüterbahnenとmofairはITシステムの前倒し導入を批判し、機関車・貨車・乗務員の配置が狂うと警告。事業者側は3月末までの線路使用権の一時放棄を補償付きで認めるかを協議している。"
     ],
     "collected_at": "2026-12-11T06:21:19-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Asia-Europe rail freight hit by border bans in both directions",
+    "title_ja": "ロシア・カザフの通過制限でアジア欧州鉄道輸送が停滞",
+    "source": "RailFreight.com",
+    "url": "https://www.railfreight.com/railfreight/2026/12/09/asia-europe-rail-freight-hit-by-border-bans-in-both-directions/",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "ロシアがカザフスタンを含む8カ国発でベラルーシ向けおよび同国経由の貨物の受け入れを拒否していると報じられた。",
+      "逆方向ではカザフスタンが、ロシア・ベラルーシ発で中央アジア向けの貨物についてSaryagash国境通過点を閉鎖した。",
+      "双方向の制限でアジア－欧州の鉄道貨物回廊が影響を受け、事業者は中央回廊やバルト海港湾など代替ルートの検討を迫られている。"
+    ],
+    "collected_at": "2026-12-12T06:24:16-08:00"
   },
   {
     "category": "rail_industry",
@@ -4633,215 +4738,5 @@
       "前身のFund Vは280億ドルで世界最大のクローズドエンド型インフラファンドであり、Tritonを傘下に持つBrookfieldの輸送実物資産への投資余力が一段と拡大する。"
     ],
     "collected_at": "2026-11-24T06:23:25-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Weekly U.S. rail traffic remains strong",
-    "title_ja": "米鉄道輸送量、11月7日週は前年比6.6%増",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/weekly-us-rail-traffic-remains-strong/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "AAR統計によると11月7日までの週の米国の輸送量は車扱とインターモーダル合計で52万6,283ユニット、前年同週比6.6%増となった。",
-      "車扱は22万7,914台で1.3%増にとどまる一方、インターモーダルは29万8,369個で11%増と伸びを主導した。",
-      "年初44週の累計は2,264万1,547ユニットで3.9%増。米加墨9社合計の当該週の輸送量は72万1,559ユニット・6.7%増だった。"
-    ],
-    "collected_at": "2026-11-12T13:21:39-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "earnings",
-    "title": "Hapag-Lloyd nearly doubles Q3 EBITDA and raises 2026 outlook",
-    "title_ja": "Hapag-Lloyd、第3四半期EBITDA倍増で通期見通しを上方修正",
-    "source": "Container News",
-    "url": "https://container-news.com/hapag-lloyd-nearly-doubles-q3-ebitda-and-raises-2026-outlook/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "第3四半期のグループEBITDAは17.3億ドルで前年同期の8.66億ドルからほぼ倍増し、EBITは10.9億ドル、純利益は9.99億ドルとなった。",
-      "売上高は68.8億ドル（前年同期54.6億ドル）、平均運賃は前年比約28%上昇して1TEU当たり1,808ドルに達した。",
-      "運賃上昇と高い船腹稼働率が利益を押し上げ通期見通しを引き上げた一方、地政学的緊張と悪天候による運航コスト増が続いており、荷動きの強さはコンテナ機材需給の下支え要因となる。"
-    ],
-    "collected_at": "2026-11-12T13:21:39-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "earnings",
-    "title": "HMM operating profit surges 370% in third quarter",
-    "title_ja": "HMM、第3四半期の営業利益が370%増",
-    "source": "Container News",
-    "url": "https://container-news.com/hmm-operating-profit-surges-370-in-third-quarter/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "韓国のHMMは第3四半期の営業利益が1兆4,000億ウォンとなり、前年同期の2,970億ウォンから370%増加した。",
-      "売上高は4兆1,300億ウォンで52%増、純利益は1兆5,400億ウォンで405%増、営業利益率は約34%に達した。",
-      "前四半期比でも売上高21%増・営業利益294%増と改善しており、同社はコスト最適化と船隊運航の効率化を要因に挙げている。"
-    ],
-    "collected_at": "2026-11-12T13:21:39-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Spanish box terminals face cargo backlog after general strike",
-    "title_ja": "スペイン全国ストでコンテナ荷役停止、滞貨が発生",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/spanish-box-terminals-face-cargo-backlog-after-general-strike/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "11月11日のスペイン全国ストライキでコンテナターミナルが相次ぎ閉鎖し、本船が沖待ちとなった状態からの復旧作業が始まった。",
-      "Algeciras ではコンテナ荷役が完全に停止し、Valencia は積み揚げを中断、Barcelona も港湾労働者が関わる作業が止まった（主要な海上サービスは継続）。",
-      "滞貨の規模はなお不明で、影響は「ゼロ」とするフォワーダーもある一方、AISデータでは1,072TEU型の Contship Zen が沖待ちを続けていた。"
-    ],
-    "collected_at": "2026-11-12T13:21:39-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Infranity raises €1.5bn for fourth infra debt fund",
-    "title_ja": "Infranity、第4号インフラ債務戦略で15億ユーロを調達",
-    "source": "Alternative Credit Investor",
-    "url": "https://alternativecreditinvestor.com/2026/11/12/infranity-raises-e1-5bn-for-fourth-infra-debt-fund/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "Generali Investments 傘下の Infranity が、インフラ債務戦略第4号を目標額どおり15億ユーロで最終クローズした。",
-      "金額には共同投資ビークルへのコミットメントを含み、前号は2023年にクローズしていた。",
-      "欧州のインフラ資産・企業への投融資を行い、エネルギー移行や脱炭素モビリティなどを対象に既に16件の投資を実行済みとしている。"
-    ],
-    "collected_at": "2026-11-12T13:21:39-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "BLET ends Wheeling & Lake Erie strike",
-    "title_ja": "BLET、Wheeling & Lake Erieでのストを即日収束",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/blet-ends-wheeling-lake-erie-strike",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "BLET（機関士・乗務員組合）は、11月11日正午に開始したWheeling & Lake Erie Railwayへのストライキが同日中に解決したと発表した。",
-      "同鉄道が契約上の保護を尊重し、組合所属の車掌の代わりに管理職を充てる運用を停止することに合意したとMark L. Wallace会長が説明した。",
-      "連邦控訴裁が管理職による車掌代替を「major dispute」と判断した先行判決が根拠となり、鉄道労働法下では異例のスト実施となった。"
-    ],
-    "collected_at": "2026-11-13T13:23:04-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "MEPs push for €91bn CEF with priority for cross-border rail links",
-    "title_ja": "欧州議会委員会、CEFを910億ユーロ超に増額要求",
-    "source": "RailFreight.com",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGE5S2hGaVBPaTB2TTBWVTV2V2p3OGE1aUppRnd3WnFrOGd1QUl4QV9mVk0zU1p0MTRKUGdEcG1Jb01lM2FPR2NFcV9SekdpX0NWd29EY3lfd1I5eWtzNE8zd0Rqc0FiSnVUNmJsWW9hTnhkSmhDRFFXRFp3a05tVVVWR3VJT2UxbS1nYm4wcmJQdEtRQXVQN01mQnFFaEtoVzVDdXJjaEkwck5UWUg3REQ0Q2pHX2ZE?oc=5",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "欧州議会の交通委員会と産業委員会が、2028〜2034年のConnecting Europe Facility（CEF）を910億ユーロ超とするよう求める立場をまとめた。",
-      "この水準は比較対象となる案を約100億ユーロ上回り、国境を越える鉄道路線の整備を優先事項として位置づけている。",
-      "鉄道業界団体はCEFの交通枠削減に一貫して反対しており、今回の委員会の立場は次期EU予算交渉のたたき台となる。"
-    ],
-    "collected_at": "2026-11-13T13:23:04-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Reefer box production stays strong",
-    "title_ja": "2026年のリーファー生産、前年割れでも高水準の発注続く",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/refrigeration/2026/11/reefer-box-production-stays-strong/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "2026年のリーファーコンテナ生産量は2025年を下回る見込みだが、発注自体は引き続き堅調な水準にあると報じられている。",
-      "老朽リーファーの更新需要、生鮮貨物の荷動き、競争的な新造価格が発注を支える要因として挙げられている。",
-      "メーカー別ではFUWA Guangdongの2026年リーファー生産が前年比42%増の44,272TEUに達したとされる。"
-    ],
-    "collected_at": "2026-11-14T06:25:22-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "'What will actually change this time?' Rail freight questions new Dutch-German rail pact",
-    "title_ja": "オランダ・ドイツが鉄道協力宣言、貨物業界は実効性を疑問視",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/12/what-will-actually-change-this-time-rail-freight-questions-new-dutch-german-rail-pact/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "オランダとドイツが、貨物輸送と軍事輸送（military mobility）を含む鉄道分野での協力強化を掲げた共同宣言に署名した。",
-      "オランダの鉄道貨物業界は宣言を歓迎しつつ、過去の合意と何が変わるのかが見えないとして実効性に疑問を示し、未解決課題のリストを提示している。",
-      "実務面では独Oberhausen-Emmerich間の第3線路工事に伴い、ロッテルダムとドイツを結ぶBetuwe線が11月9〜16日に閉鎖された。"
-    ],
-    "collected_at": "2026-11-14T06:25:22-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "China-Europe trains keep growing as return trips creep ahead",
-    "title_ja": "中欧班列、1〜10月は約15%増で復路が往路を上回る",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/12/china-europe-trains-keep-growing-as-return-trips-creep-ahead/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "2026年1〜10月の中国〜欧州間鉄道貨物列車の本数が、前年同期比で約15%増加した。",
-      "輸送方向にも変化があり、欧州から中国へ戻る復路の列車本数が中国発の西行き列車をわずかに上回った。",
-      "復路の増加は欧州側での空貨車・空コンテナの滞留を緩和する方向に働き、機材の回転効率に影響しうる。"
-    ],
-    "collected_at": "2026-11-15T13:23:32-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "regulatory",
-    "title": "Regulators allow operator transition at ports of LA, Long Beach to proceed",
-    "title_ja": "STB、LA・LB港の鉄道運行をABLへ移管容認",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/regulatory/regulators-allow-operator-transition-at-ports-of-la-long-beach-to-proceed/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "STBは11月12日、BNSFとUnion Pacificの共同出資会社 Alameda Belt Line (ABL) がロサンゼルス・ロングビーチ両港の鉄道運行を引き継ぐ免除について発効の留保を解除し、即時発効とした。",
-      "現在の入換運行者 Pacific Harbor Line が求めた発効延期(stay)の申立ては却下され、STBは移行は複雑になり得るが輸送の混乱を招かずに進められると判断した。",
-      "ロングビーチ港湾委員会は11月9日に2036年までを初期契約期間とするABL契約を承認し、開始時点でTier 4または排出ゼロ機関車24両の配備を求めている。ロサンゼルス側は市議会の最終承認が11月18日に予定されている。"
-    ],
-    "collected_at": "2026-11-16T06:30:38-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Intermodal leads U.S. rail traffic up 6.6% from a year ago",
-    "title_ja": "米鉄道輸送量6.6%増、インターモーダルが牽引",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/intermodal-leads-u-s-rail-traffic-up-6-6-from-a-year-ago",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "AARによると11月7日までの週の米国鉄道輸送量は前年同週比6.6%増となり、インターモーダルが11%増と牽引、カーロードは1.3%増だった。",
-      "10の品目グループのうち7つが増加し、自動車・部品が10.4%増、林産品が10.1%増、金属鉱・金属が6.4%増。一方で穀物は2.4%減、非金属鉱物は1.7%減、石炭は1.2%減だった。",
-      "2026年第44週までの累計では総輸送量が前年同期比3.9%増、インターモーダルが4.9%増、カーロードが2.7%増で、穀物は週次では減少しつつも年初来9.7%増と最も伸びている。"
-    ],
-    "collected_at": "2026-11-16T06:30:38-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "US Military to test collapsible boxes",
-    "title_ja": "GenFlat、米軍向け折りたたみコンテナ試作でSEA BOXと提携",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/container-industry/2026/11/us-military-to-test-collapsible-boxes/",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "折りたたみコンテナを開発する GenFlat は、米国のコンテナメーカー SEA BOX と契約し、米軍の複数部門を想定した20フィート折りたたみコンテナの試作機を製造すると報じられた。",
-      "SEA BOX は軍用途における GenFlat の米国内独占製造者となり、両社は戦略的協業契約も締結したとされる。報道では Defense Logistics Agency の関与が示唆されている。",
-      "折りたたみ構造の狙いは空コンテナ回送に伴うスペースと輸送コストの削減で、採用が進めば機材回送の経済性に影響しうるが、収益化に苦戦してきた GenFlat にとっては事業の後押しとなる。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Greenbrier Europe masters production of tank cars at Romania’s site in Caracal",
-    "title_ja": "Greenbrier Europe、ルーマニアCaracal工場でタンク貨車量産",
-    "source": "rollingstock",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZU0zSHFsWkhUOWRXaG1LVTR6S0JjdU9vZjRfVXJvRGVZZWp3SEZVMXZRbVBma2RWQUJsSkVPQm9RRkNCUFdZSlgxRGQzcGxUdWJFUGFybWFWU3J5eXZ2Yk5sc2hobF9oSGFRTTBJVDI1UVlXVWNBOUtsNHl0U3Y0OGVUbGxOUHhzSGNveUNQRzZKbEU2Z3hGM3pRZ191YnpNazlGam9GQS1TaGdibS1raTNQdWZPWWdzNTgwNzlR?oc=5",
-    "published_at": "2026-11-12",
-    "summary_ja": [
-      "Greenbrier Europeは、ルーマニアのCaracal工場で新型の4軸タンク貨車（容量88立方メートル、Za(c)ns形）の引き渡しを開始した。",
-      "タンク径を拡大して車体長を従来設計の15,240ミリから15,000ミリへ短縮し、750メートル編成で最大93トンの積載増が可能としている。",
-      "対象車両はEU域内で有力な貨車リース会社の一つであるGreenbrier Leasing Europe向けで、2025年に閉鎖したArad工場の生産をCaracalなどへ移管した流れに沿う動きとみられる。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
   }
 ]
