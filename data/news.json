@@ -180,6 +180,51 @@
     "collected_at": "2026-12-13T06:22:42-08:00"
   },
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
+    "title_ja": "米鉄道輸送量、12月第1週は7.7%増でインターモーダル2桁増",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "AARによると、12月5日までの週の米鉄道総輸送量は54万8,864件で前年同週比7.7%増となり、12月を強含みで立ち上がった。",
+      "インターモーダルが31万209個で10.7%増、カーロードは23万8,655両で3.9%増と、10商品群のうち8群が増加した。",
+      "金属鉱石・金属が14.7%増、自動車・部品が13.1%増、化学品が9.7%増の一方、穀物は11.7%減、石炭は0.9%減。年初48週累計では総輸送量が4.1%増となっている。"
+    ],
+    "collected_at": "2026-12-14T06:22:04-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "personnel",
+    "title": "For UP, Marketing, Sales Leadership Changes",
+    "title_ja": "Union Pacific、マーケティング・営業幹部を刷新",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/freight/class-i/for-up-marketing-sales-leadership-changes/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "UPは、マーケティング・営業部門の幹部人事を2027年1月1日付で発効させると、Kenny Rocker執行副社長名の顧客向け通知で明らかにした。",
+      "Jacque Bendon氏がSVP-Premium、Elise Gosch氏がSVP-Industrial、Reed Janousek氏がSVP-Bulkに就き、Terry Atkinson氏がLoup Logistics担当副社長となる。",
+      "一連の異動はKari Kirchhoefer氏（SVP-Premium）とJason Hess氏（SVP-Bulk）の退職に伴うもので、荷主対応の窓口が貨車リース顧客にとっても入れ替わる。"
+    ],
+    "collected_at": "2026-12-14T06:22:04-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "regulatory",
+    "title": "Splash Ports latest: Europe prepares for military mobilisation",
+    "title_ja": "EU、軍事機動法案で商業港の優先利用を規定へ",
+    "source": "Splash247",
+    "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "EUの立法者が軍事機動（military mobility）に関する法案で暫定合意し、商業港を含む戦略的輸送インフラの特定と保護を加盟国に義務付ける。",
+      "緊急時のメカニズムでは軍の輸送が商業貨物より優先されうるとされ、欧州主要港のバース・ヤード配分や滞留に影響する可能性がある。",
+      "同日の報道ではホーチミン市が23.4百万TEU規模のCai Mep Haターミナル用地転用を原則承認し、MSC支援のCan Gioと合わせベトナム南部で4,000万TEU超の能力追加が見込まれることも伝えられた。"
+    ],
+    "collected_at": "2026-12-14T06:22:04-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Retailers raise cargo import forecast, December to be busiest on record",
@@ -313,6 +358,21 @@
       "Cass の出荷指数は前年同月比5.9%増・季節調整後で前月比1.7%増、FTR のトラック輸送環境指数は9月の8.3から12.9へ上昇し、ACT Research は貨物サイクルが拡大局面に入ったとの見方を示している。"
     ],
     "collected_at": "2026-12-13T13:23:24-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "ONE and Suez Canal Authority agree on gradual resumption of shipping services",
+    "title_ja": "ONEとスエズ運河庁、航路の段階的再開で合意",
+    "source": "Container News",
+    "url": "https://container-news.com/one-and-suez-canal-authority-agree-on-gradual-resumption-of-shipping-services/",
+    "published_at": "2026-12-10",
+    "summary_ja": [
+      "ONEとスエズ運河庁（SCA）が、ONEのスエズ運河経由サービスを段階的に再開することで合意したと報じられた。",
+      "イスマイリアのSCA本部でOssama Rabiee総裁とONE欧州・アフリカ統括のTomohiro Hosaka氏が会談し、Hosaka氏は全サービスの復帰意向を示したが、全面再開の時期は公表されていない。",
+      "ONE・HMM・Yang Mingのプレミアアライアンスは2027年初めからFP2・FE3の紅海経由復帰を準備しており、喜望峰迂回の解消は航海日数の短縮を通じて空コンテナの滞留・偏在にも影響しうる。"
+    ],
+    "collected_at": "2026-12-14T06:22:04-08:00"
   },
   {
     "category": "rail_industry",
@@ -4738,35 +4798,5 @@
       "同港の10月までの累計取扱量は910万TEU(前年同期比約5%増)で、PMAによればスト対象ターミナルはロングビーチ港の貨物の約85%、ロサンゼルス港の約33%を扱う。"
     ],
     "collected_at": "2026-11-16T06:30:38-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "earnings",
-    "title": "ICTSI throughput rises 13%",
-    "title_ja": "ICTSI、1〜9月の港湾事業収入が24%増",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/11/ictsi-throughput-rises-13/",
-    "published_at": "2026-11-14",
-    "summary_ja": [
-      "ICTSIは2026年1〜9月の港湾事業収入が前年同期の23.4億ドルから24%増の29.0億ドルになったと発表した。",
-      "同期間のコンテナ取扱量は13%増と報じられ、世界各地のターミナルで荷動きが拡大している。",
-      "取扱量の伸びを上回る収入増はTEU当たり単価の上昇を示唆し、コンテナ機材の稼働が高水準で続く環境と整合する。"
-    ],
-    "collected_at": "2026-11-15T06:23:46-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Brookfield gathers $26B for Fund VI, eyes $30B by early 2027",
-    "title_ja": "Brookfield、旗艦インフラ6号ファンドで260億ドルを集約",
-    "source": "Dealroom",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQnJYbkxWMFdWeFQ4SDFRaDBxVEtCSFVQSndzNURXanhaOWF1N1F1YXNKUUVXVmNnakhXeVRvUXVyV21EZkQwNDJOQ3NpdS1OblcxRWxlYkZ0WXljbXZNQTZXNE5VX3lMR0N3dHA0Wk5JYnVENFlxVVRtQVFZaF9PR19Yamk4NWN1YURhMzZxSVFGcWVITmc?oc=5",
-    "published_at": "2026-11-14",
-    "summary_ja": [
-      "Brookfield Asset Management の第3四半期報告によると、旗艦インフラファンド Brookfield Infrastructure Fund VI（BIF VI）へのコミットメント総額が260億ドルに達した。",
-      "うち約130億ドルは四半期末以降に集まったもので、数週間内のファーストクローズと2027年初までの300億ドル規模の達成を見込んでいる。",
-      "前身の Fund V は280億ドルを調達しており、コンテナリース大手 Triton を傘下に持つ同社が輸送関連の実物資産へさらに資金を振り向ける余地が広がる。"
-    ],
-    "collected_at": "2026-11-29T06:25:59-08:00"
   }
 ]
