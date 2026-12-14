@@ -1,5 +1,20 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Rail Volumes Hit Records While Truckload Stays Tight",
+    "title_ja": "米インターモーダル輸送量が過去最高、トラック逼迫が追い風",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/rail-volumes-hit-records-while-truckload-stays-tight",
+    "published_at": "2026-12-14",
+    "summary_ja": [
+      "12月10日の米国発インターモーダルコンテナ輸送量が過去最高に達し、2024年の前回ピークを約6%上回った。",
+      "FreightWavesのIntermodal Contract Savings Indexは約31.2%と、2026年初の約16%からほぼ倍の水準に拡大している。",
+      "年末にかけてトラック輸送の車両需給が引き締まり、コスト差を背景に荷主の鉄道シフトが続いているとみられる。"
+    ],
+    "collected_at": "2026-12-14T13:23:34-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Port of Long Beach set to surpass 10 million TEU in 2026",
@@ -223,6 +238,21 @@
       "同日の報道ではホーチミン市が23.4百万TEU規模のCai Mep Haターミナル用地転用を原則承認し、MSC支援のCan Gioと合わせベトナム南部で4,000万TEU超の能力追加が見込まれることも伝えられた。"
     ],
     "collected_at": "2026-12-14T06:22:04-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "regulatory",
+    "title": "EU questions €131m Belgian rail aid, raising concerns over fairness and funding",
+    "title_ja": "欧州委、Lineas向けベルギー政府支援1.31億ユーロを本格調査",
+    "source": "The Brussels Times",
+    "url": "https://www.brusselstimes.com/2446305/eu-questions-e131m-belgian-rail-aid-raising-concerns-over-fairness-and-funding",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "欧州委員会は、ベルギー政府による鉄道貨物会社Lineasへの約1億3,100万ユーロの再建支援について正式調査を開始した。",
+      "支援は既往の救済ローンと利息の資本転換に3回の資本注入を組み合わせる内容で、2028年までの再建計画は2月に提出されていた。",
+      "委員会はEUの国家補助規則との整合性に疑義があるとしており、2025年12月には6,100万ユーロの救済ローンを承認していた。"
+    ],
+    "collected_at": "2026-12-14T13:23:34-08:00"
   },
   {
     "category": "container_leasing",
@@ -658,6 +688,21 @@
       "提携はプロダクト開発・共同投資・資本ソリューションが対象で、CIPのシニアパートナーは既存の持分と経済的権益を維持する。"
     ],
     "collected_at": "2026-12-13T06:22:42-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
+    "title_ja": "LA港、輸入コンテナの29.7%が9日超滞留で鉄道待ち拡大",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
+    "published_at": "2026-12-09",
+    "summary_ja": [
+      "ロサンゼルス港の輸入コンテナ44,686本のうち13,294本（29.7%）が9日以上滞留し、1週間で6.6ポイント悪化した。",
+      "鉄道待ちは18,199本で、うち42.3%にあたる7,695本が9日超、滞留の大半はBNSF向けの貨物だった。",
+      "記録的な輸入量にオンドック列車の積載能力と貨車・乗務員の供給が追いつかず、内陸輸送のボトルネックが強まっている。"
+    ],
+    "collected_at": "2026-12-14T13:23:34-08:00"
   },
   {
     "category": "rail_industry",
@@ -1125,6 +1170,21 @@
     "collected_at": "2026-12-12T13:22:30-08:00"
   },
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "IANA: December Intermodal Volumes Expected to Decline Slightly, Remain Above Year-Ago Levels",
+    "title_ja": "IANA、12月の北米インターモーダル量を前年比1.8%増と予測",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/intermodal/iana-december-intermodal-volumes-expected-to-decline-slightly-remain-above-year-ago-levels/",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "IANAはIntermodal Volume Index（IVI）の2026年12月値を104.3と予測した。",
+      "前年同月比では1.8%増となる一方、11月の105.2からは0.2%の小幅減にとどまる見通し。",
+      "IVIは2017〜19年を100とする指標で、公式の月次統計が出る前に当月需要を早期に示す目的で算出される。"
+    ],
+    "collected_at": "2026-12-14T13:23:34-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Maersk routes cargo via Indjija and Leget amid Rijeka congestion",
@@ -1483,6 +1543,21 @@
       "配信は90日間アーカイブされる。GATXは12月2日のGoldman Sachs会議に続く投資家向け説明の機会となる。"
     ],
     "collected_at": "2026-12-08T13:21:11-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "AES Announces Completion of Acquisition by a Consortium Led by Global Infrastructure Partners and EQT",
+    "title_ja": "GIPとEQT主導の陣営、電力大手AESの買収を完了し非公開化",
+    "source": "Sovereign Wealth Fund Institute",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNa0pwRUJ1ZURSZ3kxT1FkUXd3a1VPR1AtdURTcVNPaFdsVHRNU3JYR0FBT3JLN3Q5S3YxVkp6TDI1OTlYeGFVbEUwWkQ3dkZoeEY2ZWVZV0ZzQjAxSnh0eXo4eFRfYWNuQW1EVjVzRFdrZTRMY1BfXzY0eTVlS0Z0TnZ0eDlfTkJMeXJRSlVXb282VUZZMk1vcnVkaU9ycjNUck5TVV83OHd0QzZHYXR4SVBSS3Bod29oZlR1azVvWUNQQ2FoajhwaDRvZ0hDM3c4TzBQUVdnNDJMQQ?oc=5",
+    "published_at": "2026-12-04",
+    "summary_ja": [
+      "BlackRock傘下のGlobal Infrastructure PartnersとEQT Infrastructure VIが主導する陣営が、電力大手AESの買収を完了した。",
+      "買収条件は1株15.00ドルの現金対価で、株式価値107億ドル、負債引受を含む企業価値は約334億ドルに上る。",
+      "CalPERSとカタール投資庁（QIA）が共同投資家として参加し、電力セクターで最大級の非公開化案件となった。"
+    ],
+    "collected_at": "2026-12-14T13:23:34-08:00"
   },
   {
     "category": "container_leasing",
