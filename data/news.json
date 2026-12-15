@@ -1,6 +1,21 @@
 [
   {
     "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "Oregon members of Congress ask STB to hold merger hearing in Portland",
+    "title_ja": "オレゴン州選出議員6名、ポートランドでの合併公聴会を要請",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/oregon-members-of-congress-ask-stb-to-hold-merger-hearing-in-portland/",
+    "published_at": "2026-12-15",
+    "summary_ja": [
+      "オレゴン州選出の民主党議員6名（下院Bonamici、Salinas、Hoyle、Dexterの各議員と上院Wyden、Merkley両議員）が、UP-NS合併の影響を扱う現地公聴会をポートランドで開くようSTBのFuchs委員長に書簡で要請した。",
+      "ポートランド市は11月の提出書類で、Brooklyn Intermodal Terminalへ至るUP線沿いの中心東部地区15カ所の踏切が1日平均3時間遮断され、年間46日分の閉鎖に相当すると指摘している。",
+      "市は合併申請が見込む交通量増加でさらに年10日分の遮断が加わる恐れがあるとしており、議員らは米史上最大の鉄道合併の承認前に地元の声を聞くよう求めた。"
+    ],
+    "collected_at": "2026-12-15T06:23:59-08:00"
+  },
+  {
+    "category": "rail_industry",
     "kind": "news",
     "title": "Rail Volumes Hit Records While Truckload Stays Tight",
     "title_ja": "米インターモーダル輸送量が過去最高、トラック逼迫が追い風",
@@ -13,6 +28,51 @@
       "年末にかけてトラック輸送の車両需給が引き締まり、コスト差を背景に荷主の鉄道シフトが続いているとみられる。"
     ],
     "collected_at": "2026-12-14T13:23:34-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "BNSF tells regulators Union Pacific falls short in response to intimidation inquiry",
+    "title_ja": "BNSF、UPの報復疑惑回答は不十分とSTBに批判",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/bnsf-tells-regulators-union-pacific-falls-short-in-response-to-intimidation-inquiry/",
+    "published_at": "2026-12-14",
+    "summary_ja": [
+      "BNSFは12月11日にSTBへ提出した意見書で、UP-NS合併の反対派に対する報復疑惑をめぐるUnion Pacificの回答が「審査手続きへの軽視を改めて示した」と批判した。",
+      "UPは12月4日の提出書類で報復の証拠は見つからなかったとし、「多様な立場からの記録的な参加」が手続きの健全性を裏付けると主張していた。",
+      "BNSFはUPが命令を狭く解釈し、偏って誤解を招く回答を行い、広範な質問・文書要求に対してごく少量の文書しか提出しなかったと指摘している。"
+    ],
+    "collected_at": "2026-12-15T06:23:59-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "El Niño Threatens Panama Canal Capacity Ahead of 2027 Dry Season",
+    "title_ja": "エルニーニョでパナマ運河、27年乾期を前に喫水制限へ",
+    "source": "Hellenic Shipping News",
+    "url": "https://www.hellenicshippingnews.com/el-nino-threatens-panama-canal-capacity-ahead-of-2027-dry-season/",
+    "published_at": "2026-12-14",
+    "summary_ja": [
+      "パナマ運河庁（ACP）は12月27日から、ネオパナマックス閘門の最大許容喫水を50フィート（15.24m）から49フィート（14.94m）に引き下げる。",
+      "2026年11月は運河流域の77年の観測記録で最も乾燥した11月となり、降雨量は月間の過去平均を約82%下回った。",
+      "ACPはガトゥン湖の水位が12月初めの86.6フィートから2月初めには約84.4フィートまで低下すると予測しており、1日の予約枠は34隻で据え置かれているものの追加制限も検討されている。"
+    ],
+    "collected_at": "2026-12-15T06:23:59-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Hapag-Lloyd and FIMI submit revised Zim offer",
+    "title_ja": "Hapag-LloydとFIMI、ZIM買収案を修正して再提出",
+    "source": "Seatrade Maritime",
+    "url": "https://www.seatrade-maritime.com/containers/hapag-lloyd-and-fimi-submit-revised-zim-offer",
+    "published_at": "2026-12-14",
+    "summary_ja": [
+      "独Hapag-Lloydとイスラエルの投資ファンドFIMIは、約42億ドルのZIM買収について、イスラエル政府の安全保障上の懸念に対応する修正案を提出した。",
+      "修正案ではZIM Israelが中核のコンテナ船隊を保有しつつHapag-Lloydの世界船隊とコンテナ機材に長期契約でアクセスできるとされ、極東向けの週1便サービスが新たに加わる。",
+      "詳細な契約文書は45日以内に提出される見込みで、イスラエル政府の8機関が今月中に意見を提出したうえで閣議が最終判断する。"
+    ],
+    "collected_at": "2026-12-15T06:23:59-08:00"
   },
   {
     "category": "container_leasing",
@@ -1052,6 +1112,21 @@
   {
     "category": "rail_industry",
     "kind": "news",
+    "title": "Once a Sensation, the Workmanlike Railroad Industry Is Enjoying a Moment",
+    "title_ja": "アトランタ連銀、26年の米鉄道貨物の好調ぶりを分析",
+    "source": "Federal Reserve Bank of Atlanta",
+    "url": "https://www.atlantafed.org/en/what-we-study/regional-economy/2026/12/08/once-a-sensation-workmanlike-railroad-industry-is-enjoying-a-moment",
+    "published_at": "2026-12-08",
+    "summary_ja": [
+      "アトランタ連邦準備銀行は12月8日のレポートで、2026年の米鉄道貨物が堅調に推移し、AARのFreight Rail Indexが世界金融危機以降で最高に近い水準にあると指摘した。",
+      "追い風として、燃料コスト上昇が鉄道よりトラック輸送に重くのしかかったこと、トラックの輸送能力の逼迫、製造業活動の増加を挙げている。",
+      "同行の10月のベージュブックは鉄道のインターモーダル輸送量が堅調な一方でトラック需要は軟調と報告しており、7月版は荷主のトラックから鉄道へのシフトを鉄道の伸びの要因としていた。"
+    ],
+    "collected_at": "2026-12-15T06:23:59-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
     "title": "Intermodal sets another U.S. record in November",
     "title_ja": "米インターモーダル、11月に過去最高を更新",
     "source": "Trains",
@@ -1183,6 +1258,21 @@
       "IVIは2017〜19年を100とする指標で、公式の月次統計が出る前に当月需要を早期に示す目的で算出される。"
     ],
     "collected_at": "2026-12-14T13:23:34-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Transnet begins restoring TOS after cyber incident",
+    "title_ja": "Transnet、サイバー攻撃後に港湾運用システムを段階復旧",
+    "source": "WorldCargo News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGVObG1KbWFwY2tiWHFfVGhwQmRsMEdYck9VZ3NNZ2F0ZXNRQ2FSMHlSUDdHOE1ycHpldnUzUmJLTzdBVDdUREVEWDZJd2xEc0lFcUtjT1NJU2JvQU5RZ3h5Q3EyRkFDTXZwWXI1N19WeTlUajIzU3FBRTFRTGpZYlhsZFpQM2J2SndRTUFkcWlNVms2bENPSkN6Zw?oc=5",
+    "published_at": "2026-12-07",
+    "summary_ja": [
+      "南アフリカのTransnet Port Terminals（TPT）は、12月4日に検知したマルウェアを受けて隔離していたNavisターミナル運用システム（TOS）を復旧し、ターミナルの稼働再開に着手した。",
+      "復旧はダーバン・コンテナターミナルのPier 1から始まり、システム点検を条件に2ターミナルずつ順次オンラインに戻す方式がとられた。",
+      "TPTは5つのコンテナターミナルでフォースマジュールを宣言していたが、データ侵害は確認されておらず、侵入経路の調査は12月中旬時点でも続いている。"
+    ],
+    "collected_at": "2026-12-15T06:23:59-08:00"
   },
   {
     "category": "container_leasing",
@@ -4783,95 +4873,5 @@
       "CSXは全ての取扱品目セグメントで案件が発生したとしており、鉄道接続施設の増加は将来のカーロード需要と貨車需要の裾野を広げる要素となる。"
     ],
     "collected_at": "2026-11-28T13:26:01-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Hapag-Lloyd raises Far East–Europe freight rates from December",
-    "title_ja": "Hapag-Lloyd、極東〜欧州のFAK運賃を12月から引き上げ",
-    "source": "Container News",
-    "url": "https://container-news.com/hapag-lloyd-raises-far-east-europe-freight-rates-from-december/",
-    "published_at": "2026-11-15",
-    "summary_ja": [
-      "Hapag-Lloydは極東発欧州向けのFAK（Freight All Kinds）タリフを、2026年12月1日以降のタリフ日付の船積みから引き上げると発表した。",
-      "北欧州向けは20フィート3,000ドル・40フィート4,500ドル、西地中海/アドリア海向けは5,100ドル・6,400ドル、トルコ・エジプト・東地中海向けは5,300ドル・6,600ドルで、最高額はブルガリアとルーマニアの黒海向けで40フィート6,800ドル。",
-      "対象は20/40フィートのドライおよびハイキューブで、適用は追って通知があるまで継続するとしており、スポット運賃が小幅下落する局面での値戻しを狙う動きとみられる。"
-    ],
-    "collected_at": "2026-11-15T06:23:46-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Sea-Intelligence: Is 2026 TP Peak Season Driven by AI?",
-    "title_ja": "太平洋航路の繁忙期、AI需要起因ではないとの分析",
-    "source": "Container News",
-    "url": "https://container-news.com/sea-intelligence-is-2026-tp-peak-season-driven-by-ai/",
-    "published_at": "2026-11-15",
-    "summary_ja": [
-      "Sea-Intelligenceは米センサス局データの分析から、継続中の2026年の太平洋航路繁忙期はAI投資ブームではなく従来型の消費財が牽引していると結論づけた。",
-      "分析では2022年1月〜2026年9月のアジア発米国向けコンテナ輸入量（重量ベース）をHS8桁コードから7区分に再編し、うち2区分をデータセンター関連の可能性がある品目として切り出した。",
-      "高価格のAI半導体やIT機器はほぼ航空輸送で、データセンター建設に必要な資材でも海上輸送量に目立った影響は見られないとしており、コンテナ機材の需給は従来型消費財の荷動きに左右される構図が続く。"
-    ],
-    "collected_at": "2026-11-15T06:23:46-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Financing: the Luxembourg Rail Protocol can underwrite a rail resurgence",
-    "title_ja": "ルクセンブルク鉄道議定書、車両ファイナンスのコスト低下に寄与",
-    "source": "Railway Gazette",
-    "url": "https://www.railwaygazette.com/in-depth/2026/11/15/financing-the-luxembourg-rail-protocol-can-underwrite-a-rail-resurgence/",
-    "published_at": "2026-11-15",
-    "summary_ja": [
-      "Rail Working Group会長のHoward Rosen氏が、ルクセンブルク鉄道議定書は鉄道車両に対する民間投資家の権利を強く保護し、資金調達コストの低下につながると論じた。",
-      "締約国は欧州連合に加えガボン、ルクセンブルク、パラグアイ、南アフリカ、スペイン、スウェーデン、コンゴ民主共和国（2026年10月1日発効）に広がり、フランス・ドイツ・スイス・イタリア・英国などは署名済みで加入手続きが残っている。",
-      "欧州委員会は加盟国に同議定書の批准を車両投資促進の手段として呼びかけており、貨車・機関車リース会社の調達・ファイナンス環境に関わる論点となっている。"
-    ],
-    "collected_at": "2026-11-15T06:23:46-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Xeneta Weekly Ocean Container Shipping Market Update: Rates Start To Tumble From Far East To US East Coast Following Record-Breaking Capacity In October",
-    "title_ja": "極東発米東岸の運賃下落、10月の船腹供給は過去最高",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/xeneta-weekly-ocean-container-shipping-market-update-rates-start-to-tumble-from-far-east-to-us-east-coast-following-record-breaking-capacity-in-october/",
-    "published_at": "2026-11-15",
-    "summary_ja": [
-      "Xenetaによると極東発米国東岸のスポット運賃は11月13日時点で平均1FEU当たり11,249ドルとなり、前週比73ドル(0.6%)下落、10月22日のピークからは2.5%下げた。",
-      "同航路の10月の週平均提供船腹量は過去最高の約17万9,000TEU(前年比10.9%増)に達し、11月1〜13日は16万1,571TEUと10月平均から9.9%減少した。",
-      "極東発北欧州でも10月中旬から11月初めに船腹を1割超絞って一時は運賃を押し上げたが再び下落に転じ、年末までの需要減速で下げ圧力が強まるとみられている。"
-    ],
-    "collected_at": "2026-11-16T06:30:38-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Drewry: Intra Asia Container Index Retreats",
-    "title_ja": "Drewryのアジア域内コンテナ指数、38ドル下落",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/drewry-intra-asia-container-index-retreats/",
-    "published_at": "2026-11-15",
-    "summary_ja": [
-      "Drewryのアジア域内コンテナ指数(IACI)は1FEU当たり38ドル下落し、1,440ドルとなった。",
-      "下落は主に中国発の軟化によるもので、同国発の11航路のうち10航路が横ばいか下落。一方でジャカルタ〜上海、ホーチミン〜上海といった小口航路では運賃が上昇した。",
-      "本船の着岸までの待ち時間が短縮して滞船が和らいだことが指数の押し下げ要因とされ、域内運賃は航路ごとのばらつきが大きい不安定な状況が続いている。"
-    ],
-    "collected_at": "2026-11-16T06:30:38-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Los Angeles port chief confident amid ongoing strike threat",
-    "title_ja": "LA港局長、スト懸念下も記録的取扱量の維持に自信",
-    "source": "Seatrade Maritime",
-    "url": "https://www.seatrade-maritime.com/ports-logistics/los-angeles-port-chief-confident-amid-ongoing-strike-threat",
-    "published_at": "2026-11-15",
-    "summary_ja": [
-      "ILWU Local 26の監視員(watchmen)約250人によるストライキ期限は11月20日まで再延長され、これで3度目の延長となり、連邦調停の下でPMAとの交渉が続いている。",
-      "ロサンゼルス港のGene Seroka局長は11月12日の説明会で、交渉を当事者に委ねれば良い決着に至るとの見方を示し、スト懸念が記録的なコンテナ取扱いを妨げるとは考えていないと述べた。",
-      "同港の10月までの累計取扱量は910万TEU(前年同期比約5%増)で、PMAによればスト対象ターミナルはロングビーチ港の貨物の約85%、ロサンゼルス港の約33%を扱う。"
-    ],
-    "collected_at": "2026-11-16T06:30:38-08:00"
   }
 ]
