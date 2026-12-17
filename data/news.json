@@ -1,5 +1,35 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Pennsylvania DOT awards $44 million for rail infrastructure projects",
+    "title_ja": "ペンシルベニア州DOT、貨物鉄道27事業に4,400万ドルを交付",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/pennsylvania-dot-awards-44-million-for-rail-infrastructure-projects/",
+    "published_at": "2026-12-17",
+    "summary_ja": [
+      "ペンシルベニア州運輸省（PennDOT）は12月16日、州内の貨物鉄道インフラ27事業に総額4,400万ドルを交付すると発表した。",
+      "財源はRail Transportation Assistance（RTAP）とRail Freight Assistance（RFAP）の両プログラムで、2023年以降の支援は112事業・2億500万ドルに達する。",
+      "交付先にはBuffalo & Pittsburgh Railroadの300万ドル（A&E支線とJohnsonburg・Riker両ヤードの枕木交換やバラスト整備）などが含まれる。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "LA Import Surge in December Could Stretch Peak Into Q1",
+    "title_ja": "12月のLA/LB港輸入急増、ピーク長期化で内陸鉄道輸送も増加",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1",
+    "published_at": "2026-12-17",
+    "summary_ja": [
+      "通常なら需要が緩む12月半ばにもかかわらず、ロサンゼルス・ロングビーチ両港向けの輸入ブッキングが前年同期を大きく上回って推移している。",
+      "南カリフォルニアのトラック積載拒否率は前年12月の約2倍で、LAの指数は約11.4%、全米では約14.4%。LAベイスンからの鉄道発送は前年比約11%増、内陸へ鉄道で動く輸入コンテナは約17%増となっている。",
+      "1月にはさらに多くのコンテナが入港する見込みで、旧正月前の前倒し出荷と相まってドレージや港頭での滞留圧力が2027年まで続く可能性がある。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Global box volumes tipped to top 200m teu this year for first time",
@@ -28,6 +58,51 @@
       "夜行列車は約180両のリニューアル客車と組み合わせて運行される計画と伝えられており、国がリースで牽引車両を確保する形となる。"
     ],
     "collected_at": "2026-12-16T13:16:22-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "Railcar Shortage Ahead? 200,000 Old Cars Face Replacement",
+    "title_ja": "TrinityRail、築40年超の貨車20万両が5年以内に代替必要と指摘",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/railcar-shortage-ahead-200000-old-cars-face-replacement",
+    "published_at": "2026-12-16",
+    "summary_ja": [
+      "TrinityRailは、車齢40年を超える貨車約20万両が車齢規制により例外承認なしでは運用できず、今後5年以内に代替が必要になるとの見方を示した。",
+      "業界の新造は2026年が約2万5,000両にとどまる一方で解体が上回っており、2027年は3万〜3万5,000両の新造を見込む。リース船隊の稼働率は90%台後半で推移している。",
+      "退役が新造を上回る状態が続けば機材需給は一段と逼迫し、リース料率の押し上げ要因となる一方、関税の不透明さと鋼材価格の上昇が新造の制約になっている。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
+    "title_ja": "AAR週次輸送量、12月12日週は6.3%増・インターモーダル7%増",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-growth",
+    "published_at": "2026-12-16",
+    "summary_ja": [
+      "AARによると12月12日までの週の米国鉄道輸送量は前年同週比6.3%増で、インターモーダルが7%増、カーロードが5.3%増となった。",
+      "10の品目群のうち8つが増加し、金属鉱石・金属が24.1%増、自動車・同部品が12.7%増、非金属鉱物が9.3%増で牽引した一方、石炭は1.4%減、穀物は3.4%減だった。",
+      "2026年第49週までの累計では総輸送量が前年比4.2%増、インターモーダルが5.3%増と、堅調な荷動きが年末まで続いている。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "There’s a mouse in the dispatching house — and FRA wants to know where",
+    "title_ja": "FRA、Wabtec製配車システムの不具合で鉄道各社に注意喚起",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/class-i/theres-a-mouse-in-the-dispatching-house-and-fra-wants-to-know-where/",
+    "published_at": "2026-12-16",
+    "summary_ja": [
+      "連邦鉄道局（FRA）は12月10日、主要サプライヤーが販売するコンピューター配車ソフトに欠陥がある可能性があるとして鉄道各社に警告を発した。",
+      "対象は2026年6月16日にワシントン州コネルのレイクサイド支線で発生した事案で、BNSFとWabtecは不具合の再現に難航しており、FRAの安全勧告は両社を名指ししていない。",
+      "Wabtecの Movement Planner と Auto Router を使うBNSFやNorfolk Southernは、原因が特定できないまま対応を迫られる形となり、自動配車化の流れに水を差す可能性がある。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
   },
   {
     "category": "rail_industry",
@@ -148,6 +223,21 @@
       "インフラデットへの資金流入は続いており、直近ではAresが同種ファンドで目標を2割上回る81億ドルを集めている。"
     ],
     "collected_at": "2026-12-16T06:17:19-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Power Sustainable Raises Over $500 Million for Energy Transition Infrastructure Fund",
+    "title_ja": "Power Sustainable、第2号インフラ基金が7.3億カナダドルで初回クローズ",
+    "source": "ESG Today",
+    "url": "https://www.esgtoday.com/power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund/",
+    "published_at": "2026-12-15",
+    "summary_ja": [
+      "カナダのPower Corporation傘下Power Sustainableは、第2号エネルギーインフラ基金PSEI IIの初回クローズを発表した。",
+      "初回クローズでの確約額は7億3,000万カナダドル超（約5億500万米ドル）で、北米のミッドマーケットを対象に再生可能電源・蓄電・分散型エネルギーなどに投資する。",
+      "シード資産にはPotentia Renewablesと約1GWの後期段階のカナダ国内風力・太陽光・蓄電案件が含まれる。前身のVintage IIは2023年11月に8億カナダドルで最終クローズしている。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
   },
   {
     "category": "rail_industry",
@@ -553,6 +643,21 @@
       "委員会はEUの国家補助規則との整合性に疑義があるとしており、2025年12月には6,100万ユーロの救済ローンを承認していた。"
     ],
     "collected_at": "2026-12-14T13:23:34-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "STB Accepts Responsive Applications For Consideration in Proposed UP-NS Merger",
+    "title_ja": "STB、UP-NS合併で21者54件の条件付与申請を審理対象に受理",
+    "source": "Surface Transportation Board",
+    "url": "https://www.stb.gov/news-communications/latest-news/pr-26-28/",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "STBは12月11日、Union PacificとNorfolk Southernの修正合併申請に対して提出された responsive application を審理対象として受理する決定を公表した。",
+      "受理されたのはDocket FD 36873のSub-No.2からSub-No.57に当たる54件で、クラスI鉄道・短距離鉄道など21の事業者・関係者から提出されている。",
+      "完全性に関する意見提出は11月27日、それへの反論は12月1日が期限だった。受理は申請内容の是非を判断したものではないとSTBは明記している。"
+    ],
+    "collected_at": "2026-12-17T06:17:40-08:00"
   },
   {
     "category": "container_leasing",
@@ -4738,200 +4843,5 @@
       "在線する基準導入前車輪の数量は把握されておらず計画的な退役方針もないため、再プロファイル後の復帰はリム破損リスクを残すとTSBは指摘している。"
     ],
     "collected_at": "2026-12-02T13:24:44-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Private railcar owners ask STB for merger conditions to ensure competition",
-    "title_ja": "NAFCA、UP-NS合併に競争維持の条件付与をSTBに要求",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/regulatory/private-railcar-owners-ask-stb-for-merger-conditions-to-ensure-competition/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "貨車メーカー・リース会社・荷主で構成する North America Freight Car Association が11月16日、条件を付さないUP-NS合併は公共の利益に反するとの意見書をSTBに提出した。",
-      "同団体は会員が北米の私有貨車約124万両のうち75万9,000両超を保有またはリースしていると指摘し、合併後の鉄道にサービス水準の維持・改善を促す長期的インセンティブを条件に求めた。",
-      "同日にはルイジアナの化学メーカー Cornerstone Chemical も、既存ゲートウェイと迂回ルートの保護、ファースト／ラストマイル実績の追跡義務化を求める意見書を提出している。"
-    ],
-    "collected_at": "2026-11-17T06:20:37-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Scout Robotics launches next-gen railroad technology",
-    "title_ja": "Scout Robotics、鉄道インフラ監視システム2種を投入",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/scout-robotics-launches-next-gen-railroad-technology/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "フィラデルフィア拠点のScout Roboticsが、線路設備の状態把握を狙うインフラ・インテリジェンス製品「Scout X」「Scout T」を発表した。",
-      "同社は2023年にSahay AIとして創業し、2025年に社名変更と本社移転を経て軽量システム「SPARK」を投入した経緯を持つ。",
-      "今回あわせて鉄道業界の上級アドバイザー2名を迎え、個別資産の状態を正確な位置情報とともに経年で追跡できる点を既存の軌道検測サービスとの差別化要素に据えている。"
-    ],
-    "collected_at": "2026-11-17T06:20:37-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "North Carolina DOT awards $13.3 million for rail infrastructure projects",
-    "title_ja": "ノースカロライナ州DOT、貨物鉄道整備に1,330万ドルを交付",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/short-lines-regionals/north-carolina-dot-awards-13-3-million-for-rail-infrastructure-projects/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "ノースカロライナ州運輸局(NCDOT)鉄道部門は11月16日、Freight Rail and Rail Crossing Safety Improvement プログラムの一環として18事業に総額1,330万ドルを交付すると発表した。",
-      "交付先は12の鉄道会社とWilmington港、鉄道側線を建設する3社で、Aberdeen Carolina & Western と Alexander Railroad がそれぞれ2件を獲得し、補助金には受給者側のマッチング資金が付く。",
-      "州は対象事業で38マイル超の線路が改良されると説明しており、短距離鉄道の信頼性向上は貨車の滞留や入換効率に影響するため荷主・リース側にも関係する。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "More pain for India-Gulf shippers as costly box returns add to rising rates",
-    "title_ja": "印・中東航路、空コンテナ返却費と運賃上昇で荷主負担増",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/more-pain-for-india-gulf-shippers-as-costly-box-returns-add-to-rising-rates/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "インドから中東向けの荷主は、高止まりする海上運賃に加え、船社の貨物取扱方針の変更と陸側のボトルネックによる追加コストに直面しているとThe Loadstarが報じた。",
-      "Maersk や Hapag-Lloyd といった基幹船社のブッキング制限により JNPA(Nhava Sheva)・Mundra から Khor Fakkan、Fujairah、Sohar 向けのスペースが逼迫し、CMA CGM の JNPA〜Khor Fakkan のスポット運賃は40フィート当たり約7,500ドル(前月後半は6,500〜7,000ドル)へ上昇した。",
-      "空コンテナ返却に伴う費用負担が重くなっている点は、機材の回送・滞留コストが荷主に転嫁される局面を示し、当該地域の機材需給の逼迫を示唆する。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Analysis: Two sides of the same (CMA CGM) coin",
-    "title_ja": "CMA CGM決算を受け、コンテナ市況の見通しが二分",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/analysis-two-sides-of-the-same-cma-cgm-coin/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "同一ブローカー内でもコンテナ市況の読みが分かれており、アジアの株式アナリストは港湾混雑・迂回・新たな貨物プールが上昇局面を長引かせるとみる一方、欧州のクレジットアナリストは上値が限られると予想している。",
-      "弱気側が挙げるリスクはスエズ航路への復帰と大量の新造船受注残で、いずれも2027年に顕在化しうる供給側の要因とされる。",
-      "足元のCMA CGMの第3四半期は輸送量が5.5%増、EBITDAが62%増と短期的には強気論を裏付けており、船社の好調な資金余力が新造コンテナ発注を支える可能性がある。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "PKP Cargo continues rolling stock sell-off with 2,929 wagons",
-    "title_ja": "PKP Cargo、退役貨車2,929両の売却入札を開始",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/17/pkp-cargo-continues-rolling-stock-sell-off-with-2929-wagons/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "ポーランドの PKP Cargo は、運用から外した貨車2,929両を売却対象として電子オークションにかけ、参加申請の受付期限を12月9日とした。",
-      "対象は無蓋車・有蓋車・平車・開閉屋根車など21系列にわたり、同社の再建手続きの一環として流動性の改善と検修基地・側線スペースの解放を狙う。",
-      "同社は2025年に6,696両を2,890万ユーロで売却し、退役機関車106両も約600万ユーロで処分済みで、10月には経営陣が総退陣し再建管理人の下にあるなど処分圧力が続いている。"
-    ],
-    "collected_at": "2026-11-17T13:22:25-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "regulatory",
-    "title": "TSB of Canada again expresses concerns about flaws in older railcar wheels",
-    "title_ja": "カナダTSB、2003年以前製造の貨車車輪の欠陥に再び警鐘",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/mechanical/tsb-of-canada-again-expresses-concerns-about-flaws-in-older-railcar-wheels/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "カナダ運輸安全委員会（TSB）は11月17日、2025年2月にオンタリオ州Emo付近で起きたCN列車の脱線に関する調査報告を公表し、2003年のAAR鋼材清浄度基準より前に製造された貨車車輪への懸念を改めて示した。",
-      "脱線車両の車輪は1992年製で、製造上の不純物が現行AAR基準の許容限度を超えており、リム破断（shattered rim）を起こしていた。",
-      "TSBは2003〜2025年にリム破断が関与した脱線を他に14件調査し、うち8件が基準制定前に製造された車輪で、現役の該当車輪数は把握されておらず計画的な退役の仕組みもないと指摘している。"
-    ],
-    "collected_at": "2026-11-18T06:23:40-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Transcontinental merger of Union Pacific and Norfolk Southern divides rail leaders",
-    "title_ja": "UP-NS合併、意見提出期限を前にClass I各社の賛否が二分",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/transcontinental-merger-of-union-pacific-and-norfolk-southern-divides-rail-leaders",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "水曜日のSTBへの意見提出期限を前に、UPとNSは2026年第3四半期決算説明会で、合併がサプライチェーンコストを下げトラックからの貨物獲得につながると主張した。",
-      "競合の対応は分かれ、CPKCはSTBに却下を要求、CSXはパートナーシップを強調、CNは自社事業の保護と新市場開拓を図る合意を挙げ、決算説明会を開かないBNSFはCEO名の声明で反対を表明した。",
-      "UPのJim Vena CEOは両社網の統合で貨物輸送の摩擦が減ると述べ承認に自信を示したが、STBの判断は2027年になる見込み。"
-    ],
-    "collected_at": "2026-11-18T06:23:40-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Maryland, Port of New Orleans, dockworkers union oppose UP-NS merger",
-    "title_ja": "メリーランド州とニューオーリンズ港、UP-NS合併に反対表明",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/class-i/maryland-port-of-new-orleans-dockworkers-union-oppose-up-ns-merger/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "メリーランド州運輸局、ニューオーリンズ港、全米の港湾労組がSTBに対しUP-NS合併への反対を表明した。",
-      "同州はボルチモア港を完全に守る手段は却下のみとしつつ、承認する場合はDundalk海運ターミナルでのCSXの相互スイッチングまたはトラッケージライツ、Seagirtターミナルのインターモーダル再開、恒久的なゲートウェイ保護など12の条件と10年間のSTB監督を求めた。",
-      "ニューオーリンズ港は、New Orleans Public Beltが商業的に成立する非排他的な条件を得られない限り合併を支持できないとの立場に転じた。"
-    ],
-    "collected_at": "2026-11-18T06:23:40-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "France sets weak rail freight path targets despite growth ambitions",
-    "title_ja": "仏SNCF Reseau新契約、貨物列車枠の目標は横ばい",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/17/france-sets-weak-rail-freight-path-targets-despite-growth-ambitions/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "フランス政府とSNCF Reseauが新たな鉄道パフォーマンス契約を締結し、2033年までに列車増発に対応できる設備更新を目指すとされた。",
-      "契約は長距離貨物列車の線路容量（パス）の品質向上と工事計画の予見性改善を通じ、鉄道貨物輸送量を約20%増やす方針を掲げている。",
-      "一方で割り当てられる貨物列車枠と安定性の目標値は2033年まで2025年実績と同水準かそれ以下にとどまり、成長方針と整合しないとの批判が出ている。"
-    ],
-    "collected_at": "2026-11-18T13:22:19-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "ADB Partners with FAST-P and BlackRock to Mobilize Private Capital for Sustainable Infrastructure in Asia",
-    "title_ja": "ADB、BlackRock運用のアジア・インフラ債権ファンドに最大5,750万ドル",
-    "source": "Asian Development Bank",
-    "url": "https://www.adb.org/news/adb-partners-fast-p-and-blackrock-mobilize-private-capital-sustainable-infrastructure-asia",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "ADBは、BlackRock傘下のGlobal Infrastructure Partnersが運用するEmerging Asia Infrastructure Credit Fund（EAICF）向けに、最大5,750万ドルの出資を取りまとめたと発表した。",
-      "内訳はADB自己資金が最大3,000万ドル、カナダのCANPAから最大1,000万ドル、Australian Climate Finance Partnershipから最大1,750万ドルで、後二者はADBが受託して運用する。",
-      "同ファンドは7.5億ドルの調達を目標とし、シンガポールMAS主導のブレンデッドファイナンス枠組みFAST-Pの一環として、東南アジア中心のグリーンフィールド/ブラウンフィールド案件にインフラ債権で投資する。"
-    ],
-    "collected_at": "2026-11-19T06:24:36-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "regulatory",
-    "title": "NAFCA to STB: Preserve Competition, Maintain Service",
-    "title_ja": "貨車保有者団体NAFCA、UP-NS統合に競争維持の条件を要求",
-    "source": "Railway Age",
-    "url": "https://www.railwayage.com/regulatory/nafca-to-stb-preserve-competition-maintain-service/",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "北米の貨車保有者団体 North America Freight Car Association（NAFCA）が、Union Pacific と Norfolk Southern の統合を承認する場合は既存の鉄道間競争の維持・強化を条件とすべきだとする意見をSTBに提出した。",
-      "申請にはトラッケージライツの設定やペーパーバリアの撤廃といったSTBが推奨してきた競争促進策が含まれておらず、Service Assurance Plan にもサービス低下時の客観的な説明責任の仕組みがないと批判している。",
-      "単一線化による回転日数短縮の利点は認めつつ、クラスI鉄道の市場支配力が一段と強まる弊害がそれを上回ると主張しており、貨車を保有・リースする側の懸念を代表する内容となっている。"
-    ],
-    "collected_at": "2026-11-29T06:25:59-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "FreightCar America acquires its third railcar component supplier in a year",
-    "title_ja": "FreightCar America、1年で3社目の貨車部品会社を買収",
-    "source": "rollingstock",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOEVCQVhrUmhEM1ZxVkZ5d2VCbmZXYkx4SWprRjExZ3pSTnhOeEFOSnltN3pXQ0Y3R2Y4bE5ndFJfQ0VsUXY4QkxUZGhwcnpqckNnbWtkc3NUbHVPeGRXc2lFclo3R05ueWFZaTF0ZVB1bUxRenpETm1faGFTZ3ZKd3ptUjZnTlBGRmdvTjFWc2trUlNoSk1yMVJWYTBPS01ZdmhhYmwzamZsZkMzbl9EcWtzMEFMd1BzNUE?oc=5",
-    "published_at": "2026-11-17",
-    "summary_ja": [
-      "FreightCar Americaが貨車部品メーカーのTrinity Equipment Company（ミシガン州）を買収し、アフターマーケット事業の拡大を続けている。",
-      "2025年12月のCarly Railcar Components、2026年7月のSouthern Parts & Equipmentに続く1年足らずで3件目の買収で、取得は即時に利益貢献する見込みとされる。",
-      "純正・補修部品と締結具の品揃えと流通網が広がり、貨車新造の低迷を補う収益源としてアフターマーケットの統合プラットフォーム構築を進める狙い。"
-    ],
-    "collected_at": "2026-12-03T13:22:55-08:00"
   }
 ]
