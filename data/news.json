@@ -1,5 +1,50 @@
 [
   {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
+    "title_ja": "米商務省、メキシコ製貨車連結器の反ダンピング暫定税率3.01%",
+    "source": "Federal Register (U.S. Department of Commerce)",
+    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25960/certain-freight-rail-couplers-and-parts-thereof-from-mexico-preliminary-results-and-rescission-in",
+    "published_at": "2026-12-21",
+    "summary_ja": [
+      "米商務省は12月21日付官報で、メキシコ産の貨車用連結器および同部品に対する反ダンピング税の行政レビュー（2024〜25年分）の暫定結果を公表し、一部企業分のレビューを取り下げた。",
+      "対象期間は2024年11月1日〜2025年10月31日で、Amsted Rail および ASF-K de Mexico の加重平均ダンピング率を暫定3.01%と算定した（前回2023〜24年レビューの暫定6.50%から低下）。",
+      "UTLX によるメキシコ製タンク車の反ダンピング提訴が並行して進むなか、メキシコからの貨車部材調達コストの前提に影響する内容となる。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "News photos: CSX unveils 200th anniversary locomotive",
+    "title_ja": "CSX、米鉄道200周年の記念塗装機関車を公開",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/mechanical/locomotives/news-photos-csx-unveils-200th-anniversary-locomotive/",
+    "published_at": "2026-12-20",
+    "summary_ja": [
+      "CSX は12月20日、米国鉄道発祥200周年を記念する特別塗装機関車2両のうち、1両目の画像と紹介動画を公開した。",
+      "塗装デザインは4案からSNS投票で選定され、ジョージア州ウェイクロスの同社機関車工場で施工された。",
+      "200周年は前身であるボルチモア・アンド・オハイオ鉄道の1827年創業を起点としており、同社は今年すでに米国建国250年の記念機2両も投入している。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Drewry: Intra Asia Container Index Up 1% Last Week",
+    "title_ja": "Drewry のアジア域内コンテナ指数、5週連続上昇で1,542ドル",
+    "source": "Hellenic Shipping News",
+    "url": "https://www.hellenicshippingnews.com/drewry-intra-asia-container-index-up-1-last-week-3/",
+    "published_at": "2026-12-20",
+    "summary_ja": [
+      "Drewry のアジア域内コンテナ指数（IACI）は前週比1%上昇し、40フィートコンテナあたり1,542ドルとなった。",
+      "上昇は5週連続で、2027年2月の春節前の駆け込み需要が指数を下支えしている。",
+      "上海発ジャカルタ向けが4%高の2,655ドル、タンジュンペラパス向けも4%高の2,332ドルと、東南アジア向け航路の上昇が目立つ。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "Port of Oakland recorded slight increase in November",
@@ -508,6 +553,51 @@
       "対象は軌道改修、橋梁改良、踏切改良、ヤード近代化、鉄道接続施設の拡張で、Allegheny郡の5事業だけで920万ドル超が配分された。"
     ],
     "collected_at": "2026-12-20T13:16:35-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Medway Austria gains access to ÖBB network",
+    "title_ja": "MSC傘下 Medway のオーストリア法人、ÖBB 網への乗り入れ権取得",
+    "source": "RailFreight.com",
+    "url": "https://www.railfreight.com/business/2026/12/17/medway-austria-gains-access-to-obb-network/",
+    "published_at": "2026-12-17",
+    "summary_ja": [
+      "MSC傘下 Medway のオーストリア法人が欧州鉄道機関（ERA）の単一安全証明を取得し、貨物列車の運行が認められた。",
+      "証明の有効期間は5年で、オーストリア、ドイツ、ハンガリー、イタリア、リヒテンシュタイン、スロベニアの6カ国が対象となる。",
+      "あわせて ÖBB-Infrastruktur とインフラ使用契約を締結し、2026年12月のダイヤ改正から適用される。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Igneo approaching $10bn hard-cap for global fund – exclusive",
+    "title_ja": "Igneo、グローバル・インフラ基金で100億ドルのハードキャップに接近",
+    "source": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/igneo-approaching-10bn-hard-cap-for-global-fund-exclusive/",
+    "published_at": "2026-12-17",
+    "summary_ja": [
+      "Infrastructure Investor は、Igneo Infrastructure Partners の Global Diversified Infrastructure Fund（GDIF）が100億ドルのハードキャップに近づいていると伝えた。",
+      "GDIF は同社で唯一のオープンエンド型ファンドで、欧州・北米の各ファンドはクローズドエンド型として運用されている。",
+      "同社は2026年11月に第4号欧州ファンドを目標比5割増の60億ユーロ（ハードキャップ）で募集完了しており、インフラ実物資産への資金流入が続いている。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "After infra bets on energy and transportation, Mississippi PERS questions GPs’ slow capital calls",
+    "title_ja": "ミシシッピ州年金、インフラGPのキャピタルコール遅延に懸念",
+    "source": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/after-infra-bets-on-energy-and-transportation-mississippi-pers-questions-gps-slow-capital-calls/",
+    "published_at": "2026-12-17",
+    "summary_ja": [
+      "運用資産約400億ドルのミシシッピ州公務員退職年金（PERS）が、インフラ投資のコミットメント消化の遅さを問題視していると報じられた。",
+      "同年金のインフラ目標配分は資産の2%（約7億5,000万ドル）で、2025年12月には4本のファンドへ計6億ドルをコミットしていた。",
+      "コミット先には航空機・鉄道・海運を対象とする輸送特化ファンドが含まれ、実際の資金拠出は2027年に本格化する見通しとされる。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
   },
   {
     "category": "container_leasing",
@@ -1243,6 +1333,21 @@
       "TSBは摩耗と表面欠陥が併存する場合の複合リスクが各社の保守計画に十分に織り込まれていないと指摘し、軌道管理の見直しを求めた。"
     ],
     "collected_at": "2026-12-17T13:16:15-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "CFR Marfă bankruptcy leaves Romania’s infrastructure manager short of money",
+    "title_ja": "CFR Marfă 破産、ルーマニア鉄道インフラ会社の債権回収に打撃",
+    "source": "RailFreight.com",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdGFnYnVSRGhzLVFLc0xCaDc5a3lrMEpNZFg3VjRqNG9ReE4tdUlQM3RQUC1nbC1zVl8wMWhGLVdiS2tPbTN6ckhjNV9xRUl5TlhOQmVIdWJaY2FXbkJDZlpueWo1ZDNPa1NiRk1KOHVvYVZCMEoxVUFGTWVQTHNuY0NEd05HU3hYTEhwQl9MWmNaeGpWNGZEb0t1dkdqaFdFWDJ0UkNFdmFkVnYyNzB4Vnl4Wm1fazBhQ1lTd3J1UG5QTmVE?oc=5",
+    "published_at": "2026-12-11",
+    "summary_ja": [
+      "ルーマニア国有の貨物鉄道会社 CFR Marfă が、ブカレスト裁判所の決定により簡易倒産手続きで破産に移行した。",
+      "手続きは債権者7社の申立てに基づくもので、債権届出の期限は2026年12月31日とされている。",
+      "主要債権者であるインフラ管理会社 CFR は回収の見込みが立たず、資金繰りが一段と厳しくなると報じられている。"
+    ],
+    "collected_at": "2026-12-21T06:17:20-08:00"
   },
   {
     "category": "container_leasing",
@@ -4556,51 +4661,6 @@
       "ノースカロライナ州のJeff Jackson司法長官が他20州の司法長官と共同で、UP-NS合併を却下するようSTBに意見書を提出した。",
       "意見書はClass I同士の合併に適用される厳格な審査基準の適用を求め、申請側は競争上の弊害を上回る公益を示せていないと主張している。",
       "同州には3,000マイル超の貨物鉄道があり、うち1,000マイル超をNSが運行しており、食品価格の上昇や州内農家への影響が懸念材料として挙げられた。"
-    ],
-    "collected_at": "2026-11-23T13:21:53-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Watco to begin use of Intramotev autonomous freight cars in Texas",
-    "title_ja": "Watco、Intramotevの自走式貨車をテキサスにも展開",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/mechanical/freight-cars/watco-to-begin-use-of-intramotev-autonomous-freight-cars-in-texas/",
-    "published_at": "2026-11-21",
-    "summary_ja": [
-      "短距離鉄道持株会社Watcoは自走式貨車のIntramotevとの契約を拡大し、テキサス州Seadriftに同社のTugVoltを配備する。",
-      "Seadrift（コーパスクリスティ北東約60マイル）の産業サイトで貨車の入換に使い、既存のイリノイ州Wood River（ソーダ灰の積替基地）に続く2件目の展開となる。",
-      "TugVolt機材はミズーリ・イリノイ・ミシガン・オーストリアでも稼働しており、入換用機関車に代わる貨車側の動力化が実運用段階に入りつつあることを示す。"
-    ],
-    "collected_at": "2026-11-21T06:20:50-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Tentative union deal averts strike at Port of LA-Long Beach",
-    "title_ja": "PMAとILWU Local 26が暫定合意、LA/LB港のスト回避",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/tentative-union-deal-averts-strike-at-port-of-la-long-beach",
-    "published_at": "2026-11-21",
-    "summary_ja": [
-      "港湾雇用者団体PMAと警備員組合ILWU Local 26は11月21日に暫定合意に達し、ロサンゼルス・ロングビーチ港でのストライキが回避された。",
-      "対象は両港の6コンテナターミナルで警備を担う約250人で、現行契約は組合員による承認投票まで延長される。",
-      "旧契約は2025年7月に失効しており、他のILWU支部がピケを支持する姿勢を示していたため、感謝祭前の荷動きと空コンテナの滞留への影響が懸念されていた。"
-    ],
-    "collected_at": "2026-11-23T06:29:01-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "NWSA YTD volumes fall 9.6% despite October growth",
-    "title_ja": "北西シーポート同盟、年初来コンテナ取扱が9.6%減",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/11/nwsa-ytd-volumes-fall-9-6-despite-october-growth/",
-    "published_at": "2026-11-21",
-    "summary_ja": [
-      "Northwest Seaport Alliance（シアトル・タコマ）の年初来取扱は240万9,441TEUで、前年同期比9.6%減となった。",
-      "実入り輸入が10.1%減、実入り輸出が2.8%減、国内コンテナが0.4%減だった一方、10月単月の実入り輸入は13.1%増と持ち直した。",
-      "関税の影響はカナダの混雑から流入した完成車で一部相殺されたとしており、西岸ゲートウェイの荷動き低迷は空コンテナの偏在・回送負担につながりうる。"
     ],
     "collected_at": "2026-11-23T13:21:53-08:00"
   }
