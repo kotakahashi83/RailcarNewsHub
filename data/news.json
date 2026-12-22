@@ -2,6 +2,51 @@
   {
     "category": "railcar_leasing",
     "kind": "regulatory",
+    "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
+    "title_ja": "FRA、貨車車輪の変色欠陥と「H」刻印義務の撤廃を提案",
+    "source": "Federal Register (Federal Railroad Administration)",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26027/removing-the-freight-car-wheel-discoloration-defect-and-the-accompanying-h-stencil-requirement",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "FRAは12月22日、貨車の車輪を「変色」によって欠陥と判定する時代遅れの規定を削除する規則案（NPRM）を官報に掲載した。",
+      "変色は旧来のストレートプレート（SP）車輪の熱損傷を示す指標だが、同形式は貨車では既に使用されていないことを理由に挙げている。",
+      "あわせて熱処理カーブプレート（HTCP）車輪をSP車輪と区別するための1インチの「H」刻印義務も廃止を提案しており、検査・表示管理の負担軽減につながる。"
+    ],
+    "collected_at": "2026-12-22T06:15:54-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Union Pacific turns over TRRA memorandum to BNSF, CSX",
+    "title_ja": "UP、TRRAとの第2覚書をBNSF・CSXに開示",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/union-pacific-turns-over-trra-memorandum-to-bnsf-csx/",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "Union Pacificは12月21日の提出書面で、セントルイスのTerminal Railroad Association（TRRA）との2本目の覚書をBNSFとCSXに提供したと明らかにした（提供義務はないとの立場は維持）。",
+      "BNSFとCSXは12月17日、同文書の開示をSTBに強制するよう申し立て、未開示の取り決めが重要なゲートウェイの中立性を損ないうると主張していた。",
+      "UPは行政法審判官Jenifer J. Soulikias宛の書簡で開示拒否やディスカバリー対象との指摘を否定しており、覚書本体は提出書面には含まれていない。"
+    ],
+    "collected_at": "2026-12-22T06:15:54-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Alpha Trains secures €760 million for new trains and growth",
+    "title_ja": "Alpha Trains、7.6億ユーロの資金調達を完了",
+    "source": "Railway Supply",
+    "url": "https://www.railway.supply/alpha-trains-secures-e760-million-for-new-trains-and-growth/",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "欧州の鉄道車両リース大手Alpha Trainsが、総額7.6億ユーロの資金調達を完了したと発表した。",
+      "内訳は持株会社レベルのジュニアデット3億ユーロ（12月3日署名）とシニア枠4.6億ユーロの増額（12月17日）で、うち約1.3億ユーロは既存債務の借り換えに充てられる。",
+      "Fernando Pérez CEOは新造機関車・旅客車両への投資と顧客支援に使うとしており、同社は欧州22カ国で1,000両超の機関車・旅客列車をリースしている。"
+    ],
+    "collected_at": "2026-12-22T06:15:54-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
     "title": "Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
     "title_ja": "米商務省、メキシコ製貨車連結器の反ダンピング暫定税率3.01%",
     "source": "Federal Register (U.S. Department of Commerce)",
@@ -73,6 +118,51 @@
       "各案件は12月16〜17日の理事会に諮られたもので、年金基金による輸送・エネルギーなど実物資産への配分が続いていることを示す。"
     ],
     "collected_at": "2026-12-21T13:16:08-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "news",
+    "title": "FreightCar America Amends Term Loan Agreement to Enhance Financial Flexibility",
+    "title_ja": "FreightCar America、タームローン条件変更で買収余力を拡大",
+    "source": "SEC EDGAR (FreightCar America)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1320854/000119312526505291/rail-ex99.htm",
+    "published_at": "2026-12-21",
+    "summary_ja": [
+      "FreightCar America（NASDAQ: RAIL）は12月21日、既存のタームローン契約について修正第1号を締結したと発表した。",
+      "修正ではレバレッジおよび流動性に関するコベナンツを見直し、選別的な買収と有機的投資、製造事業の運転資金に充てられる余地を広げた。",
+      "Mike Riordan CFOはアフターマーケット事業の拡大による収益源の多様化が中核と述べており、貨車新造需要が低迷するなかでの資本配分戦略を支える動きとなる。"
+    ],
+    "collected_at": "2026-12-22T06:15:54-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Cantwell Expresses Serious Concerns About Proposed Union Pacific, Norfolk Southern Merger",
+    "title_ja": "次期上院商務委員長Cantwell、UP-NS合併に強い懸念",
+    "source": "U.S. Senate Committee on Commerce, Science, & Transportation",
+    "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-expresses-serious-concerns-about-proposed-union-pacific-norfolk-southern-merger/",
+    "published_at": "2026-12-21",
+    "summary_ja": [
+      "次期上院商務委員長のMaria Cantwell上院議員が12月21日、審査にあたるSTB宛の書簡でUP-NS合併への強い懸念を表明した。",
+      "統合後は全米の貨物鉄道輸送量の約半分を支配することになると指摘し、競争促進や公共の利益にかなうことを申請者が立証できているか深く懐疑的だと記した。",
+      "貨物鉄道の競争・輸送コスト・物価や雇用・安全への影響の精査を求めており、両社は年間35億ドルの荷主便益とサービス改善を主張している。"
+    ],
+    "collected_at": "2026-12-22T06:15:54-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "regulatory",
+    "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+    "title_ja": "連邦控訴裁、FMCの執行権限を支持し1,756万ドル賠償を維持",
+    "source": "gCaptain",
+    "url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/",
+    "published_at": "2026-12-21",
+    "summary_ja": [
+      "ワシントンD.C.巡回区控訴裁は12月18日、Hamburg Süd（Maersk傘下）と荷主OJ Commerce双方の上訴を退け、FMCが命じた約1,756万ドルの賠償を維持した。",
+      "Hamburg Südは陪審による連邦地裁での審理を求めたが、裁判所は外国海上通商の規制を「公的権利」の領域と位置づけ、FMCによる裁定は合憲と判断した。",
+      "判決は海運法の報復禁止が申立てを「示唆した」荷主にも及ぶとし、報復の認定だけで賠償額全体を支えられると述べており、FMCの執行姿勢を後押しする内容となる。"
+    ],
+    "collected_at": "2026-12-22T06:15:54-08:00"
   },
   {
     "category": "rail_industry",
@@ -4693,95 +4783,5 @@
       "納車は2026年初めに開始され7月末時点で110両が稼働、2027年半ばの全車投入で老朽貨車を順次置き換える。"
     ],
     "collected_at": "2026-12-07T06:21:03-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Valenciaport container traffic holds steady as vehicle traffic rises",
-    "title_ja": "Valencia港、直近12カ月のコンテナ取扱は562.9万TEUで横ばい",
-    "source": "Container News",
-    "url": "https://container-news.com/valenciaport-container-traffic-holds-steady-as-vehicle-traffic-rises/",
-    "published_at": "2026-11-22",
-    "summary_ja": [
-      "València港湾局管理ターミナルの直近12カ月のコンテナ取扱は562万8,895TEUで、0.15%増とほぼ横ばいだった。",
-      "1〜10月のコンテナ取扱は471万8,532TEUで0.71%減、3港合計の総貨物量も6,593万トンで2.08%減となった。",
-      "一方で鉄道によるコンテナ輸送は25万8,910TEU（20.26%増）に拡大し、内陸輸送の鉄道シフトが進んでいる。"
-    ],
-    "collected_at": "2026-11-22T13:22:44-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "FreightCar America director Gil Benavides buys $227,790 in stock",
-    "title_ja": "FreightCar America取締役、自社株4.9万株を取得",
-    "source": "Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdkVfYWFzUVhKWFRyZGpJRklEaHdtN29wVWNITnluWjk3aHJhM2QwZXRiOVBna284UE1TRGRmYVdmUENaaFlRNWlkeTNuY1d6OF9UMEtyZzVJOV9jY1M0dTd4LVd5c3I0REJQZ3FzTWVrWDYzYnVHZlNCTHBuM01XWlFNNlcybkpKRGktOE5hWFFVVm85TlNtMFIxSnhYTVBrSEdkemhZaHAwazlORVlJdEtxVTZGS3JYYWl2QXNqdzVOTFJnTXc?oc=5",
-    "published_at": "2026-11-22",
-    "summary_ja": [
-      "FreightCar AmericaのGil Benavides取締役が11月16日に自社株を市場で買い付け、SECへのForm 4で開示された。",
-      "取得は3回に分かれ、合計4万9,000株・約22万7,790ドル（1株4.62〜4.71ドル）だった。",
-      "同社株はQ3の大幅減収とガイダンス引き下げで31%下落し証券法上の調査も抱えており、経営陣による買い増しが市場の注目点となっている。"
-    ],
-    "collected_at": "2026-11-22T13:23:23-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "BNSF adds California, Texas railroads to Shortline Select program",
-    "title_ja": "BNSF、短距離鉄道2社をShortline Selectに追加",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/bnsf-adds-california-texas-railroads-to-shortline-select-program/",
-    "published_at": "2026-11-22",
-    "summary_ja": [
-      "BNSFは短距離鉄道のModesto & Empire Traction（カリフォルニア州）とTemple & Central Texas Railway（テキサス州）をShortline Selectプログラムに追加した。",
-      "同プログラムは2024年に創設され、既存の10社に今回の2社が加わって参加は計12社となった。",
-      "BNSFのTom Williams最高マーケティング責任者は、短距離鉄道の地域知見と自社ネットワークの広域性を組み合わせる協業の価値を強調した。"
-    ],
-    "collected_at": "2026-11-23T06:29:01-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Drewry: Intra Asia Container Index Keeps Grinding Higher",
-    "title_ja": "Drewryのアジア域内コンテナ指数、小幅続伸",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/drewry-intra-asia-container-index-keeps-grinding-higher/",
-    "published_at": "2026-11-22",
-    "summary_ja": [
-      "Drewryのアジア域内コンテナ指数（IACI）は前週比4ドル上昇し、40フィートコンテナ当たり1,444ドルとなった。",
-      "北アジア航路での需給圧力の緩和が、東南アジア航路の運賃上昇に相殺され、指数全体はほぼ横ばい圏で推移している。",
-      "中国発の北東アジア・東南アジア・南アジア向けスポット運賃はまちまちで、域内の機材需給に地域差が生じている。"
-    ],
-    "collected_at": "2026-11-23T06:29:01-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "France will lease 27 Alpha Trains dual mode locomotives for 180 refurbished Corail coaches",
-    "title_ja": "仏政府、Alpha Trainsから二電源機関車27両をリース",
-    "source": "RAILMARKET.com",
-    "url": "https://en.railmarket.com/news/rolling-stock/66700-france-will-lease-27-alpha-trains-dual-mode-locomotives-for-180-refurbished-corail-coaches",
-    "published_at": "2026-11-22",
-    "summary_ja": [
-      "フランス政府は夜行列車向けに、リース会社Alpha Trainsから二電源（dual mode）機関車27両を賃借する方針を決めたと報じられている。",
-      "契約規模は約4億ユーロとされ、最初の機関車の営業投入は2030年が見込まれている。",
-      "客車は新造を断念し、既存のCorail客車180両をSNCF Voyageursが車体を残して内装を全面更新する方式に切り替えられた。"
-    ],
-    "collected_at": "2026-11-23T06:29:01-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "NC attorney general opposes proposed Norfolk Southern-Union Pacific merger",
-    "title_ja": "ノースカロライナ州など21州司法長官、UP-NS合併に反対意見書",
-    "source": "WLOS",
-    "url": "https://wlos.com/news/local/nc-attorney-general-opposes-proposed-norfolk-southern-union-pacific-merger",
-    "published_at": "2026-11-22",
-    "summary_ja": [
-      "ノースカロライナ州のJeff Jackson司法長官が他20州の司法長官と共同で、UP-NS合併を却下するようSTBに意見書を提出した。",
-      "意見書はClass I同士の合併に適用される厳格な審査基準の適用を求め、申請側は競争上の弊害を上回る公益を示せていないと主張している。",
-      "同州には3,000マイル超の貨物鉄道があり、うち1,000マイル超をNSが運行しており、食品価格の上昇や州内農家への影響が懸念材料として挙げられた。"
-    ],
-    "collected_at": "2026-11-23T13:21:53-08:00"
   }
 ]
