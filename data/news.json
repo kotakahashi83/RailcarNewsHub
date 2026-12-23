@@ -1,5 +1,50 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "2026 in review: Orders for new locomotives increase",
+    "title_ja": "2026年の北米鉄道、新造機関車の発注が増加",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/mechanical/locomotives/2026-in-review-orders-for-new-locomotives-increase/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "Class I各社は長く機関車更新をモダナイゼーション中心としてきたが、2026年はCPKC・Norfolk Southern・CSXがそろって新造機を発注し流れが変わった。",
+      "CPKCは年初にProgress RailへSD70ACe-T4形を65両発注（うち30両が2026年納入）し、総額8億ドルの車両更新策の一環として2025年のWabtec向け100両発注にも70両を上積みした。",
+      "更新事業も堅調で、UPとWabtecは12億ドル規模の契約を締結し、NSとCSXも新たなモダナイゼーション計画を立ち上げた。"
+    ],
+    "collected_at": "2026-12-23T06:16:52-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Asian port congestion restricts capacity released by Suez transit returns",
+    "title_ja": "アジア港湾の混雑、スエズ復帰で生じた船腹余力を相殺",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "喜望峰回りは世界のコンテナ船腹の1%強にとどまるまで減り、スエズ復帰による航海距離の短縮で実質的な船腹が増えTEUマイル需要は低下している。",
+      "Gemini CooperationとPremier Allianceは2027年ネットワークでアジア欧州航路のスエズ復帰を表明し、Ocean Allianceも年明けの発表で続くとみられる。",
+      "それでも港湾混雑と季節的な荷動きが続き北米向けのスペース逼迫は解消しておらず、船腹需給の緩みが表面化しにくい状態になっている。"
+    ],
+    "collected_at": "2026-12-23T06:16:52-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "China launches first container freight rate swap for Middle East trade",
+    "title_ja": "中国、中東航路で初のコンテナ運賃指数スワップを開始",
+    "source": "Container News",
+    "url": "https://container-news.com/china-launches-first-container-freight-rate-swap-for-middle-east-trade/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "中国は中東航路を対象とする初のコンテナ運賃指数スワップ「Maritime Silk Road Container Freight Swap」を海南省三亜で立ち上げた。",
+      "決済の基準指標には寧波航運交易所が算出する寧波舟山発の輸出コンテナ運賃指数を用い、交通運輸部によれば同指数は中国で初めて国際基準に照らした独立検証を受けたものだという。",
+      "浙江省と海南省が連携して国際海運デリバティブ市場を育てる取り組みの一環で、荷主や船社の運賃変動リスクのヘッジ手段が広がることになる。"
+    ],
+    "collected_at": "2026-12-23T06:16:52-08:00"
+  },
+  {
     "category": "railcar_leasing",
     "kind": "regulatory",
     "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
@@ -88,6 +133,36 @@
       "併せて運転士22人を含む24人を採用し、Toulouse と Bordeaux に新たな拠点を開設した。"
     ],
     "collected_at": "2026-12-22T13:26:06-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "FRA moves to finalize English language requirement for train crews",
+    "title_ja": "FRA、乗務員の英語能力義務化と越境乗務10マイル制限の最終規則",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/fra-moves-to-finalize-english-language-requirement-for-train-crews/",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "FRAは12月22日、米国内を運行する乗務員に英語能力を求める最終規則を官報に公示し、メキシコ鉄道の乗務員による米国内走行を最大10路線マイルまでに制限した。",
+      "規則は2027年2月22日発効で、機関士・車掌の線区資格を資格取得時の走行方向ごとに限定するほか、機関士の検定・添乗中にクルーズコントロール型のエネルギー管理装置を使うことを禁じる。",
+      "内容は2026年7月の規則案からほぼ変更がなく、FRAは各鉄道の規程や文書・口頭連絡がすべて英語である以上、英語能力は米国内の安全運行に不可欠だと説明している。"
+    ],
+    "collected_at": "2026-12-23T06:16:52-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Končar and HŽPP set to acquire TŽV Gredelj rolling stock plant in Zagreb from Tatravagonka",
+    "title_ja": "KončarとHŽPP、ザグレブのGredelj車両工場を取得へ",
+    "source": "Rolling Stock World",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWDBBZ2V5cWlmYm9CclFwTmU5eXlqS2RMYjN2R21wUERlLWljcmJ5cF9ocFZyMTl1ektZSUpJcWtSV1IzTTdyVU1LV0pFTjZObkpVMUdEWFNLVE1ONTlkR0hINXZiZDdIblhycFRDUHZmWTZOdUEzY3lwVEtMeEt5NHh6NHJJRUdPZlhwSURWQ2dLV3hkTDB0X2tmUHd2ak5HZTk3dlFZRFRPSDAxdmI1d1pfaTBSa1djcUVVVVNCaklPSjNJUThmbnpLN3dJS28?oc=5",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "クロアチアのKončarと国鉄旅客会社HŽPPが、スロバキアの貨車メーカーTatravagonkaからザグレブのTŽV Gredelj車両工場を取得する見通しとなった。",
+      "報道によれば取得額は5,870万ユーロで、政府が4,260万ユーロを資本注入してHŽPPが72.6%、Končarが27.4%を保有する枠組みとされる。",
+      "Tatravagonkaは2026年に同工場の閉鎖と約300人規模の人員削減を表明しており、新所有者は従来製品の生産再開ではなくKončarの製造能力拡大とHŽPPの車両整備拠点として活用する考えと伝えられている。"
+    ],
+    "collected_at": "2026-12-23T06:16:52-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -4768,155 +4843,5 @@
       "信用状枠は総コミットメントの10%、未使用コミットメント手数料は年1.00%または0.50%で据え置かれ、インフラ実物資産の取得余力が広がる。"
     ],
     "collected_at": "2026-12-01T06:25:33-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Copenhagen Infrastructure Partners announces its first rated, multi-fund Infrastructure Backed Notes programme",
-    "title_ja": "CIP、約17億ユーロのインフラ担保ノート枠を初組成",
-    "source": "Copenhagen Infrastructure Partners (PR Newswire)",
-    "url": "https://www.prnewswire.co.uk/news-releases/copenhagen-infrastructure-partners-announces-its-first-rated-multi-fund-infrastructure-backed-notes-programme-302948170.html",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "Copenhagen Infrastructure Partners（CIP）は、自社ファンドの持分を裏付けとする初の格付け付きマルチファンド型Infrastructure Backed Notes（IBN）プログラムを組成した。",
-      "コミットメント総額は約17億ユーロで、投資家はリスク・リターンや自己資本規制上の要件に応じた階層を選べる構成となっている。",
-      "裏付けはFlagship、Green Credit、Advanced Bioenergy、Growth Marketsの複数ビンテージを通じた洋上・陸上風力、太陽光、蓄電、送電などのインフラ資産で、ファンド持分の証券化という調達手法の広がりを示す。"
-    ],
-    "collected_at": "2026-11-23T06:29:01-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Durban backlog delays medicine shipments",
-    "title_ja": "Durban港の滞貨長期化、医薬品貨物30件が通関待ち",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/11/durban-backlog-delays-medicine-shipments/",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "南アフリカのDurban港で医薬品約30件の貨物が通関待ちとなり、公立病院・診療所で供給不足が生じていると報じられた。",
-      "滞貨は8月のコンテナターミナルの基幹システム移行後に拡大したとされ、他媒体の報道では本船の待機が最大12日程度に達したと伝えられている。",
-      "年末の荷動き集中でさらに遅延が延びる可能性が指摘されており、機材の回転低下と空コンテナ滞留コストの増加要因となりうる。"
-    ],
-    "collected_at": "2026-11-23T13:21:53-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Further 15 Fret SNCF locomotives to be put out to auction",
-    "title_ja": "Fret SNCF、機関車15両を追加で競売へ",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/23/further-15-fret-sncf-locomotives-to-be-put-out-to-auction/",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "SNCFの貨物子会社群Rail Logistics Europeが、機関車15両の競売に向けた関心表明の受付を開始した。",
-      "内訳はBB 27000形電気機関車10両（うち7両が稼働中、3両は先月退役）とBB 60000形ディーゼル機関車5両で、売却はオンラインで複数回に分けて行われる。",
-      "2025年1月発効のFret SNCF「discontinuity plan」は計62両の手放しを定めており、今回の15両で要件を満たすと同社は説明している。"
-    ],
-    "collected_at": "2026-11-23T13:21:53-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Consortium of state attorneys general asks regulators to reject merger",
-    "title_ja": "19州と首都の司法長官、UP・NS統合の却下を要求",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/class-i/consortium-of-state-attorneys-general-asks-regulators-to-reject-merger/",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "19州とコロンビア特別区の司法長官が連名で、UP・NS統合の却下を求める63ページの意見書をSTBに提出した。",
-      "11月18日付の書面は、UP・NSに最も有利に解釈しても申請は公共の便益を立証できていないとし、審査はUPのJim Vena CEOの言動により汚染されたと推定すべきだと主張している。",
-      "モンタナ州とアイオワ州は11月17日の共同書面、インディアナ州は11月18日の個別書面でも反対を表明しており、州当局の反対が広がっている。"
-    ],
-    "collected_at": "2026-11-24T06:23:25-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "European rail freight is carrying fewer tonnes – and losing customers on reliability",
-    "title_ja": "欧州鉄道貨物、輸送トン数減と定時性で顧客離れ",
-    "source": "RAILMARKET.com",
-    "url": "https://railmarket.com/news/freight-rail/66376-european-rail-freight-is-carrying-fewer-tonnes-and-losing-customers-on-reliability",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "CER（欧州鉄道共同体）の経済調査に基づく分析で、欧州の鉄道貨物は輸送距離の長期化によりトンキロの数字が実際のトン数減少を覆い隠していると指摘された。",
-      "顧客離れの主因は信頼性・定時性の低さで、産業需要の弱さがこれに重なっているとされる。",
-      "Eurostatベースでは2025年のEU鉄道貨物は1.8%減の3,682億トンキロと4年連続の減少で、2018年のピークを約10%下回り、貨車リース需要の先行き懸念材料となる。"
-    ],
-    "collected_at": "2026-11-24T06:23:25-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Trinity Industries Sees Railcar Deliveries Rebounding in 2027, but Tariffs Cloud Outlook",
-    "title_ja": "Trinity、2027年の業界貨車納入は3万両台へ回復と予想",
-    "source": "MarketBeat",
-    "url": "https://www.marketbeat.com/instant-alerts/event-trinity-industries-sees-railcar-deliveries-rebounding-in-2027-but-tariffs-cloud-outlook-2026-11-23/",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "Trinity Industries の経営陣は、2026年を業界貨車納入のサイクル底と位置付け、2027年は納入が回復に向かうとの見方を示した。",
-      "足元の業界納入は2026年が2万3,000〜2万5,000両程度とされる一方、2027年は3万〜3万5,000両への増加が見込まれており、退役車両の置き換え需要と輸送量の回復が支えとされる。",
-      "ただし関税の不透明感がタンク車の発注判断を遅らせており、同社はメキシコ生産車へのSection 232適用について米税関に明確化を求めている。2027年の正式ガイダンスは2027年2月に示す予定。"
-    ],
-    "collected_at": "2026-11-25T06:24:13-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "New southern Ontario port set to open in 2031",
-    "title_ja": "カナダ、Sault Ste. Marieに新貨物港を2031年開業へ",
-    "source": "Progressive Railroading",
-    "url": "https://www.progressiverailroading.com/railprime/details/New-southern-Ontario-port-set-to-open-in-2031--78172",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "Hamilton-Oshawa Port Authority（HOPA）が主導し、オンタリオ州 Sault Ste. Marie に多用途の新貨物港を整備する計画が動き出した。",
-      "連邦政府と州政府がそれぞれ1億2,500万カナダドル（計2億5,000万カナダドル）を拠出し、船席・鉄道トランスロード設備・荷役エリアと入居可能な産業用地を整備、2031年のフル稼働時に年間350万トン超の取扱いを目標とする。",
-      "開業後は CN と CPKC の双方からアクセスできる見込みだが港内鉄道の運行事業者は未定で、2027年に環境調査と詳細設計、2029年に本格工事を予定している。"
-    ],
-    "collected_at": "2026-11-25T06:24:13-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "regulatory",
-    "title": "STB to Review Implementation of UP-SP Merger ‘Dispatching Provisions’",
-    "title_ja": "STB、UP-SP合併条件の平等運行規定の履行審査に着手",
-    "source": "Railway Age",
-    "url": "https://www.railwayage.com/regulatory/stb-to-review-implementation-of-up-sp-merger-dispatching-provisions/",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "STBは1996年のUP-SP合併承認に付された「平等運行（equal dispatching）」条項の履行について審査手続きを開始した。",
-      "BNSFは申立ての対象をUP線上を走る自社の線路使用権列車に絞り込み、RASAの修正ではなくUPによる四半期・年次報告の命令を求めている。",
-      "UPは仲裁での解決を主張したが、STBは合併条件の履行に広く影響する論点だとして退け、両社に12月3日までの進行日程案の提出を指示した。"
-    ],
-    "collected_at": "2026-11-26T13:25:19-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Union Pacific, Norfolk Southern CEOs press merger case after STB deadline",
-    "title_ja": "UP・NS両CEO、反対意見の提出期限後も合併の必要性を主張",
-    "source": "Railway Supply",
-    "url": "https://www.railway.supply/union-pacific-norfolk-southern-ceos-press-merger-case-after-stb-deadline/",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "Union Pacific と Norfolk Southern の両CEOが11月19日にニューヨークで登壇し、STBへの反対意見提出期限（11月18日）の翌日に合併の意義を改めて訴えた。",
-      "反対側には J.B. Hunt が加わり、BNSF は約250ページの意見書で両社の輸送量分析に310件超の誤りがあると主張した。",
-      "STBの手続きでは申請側の反論書が2027年2月16日、公聴会は3月29日以降、最終意見書は5月28日と定められており、審査は長期化する見通し。"
-    ],
-    "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "500 new freight wagons for scrap metal transport",
-    "title_ja": "ÖBB Rail Cargo、スクラップ用貨車500両をMFD Railからリース",
-    "source": "ÖBB Rail Cargo Group",
-    "url": "https://www.railcargo.com/en/news/2026/500-new-freight-wagons-for-scrap-metal-transport",
-    "published_at": "2026-11-23",
-    "summary_ja": [
-      "ÖBB Rail Cargo Group（RCG）は、金属スクラップ輸送用の新型Eanos-y貨車500両をMFD Railからリースする。",
-      "MFD Railと共同開発した車両は積載容積約95立方メートルで標準Eanos比約15%大きく、車体を強化して運用中の損傷を抑える設計とした。",
-      "納車は2026年初めに開始され7月末時点で110両が稼働、2027年半ばの全車投入で老朽貨車を順次置き換える。"
-    ],
-    "collected_at": "2026-12-07T06:21:03-08:00"
   }
 ]
