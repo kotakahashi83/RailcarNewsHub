@@ -1,5 +1,65 @@
 [
   {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Siemens Mobility and ELL sign framework deal for 60 dual-mode locomotives",
+    "title_ja": "ELL、Siemensとデュアルモード機関車60両の枠組み契約",
+    "source": "Railway Gazette",
+    "url": "https://www.railwaygazette.com/traction-rolling-stock/2026/12/24/siemens-mobility-and-ell-sign-framework-deal-for-60-dual-mode-locomotives/",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "機関車リースのEuropean Locomotive Leasing（ELL）がSiemens Mobilityと、Vectron X Dual Mode Light機関車60両の枠組み契約を締結した。",
+      "内訳は確定発注30両とオプション30両で、契約金額は非公表、初号機の納入は2028年を予定する。",
+      "ELLは2014年以降Vectronを347両投入しており、今回の契約で保有Vectronは計406両となる。前回の枠組み契約は2023年11月の最大200両分だった。"
+    ],
+    "collected_at": "2026-12-24T06:14:52-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "Romania falls further behind EU rail freight growth targets",
+    "title_ja": "ルーマニアの鉄道貨物、2020年比18%減でEU目標に未達",
+    "source": "RailFreight.com",
+    "url": "https://www.railfreight.com/business/2026/12/24/romania-falls-further-behind-eu-rail-freight-growth-targets/",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "ルーマニアの鉄道貨物輸送量は2025年に4,055万トンと2020年の4,967万トンから約18.4%減少し、2026年までに25%増という公約を大きく下回った。",
+      "2025年は前年比でも5.7%減で、国内輸送が全体の79.3%、コークス・石油製品が26%、石炭・亜炭・原油・天然ガスが17%を占めた。",
+      "民間貨物事業者団体OPSFPRは、線路使用料の上昇と道路輸送への市場シェア流出が縮小の要因だと指摘しており、同国の貨車需要にも影響しうる。"
+    ],
+    "collected_at": "2026-12-24T06:14:52-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Arkas Line adds 1,000 reefer containers and introduces controlled atmosphere technology",
+    "title_ja": "Arkas Line、リーファー1,000本を追加しCA技術を導入",
+    "source": "Container News",
+    "url": "https://container-news.com/arkas-line-adds-1000-reefer-containers-and-introduces-controlled-atmosphere-technology/",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "トルコ船社Arkas Lineが冷凍コンテナ1,000本を追加調達し、一部にDaikinのActive CA（調整空気）技術を搭載すると発表した。",
+      "Active CAはVPSA方式で外気から窒素を生成して庫内の酸素濃度を下げ、青果物の呼吸と追熟を抑える仕組みで、外部ガス供給を要しない。",
+      "同社は地中海・黒海・西/北アフリカ・南北米東岸・インド航路を運航しており、長期輸送の生鮮貨物向けにリーファー機材需要を押し上げる動きとなる。"
+    ],
+    "collected_at": "2026-12-24T06:14:52-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+    "title_ja": "2026年のコンテナ運賃、船社ごとに値付け戦略が分化",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "The Loadstarは自社の週次運賃データを基に、2026年の主要船社の値付け戦略が大きく分かれたと分析している。",
+      "8月中旬のアジア→北欧州では、MSCが40フィート7,800ドルのFAKを打ち出す一方、CMA CGMは6,200ドルへ引き下げ、Maerskはアジア→地中海のPSS導入を撤回した。",
+      "ホルムズ海峡危機後に船社は強い価格支配力を示したが、船腹が増えても北米航路のスペース逼迫が続くなど、市況軟化局面での各社の対応差が鮮明になったとされる。"
+    ],
+    "collected_at": "2026-12-24T06:14:52-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "2026 in review: Orders for new locomotives increase",
@@ -73,6 +133,36 @@
       "同社はUP-NS合併の申請書類でも同ターミナルでのインターモーダル再開に言及しており、合併を見据えた輸送需要の取り込みを狙った動きとみられる。"
     ],
     "collected_at": "2026-12-23T13:18:49-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "CN says it offered work schedules with guaranteed days off to Canadian union",
+    "title_ja": "CN、Teamstersに休日保証の勤務シフト案を提示と表明",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/class-i/cn-says-it-offered-work-schedules-with-guaranteed-days-off-to-canadian-union/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "CNは、12月8日に提示した案で通し貨物列車の乗務員に7日サイクルの4勤3休（うち連続2日の休日）を提供すると発表した。",
+      "追加乗務員（extra board）にも連続2日の休日、本拠地での12時間の休息、10時間超の勤務分の支払いを含むとしている。",
+      "Teamsters Canada Rail Conferenceはこの案を拒否して係争通知を提出済みで、CNの説明を「誤解を招き恣意的」と批判している。"
+    ],
+    "collected_at": "2026-12-24T06:14:52-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "CN, CPKC exceed Canadian government’s revenue limit for grain movements during record crop year",
+    "title_ja": "CNとCPKC、カナダ穀物輸送の収入上限を超過",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/regulatory/cn-cpkc-exceed-canadian-governments-revenue-limit-for-grain-movements-during-record-crop-year/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "カナダ運輸庁（CTA）は、2025-26穀物年度に西部カナダ産穀物の輸送収入でCNとCPKCの双方が法定上限を超過したと発表した。",
+      "CNは穀物収入15.8億カナダドルで上限を380万7,088カナダドル、CPKCは12.4億カナダドルで270万6,335カナダドル超過した。",
+      "両社は超過分と5%の違約金（CN 19万354ドル、CPKC 13万5,317ドル）をWestern Grains Research Foundationに支払う。背景には輸送量5,848万トン・前年比9.2%増の記録的豊作がある。"
+    ],
+    "collected_at": "2026-12-24T06:14:52-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -4648,230 +4738,5 @@
       "LASERS の運用資産は3月末時点で約187億ドルで、2022年にも同運用会社の3号ファンドに1億ドルを出資しており、プライベート市場の実際の配分比率は9月末時点で21.9%（目標25%）にとどまる。"
     ],
     "collected_at": "2026-12-04T13:20:49-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Intermodal giant J.B. Hunt asks regulators to deny UP-NS merger",
-    "title_ja": "J.B. Hunt、UP・NS統合の却下をSTBに要請",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/intermodal/intermodal-giant-j-b-hunt-asks-regulators-to-deny-up-ns-merger/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "米最大のインターモーダル事業者J.B. Huntが11月18日付の意見書で、UP・NS統合は顧客にとって便益より害が大きいとしてSTBに却下を求めた。",
-      "年間約225万本のインターモーダル輸送実績を踏まえ、申請が掲げる単一線サービスの便益と210万件のトラックから鉄道への転換見通しは実態に合わないと主張している。",
-      "便益が荷主に還元される保証やサービス水準未達時の責任追及の仕組みがないとも指摘しており、西部でBNSF、東部でNSとCSXを使う大口顧客の反対として重みを持つ。"
-    ],
-    "collected_at": "2026-11-24T06:23:25-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "regulatory",
-    "title": "STB Proposes Comprehensive Reforms to Streamline Trail Use and Railbanking Process",
-    "title_ja": "STB、railbanking手続きの簡素化へ規則改正案",
-    "source": "Surface Transportation Board",
-    "url": "https://www.stb.gov/news-communications/latest-news/pr-26-26/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "STBは11月24日、鉄道跡地のtrail use（遊歩道転用）とrailbankingに関する規則を近代化・簡素化する規則制定案（NPRM）を公表した。",
-      "案では暫定trail use交渉へのSTBの関与を廃止し、discontinuance（運行休止）からtrail useへ移行する経路を新設するなど、1983年Trails Act修正法上の限定的・事務的な役割に手続きを合わせる。",
-      "司法省がTrails Act実施規則の改正を請願したことを契機に、既存規則の広範な点検を踏まえた包括的な改正として提案された。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Farmers Urge Surface Transportation Board to Reject Rail Merger",
-    "title_ja": "米農業団体AFBF、UP-NS統合の却下をSTBに要請",
-    "source": "American Farm Bureau Federation",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQk13b3o4UDR1YXZWZk9QS2piZmpQdUJXbm96OGFWY0wwc3k4dXY5dGlwbXM5OTR1Z3VzMVJSS3BGV2VNQ2JBMHl0eWl4VHJMY3o1c1NTSXFENU94OVBZMDhZZ3V0WExjY0YwTW9YVzJNZU5iVEIyOWlTMHNpQTc4bkFpWFk2NGx4akgzZmJfSFY4Zmg1SmNlTU54aw?oc=5",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "American Farm Bureau Federation（AFBF）が、Union PacificとNorfolk Southernの統合をSTBが却下するよう求める意見を表明した。",
-      "AFBFは総額約850億ドルの同統合が、既に輸送手段の選択肢が限られる農産物荷主の状況をさらに悪化させると分析している。",
-      "輸送コスト上昇が食品サプライチェーンに波及し消費者物価を押し上げる恐れがあるとして、同団体は統合反対の荷主連合にも加わっている。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "EXCLUSIVE: Maersk and ONE tipped to create first global north-south alliance",
-    "title_ja": "MaerskとONE、南北航路で世界初の広域VSAを模索",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/maersk-and-one-tipped-to-create-first-global-north-south-alliance/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "MaerskとOcean Network Express（ONE）が、南北航路を航路別ではなく世界全体で一括カバーする船腹共有協定（VSA）の構築を進めているとThe Loadstarが報じた。",
-      "南北航路はこれまで航路ごとに提携相手を選ぶのが通例で、実現すれば同種の協定としては初となるが、両社は正式なコメントを出していないとされる。",
-      "協定の形態は未確定ながら、南北航路の配船・寄港構成が変われば実入り・空コンテナの配置や回送にも影響しうる。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Port of Manzanillo gears up for expansion as box traffic grows",
-    "title_ja": "Manzanillo港、取扱能力3倍化計画が環境認可を取得",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/port-of-manzanillo-gears-up-for-expansion-as-box-traffic-grows/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "メキシコの環境天然資源省が、Manzanillo港の拡張事業Puerto Nuevo Manzanilloの第1期に条件付き承認を与えた。",
-      "事業規模は1,183.9億メキシコペソ（約62.6億ドル）で、港湾の稼働面積を450haから1,880ha超へ広げ、コンテナ取扱能力を3倍にする計画。",
-      "第1期は約6年を要する見込みで、2027年1月に着工しコンテナターミナル2基分の用地と航路を整備する。メキシコ太平洋岸の主要港は今年2桁の取扱増が続いている。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "Rail market gets its own voice on EU capacity rules as Commission approves ERP",
-    "title_ja": "欧州委、鉄道容量規則の新組織ERPの設置を承認",
-    "source": "RailFreight.com",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU2d3dmNzMHhGQnp1UHJPM2k5QUNaa0U2LTBBcXU2RDBoZDVaRTdBMmFFbzJLUXpvbm82dGVzejZnNWY0emNMVjJ6dTFmdG9ScXE4eGpXQXdjZ1Q5VDN0U1dCQWtaOS1PVlc3Vm1DMi1Rdk5rbW5mVFpyQlA2WTcxU3FZemEyRVp4MXRldkZVNjNDbF9md2k1UG5VZG5DaGRsZGgxNG8yTEVacVBmS1ZIMnlvMGFGMDIySmNIZnFfLWM1OURWZzJ3dDFR?oc=5",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "欧州委員会が、EUの鉄道容量規則（Capacity Regulation）に基づく新組織European Railway Platform（ERP）の設置を承認したとRailFreight.comが報じた。",
-      "ERPは鉄道インフラ利用者側の需要を取りまとめ、インフラ管理者の連合体との対話や枠組み策定への関与を担う窓口として位置付けられている。",
-      "同規則は2026年6月に発効しており、鉄道貨物事業者や複合輸送団体は容量配分に貨物側の立場を反映させるためERPの早期設置を求めていた。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Ukraine to let private locomotives on UZ network, but not as competitors",
-    "title_ja": "ウクライナ、UZ本線への民間機関車乗り入れを容認",
-    "source": "RailFreight.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVUdUdDBxeUNwMk8tcThJN0V3RXcxT3ZGTmx4MmNCZGU2MzZydThQWTc0OU0zVzQzVDFVT1hyWEtuSTNFNXJVS2dnN25IbzZNMVRIZHplbmxUSUdPc3cwZGRVaFFSQVNzbFVXUE5XUFcxa3FDWmJEeXpIUE5rZkpqWmdLenhtR0t6VnVJdGp1d2hCaWVYRGxlaGhSTDFuX1pObnpRTGFEUEpoMHJXQzlxcUVFRlFmVkhiTHpyQl9qNWo?oc=5",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "ウクライナ鉄道（Ukrzaliznytsia、UZ）が、民間保有の機関車を一部の本線区間に乗り入れさせる試験プロジェクトの契約を承認した。",
-      "従来は民間企業の保有・運行が貨車に限られ機関車と線路はUZが担ってきたが、今回の枠組みでも民間は競合事業者としての参入は認められない。",
-      "ロシアの攻撃で月37〜40両規模の機関車損失が続き牽引力不足が深刻化しており、政府は2027年3月まで中古機関車の随意調達も認めている。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Fewer launches as more funds than ever compete",
-    "title_ja": "インフラファンド、新規立ち上げ減も募集中は過去最多",
-    "source": "Infrastructure Investor",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTU5SUFpJd2U3X0gyRTVRS1hIMWtVY3JhWDRPMmtYUi1HTkptb2JYMGxUOUQ0QXBEMU9zTDdpQUd2YVZoTmhlSllYbmdDZUlScjhiOUtfd1doMFIySkJCaGNSN19NRzFobXEzNUtCQXNBV0ExRnl2OWsyZDRoRUxxbUU4RENEMEltWFBMbmpKUQ?oc=5",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "Infrastructure Investorは、インフラファンドの新規立ち上げが減る一方で募集中のファンド数が過去最多水準にあり、資金獲得競争が激化していると指摘した。",
-      "調査会社の集計では7月初時点で世界731本のインフラファンドが合計約4,630億ドルを募集中で、11月時点でも約689本が募集を続けている。",
-      "2026年1〜9月の最終クローズは約1,010億ドル・65本と2025年の記録的ペースを下回り、LPの資金が少数の大型運用会社に集中する傾向が続いている。"
-    ],
-    "collected_at": "2026-11-24T13:22:40-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Gulftainer-CULines link-up will bring China-Gulf capacity injection",
-    "title_ja": "CULines、Gulftainer提携で中国〜湾岸航路を増強",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/gulftainer-culines-link-up-will-bring-china-gulf-capacity-injection/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "中国船社 CULines が港湾運営の Gulftainer と提携し、UAE の Khor Fakkan 港で優先的な荷役権を確保したうえで中国〜ペルシャ湾航路の大幅な増強を準備していると報じられた。",
-      "同社は大型コンテナ船3隻を同航路に投入する見通しで、Khor Fakkan は Fujairah（UAE）や Sohar（オマーン）と並び、ホルムズ海峡を迂回して中東へ貨物を流す主要な代替港になっている。",
-      "海峡封鎖で湾岸向け貨物が滞留し、アジア〜中東の運賃は過去にない水準まで上昇しており、迂回港経由の荷動き拡大はコンテナ機材の滞留・偏在にも影響しうる。"
-    ],
-    "collected_at": "2026-11-25T06:24:13-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "UNIFE seeks firmer foreign subsidy rules in EU rail strategy",
-    "title_ja": "UNIFE、EU鉄道産業戦略で外国補助金規制の強化を要求",
-    "source": "Railway Supply",
-    "url": "https://www.railway.supply/unife-seeks-firmer-foreign-subsidy-rules-in-eu-rail-strategy/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "欧州鉄道産業連盟 UNIFE が、11月30日のEU運輸理事会に向けて鉄道分野に特化した産業戦略の策定着手を各国運輸相に求めた。",
-      "World Rail Market Study 2026 によるとEU系サプライヤーの世界シェアは56%まで低下しており、UNIFE は逸失機会を年間約970億ユーロ規模と見積もっている。",
-      "具体的な要求は、外国補助金規則（FSR）の厳格な執行と抜け穴の封鎖、策定中の公共調達法への欧州優先条項の導入、CEF と欧州競争力基金による資金拡充である。"
-    ],
-    "collected_at": "2026-11-25T06:24:13-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Evermill launches infra credit strategy",
-    "title_ja": "Evermill Capital、インフラ債権戦略を新設",
-    "source": "Alternative Credit Investor",
-    "url": "https://alternativecreditinvestor.com/2026/11/24/evermill-launches-infra-credit-strategy/",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "Delancey が出資する英プライベートクレジット運用会社 Evermill Capital が、実物資産クレジット事業を不動産からインフラへ広げる新戦略を立ち上げた。",
-      "新戦略は Tim Floyd がパートナーとして率いる。同氏はインフラ金融の経験20年超で、直近は Westbourne Capital で13年にわたり欧州インフラクレジット事業を構築してきた。",
-      "同社はすでにキャッシュフロー・マッチング型のインフラ案件に1億ポンド超をコミットしており、ネットゼロ関連投資やAI計算基盤の建設に伴う資金需要の拡大を背景と説明している。"
-    ],
-    "collected_at": "2026-11-25T06:24:13-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Trucking Tightens as Rail Volume Surges",
-    "title_ja": "トラック需給の逼迫で鉄道インターモーダル需要が拡大",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/trucking-tightens-as-rail-volume-surges",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "FreightWaves が SONAR データを基に、米国トラック輸送のテンダー拒否率が11月24日時点で13.68%となり前年同週のほぼ2倍、昨年12月の繁忙期ピークも上回ったと報じた。",
-      "区分別ではリーファーが22.74%と最も逼迫し、スポット運賃は1マイル3.61ドルでバンの契約運賃2.82ドルを約79セント上回っている。",
-      "鉄道側ではインターモーダルの積載コンテナ数が前年同週比約9%増と5年来の高水準にあり、トラック契約運賃を約29.6%下回るインターモーダル運賃の価格差（前年のほぼ2倍）がモーダルシフトを促している。"
-    ],
-    "collected_at": "2026-11-29T06:25:59-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "France awards night-train locomotive lease and opts to rebuild Corail coaches",
-    "title_ja": "仏政府、夜行列車向けに機関車27両をリース調達へ",
-    "source": "International Railway Journal",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaWNiZ2lSLVdjWVBKV0hkN0IwMUQ0LWNiSkdKbGlSc2RpekNLdUtVb19VTE9RU2t4SWlSRG1lRHdiRDZTcXEzSi10V0V0NTFVZU1EVzB2RThuekxEMlpYRTZlMFlDNnBBQl9zUjJvSU1oNUtuTjZnSGZMOUFncE9VMVZDVGt1UlAwbE5wb205cF9YUDBjLUc1eWNXTGYyajNjSmtxdmdaTlN4NzNlRm9JUXF3?oc=5",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "フランス政府は夜行列車の車両更新策として、新造機関車27両をリースで調達し、客車は新造せず SNCF 保有の Corail 客車約180両を改修する方針を決めた。",
-      "2025年2月に開始された約11億ユーロ規模の入札では、民間が車両を発注・保有して国にリースする枠組みが想定されていた。",
-      "新造客車のリース案が見送られたため、欧州の機関車リース市場には新規需要が生じる一方、夜行用客車の更新は旧型車の改修にとどまる見通し。"
-    ],
-    "collected_at": "2026-11-29T13:22:09-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Georgia Ports Authority Backs Union Pacific-Norfolk Southern Merger, Joining More Than 2,000 Supporters",
-    "title_ja": "Georgia Ports Authority、UP-NS統合計画を支持",
-    "source": "Business Wire",
-    "url": "https://www.businesswire.com/news/home/20261124334659/en/Georgia-Ports-Authority-Backs-Union-Pacific-Norfolk-Southern-Merger-Joining-More-Than-2000-Supporters",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "Georgia Ports Authorityは11月24日、Union PacificとNorfolk Southernの統合計画を支持する立場を表明した。",
-      "同港湾局のPresident兼CEOであるKevin Price氏は、内陸市場への競争力ある鉄道サービスが同港のゲートウェイ戦略の前提だと述べている。",
-      "両社の発表では支持表明は2,000件を超えたとされ、STBへの意見提出期限（11月18日）を過ぎた後も荷主・港湾・州当局による賛否の表明が続いている。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Ares Core Infrastructure Fund, Form 8-K — Amendment to ACI Portfolio Aggregator Credit Agreement",
-    "title_ja": "Ares Core Infrastructure Fund、借入枠を3.5億ドルに拡大",
-    "source": "SEC EDGAR (Ares Core Infrastructure Fund)",
-    "url": "https://www.sec.gov/Archives/edgar/data/2031750/000203175026000083/aci-20261118.htm",
-    "published_at": "2026-11-24",
-    "summary_ja": [
-      "Ares Core Infrastructure Fundは、ACI Portfolio Aggregator Credit Agreementの総コミットメント額を2億ドルから3億5,000万ドルへ引き上げる修正契約を締結した。",
-      "満期は2027年4月14日から2028年11月18日へ延長され、借入人による追加延長オプションも付与された。",
-      "信用状枠は総コミットメントの10%、未使用コミットメント手数料は年1.00%または0.50%で据え置かれ、インフラ実物資産の取得余力が広がる。"
-    ],
-    "collected_at": "2026-12-01T06:25:33-08:00"
   }
 ]
