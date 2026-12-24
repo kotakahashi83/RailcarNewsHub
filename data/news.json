@@ -165,6 +165,51 @@
     "collected_at": "2026-12-24T06:14:52-08:00"
   },
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Freightos Weekly Update: LNY demand pushing ocean rates up as air moves past peak",
+    "title_ja": "Freightos、旧正月前の需要でアジア発海上運賃が上昇と報告",
+    "source": "Container News",
+    "url": "https://container-news.com/freightos-weekly-update-lny-demand-pushing-ocean-rates-up-as-air-moves-past-peak/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "Freightosの週次更新によると、2027年2月6日の旧正月を前にした出荷の前倒しでアジア発の海上コンテナ運賃が上昇した。",
+      "アジア発米西岸は前週比3%高の1FEU当たり6,811ドル、米東岸も3%高の8,616ドル、アジア発北欧州は1%高の4,497ドル、同地中海は4%高の7,311ドルとなった。",
+      "公表された通商法301条報告を受けた2月の関税引き上げを見越した駆け込みも指摘され、旧正月期間にかけて極東の港湾混雑が悪化する可能性があるとしている。"
+    ],
+    "collected_at": "2026-12-24T13:19:20-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Hutchison Ports Yantian pushes past 17m TEU in record year",
+    "title_ja": "塩田港、2026年の取扱量が1,700万TEU超で過去最高",
+    "source": "WorldCargo News",
+    "url": "https://www.worldcargonews.com/news/2026/12/hutchison-ports-yantian-pushes-past-17m-teu-in-record-year/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "Hutchison Port Holdings Trustが運営する塩田港（Hutchison Ports Yantian）は、2026年のコンテナ取扱量が1,700万TEUを超えたと発表した。",
+      "単一のコンテナターミナルでこの水準に達したのは深圳で初めてとしている。",
+      "塩田港は華南発の北米・欧州向け輸出の主要積出港であり、取扱量の記録更新はアジア発の荷動きの強さを裏付ける。"
+    ],
+    "collected_at": "2026-12-24T13:19:20-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Australian Retirement Trust and Morrison establish A$5bn renewables platform",
+    "title_ja": "豪ARTとMorrison、50億豪ドル規模の再エネ基盤を設立",
+    "source": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/australian-retirement-trust-and-morrison-establish-a5bn-renewables-platform/",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "豪年金基金Australian Retirement Trust（ART）と運用会社Morrisonが、50億豪ドル規模の再生可能エネルギー基盤を共同で立ち上げると報じられた。",
+      "MorrisonのChrysalis RenewablesとASX上場のAGL Energyも同基盤に出資するとされる。",
+      "ARTは3,700億豪ドル超を運用する豪州最大級の年金基金で、機関投資家によるインフラ実物資産への大型配分が続いていることを示す。"
+    ],
+    "collected_at": "2026-12-24T13:19:20-08:00"
+  },
+  {
     "category": "railcar_leasing",
     "kind": "regulatory",
     "title": "Removing the Freight Car Wheel Discoloration Defect and the Accompanying “H” Stencil Requirement",
@@ -283,6 +328,36 @@
       "Tatravagonkaは2026年に同工場の閉鎖と約300人規模の人員削減を表明しており、新所有者は従来製品の生産再開ではなくKončarの製造能力拡大とHŽPPの車両整備拠点として活用する考えと伝えられている。"
     ],
     "collected_at": "2026-12-23T06:16:52-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "FRA finalizes crew rule targeting Mexico border rail delays, cargo theft",
+    "title_ja": "FRA、米墨国境から10マイル以内での乗務員交代を認める最終規則",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "FRAは、メキシコ側鉄道の乗務員が国境から鉄道距離10マイル以内にある米国側ヤードまで列車を直行させ、そこで乗務員交代を行うことを認める最終規則をまとめた。",
+      "規則は12月21日に官報掲載用として提出され、翌22日に公示、発効は公示から60日後の2027年2月22日となる。",
+      "国境手前での滞留と遅延を減らし、停車中の貨物盗難リスクを下げる狙いで、対象ヤードは最南端の入口が国境から10マイル以内にあることが条件となる。"
+    ],
+    "collected_at": "2026-12-24T13:19:20-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "LPs sticking with infra debt despite tighter spreads",
+    "title_ja": "スプレッド縮小でもLPはインフラ債務投資を継続",
+    "source": "Infrastructure Investor",
+    "url": "https://www.infrastructureinvestor.com/pei-group-data-lps-sticking-with-infra-debt-despite-tighter-spreads/",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "PEI Groupのデータとして、インフラ債務（インフラデット）のスプレッドが過去5年平均と同水準かそれを下回る水準まで縮小していると報じられた。",
+      "それでも大型ファンドの募集が相次いでおり、LP（機関投資家）のプライベートクレジット内でのインフラ債務への関心は続いているとされる。",
+      "インフラ債務は鉄道や輸送インフラを含む実物資産の資金調達に用いられる領域で、利回り低下局面でも資金流入が続くかが焦点となる。"
+    ],
+    "collected_at": "2026-12-24T13:19:20-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -1048,6 +1123,21 @@
       "コミット先には航空機・鉄道・海運を対象とする輸送特化ファンドが含まれ、実際の資金拠出は2027年に本格化する見通しとされる。"
     ],
     "collected_at": "2026-12-21T06:17:20-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "ENSCO Leading FRA’s RCL Operator Safety Study",
+    "title_ja": "ENSCO、FRA委託で遠隔操作機関車の安全性調査を主導",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/regulatory/ensco-leading-fras-rcl-operator-safety-study/",
+    "published_at": "2026-12-17",
+    "summary_ja": [
+      "ENSCOは12月17日、FRAの委託で遠隔操作機関車（RCL）が操作員の安全に与える影響を評価する調査を主導すると明らかにした。",
+      "現在は試験シナリオを策定中で、実地試験は2027年春から夏にかけてコロラド州プエブロのTransportation Technology Centerで実施し、結果は2027年中の公表を見込む。",
+      "南フロリダ大学の研究者と共同で操作員の作業負荷と状況認識を計測し、FRAによるRCL運用指針の策定に役立てるとしている。"
+    ],
+    "collected_at": "2026-12-24T13:19:20-08:00"
   },
   {
     "category": "container_leasing",
