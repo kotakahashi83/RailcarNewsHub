@@ -1,5 +1,20 @@
 [
   {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "Hazardous Materials: Harmonization With International Standards",
+    "title_ja": "PHMSA、危険物規則を国際基準に整合させる最終規則",
+    "source": "Federal Register (PHMSA)",
+    "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+    "published_at": "2026-12-28",
+    "summary_ja": [
+      "PHMSAが米国の危険物規則（HMR）を最新の国際基準に合わせるための最終規則を公表した。",
+      "改定対象は正式品名・危険等級・容器等級・特別規定・包装許容・航空輸送の数量制限・船舶積付要件に及ぶ。",
+      "最終規則により不要になるとして、国際基準に関する執行方針通知（Notice of Enforcement Policy）は撤回される。"
+    ],
+    "collected_at": "2026-12-25T06:17:15-08:00"
+  },
+  {
     "category": "eu_railcar_leasing",
     "kind": "news",
     "title": "Siemens Mobility and ELL sign framework deal for 60 dual-mode locomotives",
@@ -58,6 +73,36 @@
       "ホルムズ海峡危機後に船社は強い価格支配力を示したが、船腹が増えても北米航路のスペース逼迫が続くなど、市況軟化局面での各社の対応差が鮮明になったとされる。"
     ],
     "collected_at": "2026-12-24T06:14:52-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Port Houston posts record November container volumes",
+    "title_ja": "Port Houston、11月のコンテナ取扱が過去最高を更新",
+    "source": "Container News",
+    "url": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "Port Houstonの公共ターミナルで11月のコンテナ取扱量が13%増の379,407TEUとなり、11月として過去最高を記録した。",
+      "実入りの輸入・輸出もそれぞれ11月の最高記録を更新し、11月の鉄鋼取扱トン数は前年の2倍超に拡大した。",
+      "ヒューストン水路の外航貨物トン数は10月までの年初来で15%増と原油・石油製品輸出が牽引し、米国の水運輸出トン数の約5分の1を占める。"
+    ],
+    "collected_at": "2026-12-25T06:17:15-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+    "title_ja": "Ares、XPLR Infrastructureの公開ユニットを約10億ドルで取得へ",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "Ares Managementのインフラ株式ファンドが、XPLR Infrastructureの公開ユニットを現金で取得することで合意したと報じられた。",
+      "取得規模は約10億ドルで、対価は1ユニットあたり11.00ドルの現金とされる。",
+      "XPLRは再生可能エネルギー中心のインフラ事業体で、実物資産運用会社による上場インフラの非公開化の動きが続いていることを示す。"
+    ],
+    "collected_at": "2026-12-25T06:17:15-08:00"
   },
   {
     "category": "rail_industry",
@@ -4618,215 +4663,5 @@
       "追加コストは当初米国の輸入者が負担するとみられ、発動前の前倒し輸送が再開すればスポット運賃と機材需要を一時的に押し上げる可能性がある。"
     ],
     "collected_at": "2026-12-01T06:25:33-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "S&P upgrades CPKC to A- on diversified growth, Mexico-US corridor",
-    "title_ja": "S&P、CPKCの格付けをA-に引き上げ",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/sp-upgrades-cpkc-to-a-on-diversified-growth-mexico-us-corridor",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "S&Pグローバル・レーティングが Canadian Pacific Kansas City の長期発行体格付けを BBB+ から A- に引き上げ、無担保債務の格付けも同様に格上げした。",
-      "見通しは「安定的」で、2025年12月に BBB+ の見通しを「ポジティブ」へ変更した流れを受けた措置。",
-      "2022年以降のプロフォーマ輸送量・収益・調整後EBITDAが他の北米Class Iを上回って伸びた点と、カナダ・米国・メキシコを単一路線で結ぶ唯一の路線網が評価された。"
-    ],
-    "collected_at": "2026-11-25T13:21:54-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Automaker groups join those opposing UP-NS merger",
-    "title_ja": "自動車業界2団体、UP-NS合併にSTBで反対表明",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/regulatory/automaker-groups-join-those-opposing-up-ns-merger/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "自動車メーカーを代表する Automotive Logistics Executive Committee と Alliance for Automotive Innovation が STB に共同意見書を提出し、UP-NS 合併に反対した。",
-      "ゲートウェイでの競争低下により、鉄道側の価格支配力の強化・機材不足・輸送障害にさらされると主張し、承認時の緩和条件は「選択肢が限られる」として提案しなかった。",
-      "General Motors は別途の意見書で賛否を明示せず、同様の懸念を挙げつつ申請者が主張する便益とリスクを厳しく比較評価するよう STB に求めた。"
-    ],
-    "collected_at": "2026-11-25T13:21:54-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Sea-Intelligence: NAEC Volumes Flat; West Coast Gains Share",
-    "title_ja": "北米輸入コンテナ、26年Q3は2.4%増で西岸に集中",
-    "source": "Container News",
-    "url": "https://container-news.com/sea-intelligence-naec-volumes-flat-west-coast-gains-share/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "北米主要港の実入り輸入は2026年第3四半期に前年同期比2.4%増の745万TEUとなった。",
-      "パシフィック・サウスウェストが5.1%増の321万TEUで全体を牽引し、Long Beach が10.5%増、Los Angeles が2.5%増の一方 Oakland は7.2%減。",
-      "パシフィック・ノースウェストは0.3%減で、Vancouver の9.0%増が NWSA（8.6%減）と Prince Rupert（18.4%減）の落ち込みをほぼ相殺し、湾岸は4.8%増、大西洋北東部は0.4%減の159万TEU。"
-    ],
-    "collected_at": "2026-11-25T13:21:54-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Cargo owners will foot the bill for IMO net-zero framework, warns FMC chair",
-    "title_ja": "FMC委員長、IMO脱炭素枠組みの費用は荷主転嫁と警告",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/cargo-owners-will-foot-the-bill-for-imo-net-zero-framework-warns-fmc-chair/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "米連邦海事委員会（FMC）の Laura Di Bella 委員長が、IMO ネットゼロ枠組みの現行案では海運の脱炭素コストが最終的に荷主へ転嫁されるとの見方を示した。",
-      "枠組みの想定コストは500億〜2,600億ドルとされ、同委員長はそのうち「非常に大きな割合」が荷主負担になると述べた。",
-      "競争的な海運市場の構造上コンプライアンス費用は転嫁されるとし、規制の不確実性自体が既にコストを押し上げていると指摘した。"
-    ],
-    "collected_at": "2026-11-25T13:21:54-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "APM Terminals plans 1.4m teu expansion at Rotterdam's Maasvlakte II",
-    "title_ja": "APM Terminals、Rotterdam港を140万TEU拡張へ",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/apm-terminals-plans-1-4m-teu-expansion-at-rotterdams-maasvlakte-ii/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "APM Terminals と Rotterdam 港湾局が、主力の Maasvlakte II ターミナルに140万TEUの取扱能力を追加する計画を公表した。",
-      "第1期拡張の完了を受けた第2期では、岸壁711メートルとヤード25ヘクタールを新設する。",
-      "Gemini の2ハブ戦略を支える長期的な成長余地の確保と位置づけられるが、ターミナルの正式承認と港湾側の投資決定は未了。"
-    ],
-    "collected_at": "2026-11-25T13:21:54-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Weekly U.S. rail traffic remains ahead of 2025 levels",
-    "title_ja": "米週間鉄道輸送量、インターモーダル8.3%増で前年超え",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/weekly-u-s-rail-traffic-remains-ahead-of-2025-levels-2/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "AARによると11月21日までの週の米国鉄道輸送量は54万111台（カーロード＋インターモーダル）で、前年同週比4.7%増となった。",
-      "内訳はカーロードが23万5148台で0.5%増、コンテナ・トレーラーが30万4963台で8.3%増。年初来累計は2371万1577台で4%増。",
-      "北米9社ベースの輸送量は73万7413台で4.2%増と、カーロードが横ばい圏にとどまる一方でインターモーダル主導の伸びが続いている。"
-    ],
-    "collected_at": "2026-11-26T06:22:07-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Return of container shipping to Suez Canal is causing European port congestion and impacting Asia-UK shipments, says Davies Turner",
-    "title_ja": "スエズ回帰で欧州港湾混雑、英国向けコンテナに遅延",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/return-of-container-shipping-to-suez-canal-is-causing-european-port-congestion-and-impacting-asia-uk-shipments-says-davies-turner/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "英大手フォワーダーのDavies Turnerは、コンテナ船のスエズ運河ルート回帰に伴いアジア発英国向け輸送に混乱が生じていると指摘した。",
-      "同社オーシャン部門ディレクターのTony Cole氏によれば、喜望峰経由だった船が短縮ルートの船に追いつき、主要欧州港に本船到着が集中して混雑を招いている。",
-      "一部船社は英国向けコンテナを本来の揚げ地ではなく欧州ハブ港で陸揚げしており（後続輸送の回復計画は表明済み）、機材の滞留と回送負担が増すおそれがある。"
-    ],
-    "collected_at": "2026-11-26T06:22:07-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Maersk warns of UK logistics bottlenecks as port congestion persists globally",
-    "title_ja": "Maersk、港湾混雑の継続で英国物流の目詰まりを警告",
-    "source": "The Loadstar",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOekN3SlB5NFJ0Y0xkZmJwTW5CUWJDbUdOTXBJZGJnWmdqRDBONlhVRFJpSjZnUVFYZkxTVW9UNHZPMlZBMmZ3NkpyQ0ZtTFVoU3FnYkdOTEpjZGJqcXBMTUJBTGJvN0hQWmdmWkd1ZmlQb1hCQ0RTSTZOREJJd3VnRXlfWmJxYjJfWEFLZ0xBSFhLNHhLSG5TcXFrZmlsc1FnUEZ0WE1XYVhJVTZtS2FJ?oc=5",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "Maerskは、世界各地で港湾混雑が続くなかで英国の物流にボトルネックが生じていると警告したと報じられた。",
-      "同社は北欧州の港湾についても混雑水準がさらに高まる見通しを示しているとされる。",
-      "混雑の長期化はコンテナの港頭滞留を延ばすため、機材の回転率低下を通じてコンテナ需給と調達コストを締め付ける要因となる。"
-    ],
-    "collected_at": "2026-11-26T06:22:07-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "NS launches second-hand train sales portal as EU closes competition inquiry",
-    "title_ja": "欧州委、NSの中古車両調査を終了、販売ポータル開設で決着",
-    "source": "Railway Gazette",
-    "url": "https://www.railwaygazette.com/netherlands/2026/11/25/ns-launches-second-hand-train-sales-portal-as-eu-closes-competition-inquiry/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "欧州委員会は、オランダ国鉄 NS の中古車両の扱いに関する予備的な独占禁止調査を11月12日に終了した。",
-      "調査では、耐用末期の車両を予備として保有するか売却・解体するかというNSの判断が、競合他社の中古車両取得を妨げていないかが問われた。",
-      "委員会は販売手続きの透明性向上を勧告し、NS は同日に中古車両の販売プラットフォームを開設した。"
-    ],
-    "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "GATX Corporation to Present at 2026 Goldman Sachs Industrials & Materials Conference",
-    "title_ja": "GATX、CFOが12月2日のGoldman Sachs産業会議で講演",
-    "source": "Business Wire",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWW8yNDVpQjljd2g5bGt3N1E5MU4zMDhuSW1lV3hCbkFqdm14TkJtTUdROHkwWEJ6SVVhOXJrN1drRzRDYjQ0eHlyU3JPWlhUQUFrN01HRTlONlFyVzVacmxKWlZEMEIzODYwNDRfYkRZUm5aVGNJYlg2NDhQc0RnNzkxSDVQeXIzSzBhLWN4R0NJRS12VmgxS0VJMTcySlViN3RnT2VVQ1BzdW5RSFRxWkNrMTlTQ2s2c2MySDBENXhBcXRtUmdENlBVZ2ltSHEtYUVDY1NR?oc=5",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "GATXは、CFO（執行副社長兼最高財務責任者）のThomas A. Ellman氏が2026年12月2日のGoldman Sachs Industrials & Materials Conferenceで講演すると発表した。",
-      "講演は米国東部時間の午後2時10分開始で、投資家は開始15分前までにGATXのサイト上のリンクから音声中継に接続できる。",
-      "中継の録音は90日間アーカイブされる予定で、2026年1月に完了したWells Fargoの鉄道オペレーティングリース事業（約10万両）取得後の北米フリート運営方針を確認する機会となる。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Innofreight tests broad-gauge Smart GigaWood timber wagons in Finland",
-    "title_ja": "Innofreight、フィンランド広軌で木材貨車Smart GigaWoodを試験",
-    "source": "RAILMARKET.com",
-    "url": "https://en.railmarket.com/news/technology-innovation/66842-innofreight-tests-broad-gauge-smart-gigawood-timber-wagons-in-finland",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "Innofreightは、フィンランドの1,524ミリ軌間で木材輸送システムSmart GigaWoodの初期運用試験を実施し、広軌仕様のInnoBogieを初めて採用した。",
-      "構成は可動式スタンションを備えた45フィートのInnoWaggon 2両で、丸太の積載量は2両1組で最大138立方メートル、20両編成で2,760立方メートル、従来の木材貨車比で最大30%の積載増を見込む。",
-      "同社はフィンランドの顧客にリースと販売の双方で提供する方針を示しており、商業展開は2027年を想定している。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Blackstone Infrastructure Strategies reports $405 million in unregistered unit sales",
-    "title_ja": "Blackstoneのインフラ戦略2ファンド、4億500万ドルを私募調達",
-    "source": "Investing.com",
-    "url": "https://www.investing.com/news/sec-filings/blackstone-infrastructure-strategies-reports-405-million-in-unregistered-unit-sales-93CH-5051715",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "Blackstone Infrastructure Strategies L.P.と同（TE）L.P.が、合計約4億500万ドルに相当する未登録のリミテッド・パートナーシップ持分売却をSEC届出で開示した。",
-      "内訳は前者が約2億9,540万ドル、後者が約1億960万ドルで、いずれも11月1日付の売却とされ、価格は10月31日の取引基準NAVに連動すると報じられている。",
-      "販売先は1933年証券法レギュレーションDの適格投資家かつ1940年投資会社法の適格購入者に限られ、Section 4(a)(2)等により登録が免除されている。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Brookfield Infrastructure Income Fund Launches Tender Offer for Up to 5% of Net Asset Value",
-    "title_ja": "Brookfieldのインフラ収益ファンド、NAVの最大5%を買戻し",
-    "source": "TradingView",
-    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4761DP:0-brookfield-infrastructure-income-fund-launches-tender-offer-for-up-to-5-of-net-asset-value/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "Brookfield Infrastructure Income Fundは11月25日、純資産価値（NAV）の最大5%に相当する持分を対象とする公開買付け（テンダーオファー）を開始した。",
-      "買付期間は2026年12月24日午後5時（米国東部時間）までで、買付価格は評価日時点のNAVに基づき、期間延長時は次回算定のNAVが適用される。",
-      "直前のNAV算定日は10月31日で、同日のクラス別NAVは1口11.53ドル・11.50ドル・11.40ドルとされ、インフラ実物資産ファンドが四半期ごとに流動性を提供する枠組みの一環となる。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "LASERS commits $100m to Bernhard Capital Partners IV",
-    "title_ja": "ルイジアナ州職員年金、インフラファンドに1億ドルを出資",
-    "source": "Institutional Real Estate, Inc.",
-    "url": "https://irei.com/news/lasers-commits-100m-to-bernhard-capital-partners-iv/",
-    "published_at": "2026-11-25",
-    "summary_ja": [
-      "Louisiana State Employees Retirement System（LASERS）が、バリューアド型インフラファンド Bernhard Capital Partners IV に1億ドルを出資した。",
-      "同ファンドは15億ドルの調達を目標に、米国の電力・送配電網の拡張や水・下水インフラのサービス会社に投資する。",
-      "LASERS の運用資産は3月末時点で約187億ドルで、2022年にも同運用会社の3号ファンドに1億ドルを出資しており、プライベート市場の実際の配分比率は9月末時点で21.9%（目標25%）にとどまる。"
-    ],
-    "collected_at": "2026-12-04T13:20:49-08:00"
   }
 ]
