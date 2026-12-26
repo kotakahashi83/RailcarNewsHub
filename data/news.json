@@ -120,6 +120,21 @@
     "collected_at": "2026-12-25T06:17:15-08:00"
   },
   {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+    "title_ja": "アジア発米西岸のコンテナ運賃、3%上昇し6,811ドル",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+    "published_at": "2026-12-24",
+    "summary_ja": [
+      "Freightosの指数で、アジア発米国西岸のコンテナスポット運賃は前週比3%高の40フィートあたり6,811ドル、東岸は同3%高の8,616ドルとなった。",
+      "アジア発北欧州は1%高の4,497ドル、地中海向けは4%高の7,311ドルで、ピークシーズン後の3週連続下落から反転した。",
+      "上昇要因は旧正月前の前倒し出荷、2月の関税引き上げ観測、港湾混雑と欠便とされ、機材の回転悪化による需給逼迫が意識される。"
+    ],
+    "collected_at": "2026-12-26T06:17:24-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "2026 in review: Orders for new locomotives increase",
@@ -268,6 +283,21 @@
       "ARTは3,700億豪ドル超を運用する豪州最大級の年金基金で、機関投資家によるインフラ実物資産への大型配分が続いていることを示す。"
     ],
     "collected_at": "2026-12-24T13:19:20-08:00"
+  },
+  {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "Brookfield Agrees to Sell Arc Infrastructure to the State of Western Australia",
+    "title_ja": "Brookfield、豪貨物鉄道Arcを31億豪ドルで売却",
+    "source": "Brookfield Infrastructure (GlobeNewswire)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3426552/0/en/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia.html",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "Brookfield Infrastructureは12月23日、豪州の貨物鉄道事業Arc Infrastructureを西オーストラリア州政府に企業価値31億豪ドル（負債含む）で売却することで合意したと発表した。",
+      "BIPが受け取る持分売却代金は約9億5,000万ドルとされ、取引は規制当局の承認を条件に2027年第1四半期の完了を見込む。",
+      "Arcは鉱山・穀物・産業向け貨物を港湾や東部州と結ぶ約5,500kmの鉄道網を運営しており、州は2000年に5億8,500万豪ドルで民営化した資産を買い戻す形となる。"
+    ],
+    "collected_at": "2026-12-26T06:17:24-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -433,6 +463,21 @@
       "既存メンバーにはColorado State University Pueblo、Michigan State University、University of Nebraska–Lincoln、Oregon State University、San José州立大学のMineta Transportation Instituteなどが名を連ねる。"
     ],
     "collected_at": "2026-12-25T13:18:16-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "regulatory",
+    "title": "Rail Seat Deterioration Inspection Requirements",
+    "title_ja": "FRA、コンクリート枕木の検査に徒歩目視を容認する規則案",
+    "source": "Federal Register (FRA)",
+    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26021/rail-seat-deterioration-inspection-requirements",
+    "published_at": "2026-12-22",
+    "summary_ja": [
+      "FRAは12月22日、軌道安全基準213.234条を改正し、コンクリート枕木のレールシート劣化（RSD）検査を徒歩目視検査でも満たせるとする規則案を公告した。",
+      "現行規則はコンクリート枕木を用いるクラス4・5本線と旅客列車が走るクラス3本線に自動検査装置の使用を義務付けており、改正案は(b)(4)項末尾の一文を削除する。",
+      "自動検査で検出した逸脱は48時間以内の現地確認が必要な一方、徒歩目視で検出した逸脱には追加確認を求めない点が実務上の差となる。"
+    ],
+    "collected_at": "2026-12-26T06:17:24-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -613,6 +658,21 @@
       "交渉は4月に始まり10月に基本合意に達していたもので、Alstom は生産能力の集約と鉄道製品の供給体制強化を理由に挙げている。"
     ],
     "collected_at": "2026-12-22T13:26:06-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
+    "title_ja": "UP・NS、合併審査の支持表明を一部撤回",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review",
+    "published_at": "2026-12-21",
+    "summary_ja": [
+      "Union PacificとNorfolk Southernは、STBが12月8日に命じた2,000通超の支持書簡の本人承認確認を受け、一部の支持表明を撤回し該当部分を除いた修正版を再提出した。",
+      "撤回数は媒体により差があり、FreightWavesは下請業者経由で集められた3通、Railway Ageは12月18日付で12通（うち3通は無承認または確認不能）と伝えている。",
+      "STBは別途「決定55」でUPに先行命令で求めた資料提出の完了を指示しており、850億ドル規模の合併審査は手続きの信頼性が争点となっている。"
+    ],
+    "collected_at": "2026-12-26T06:17:24-08:00"
   },
   {
     "category": "rail_industry",
@@ -4528,200 +4588,5 @@
       "Equity VII は目標額15億ユーロでイタリア向けと欧州向けの2セグメント構成とされ、最終クローズに向けて積み増しの余地が残る。"
     ],
     "collected_at": "2026-11-28T06:23:13-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Washington opens fresh tariff front across 14 economies",
-    "title_ja": "USTR、14の国・地域に最大35%の新関税を提案",
-    "source": "Splash247",
-    "url": "https://splash247.com/washington-opens-fresh-tariff-front-across-14-economies/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "USTRが産業過剰能力に関する調査結果を公表し、14の国・地域からの輸入に最大35%の関税を課す案を示した。",
-      "提案税率はベトナムが最も高く、インドは最大25%、中国とシンガポールは最大20%、EUは15%で日本・韓国・台湾も同程度の上限とされた。",
-      "中国とベトナムの造船業が政策支援で競争を歪めていると名指しされており、措置は未実施だがコンテナ輸送に新たな貿易の不確実性をもたらす。"
-    ],
-    "collected_at": "2026-11-26T13:25:19-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "earnings",
-    "title": "PKP Cargo back in the red, still losing money on its operations",
-    "title_ja": "PKP Cargo、2億6,300万ズロチの評価損で再び赤字転落",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/26/pkp-cargo-back-in-the-red-still-losing-money-on-its-operations/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "PKP Cargoは2億6,300万ズロチの資産評価損を計上し、第3四半期は再び損失に転落した。",
-      "評価損を除いても営業段階の赤字が続いており、上半期に約2,700万ユーロの純利益を確保した流れが反転した。",
-      "石炭調達を巡る調査では管財人が不服を申し立てており、同社は11月に貨車2,929両の追加売却を打ち出すなど資産整理を続けている。"
-    ],
-    "collected_at": "2026-11-26T13:25:19-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Regulators cut red tape on securitisation in boost for alts lenders",
-    "title_ja": "英PRAとFCA、証券化規制を緩和し10年で1.68億ポンド節減",
-    "source": "Alternative Credit Investor",
-    "url": "https://alternativecreditinvestor.com/2026/11/26/regulators-cut-red-tape-on-securitisation-in-boost-for-alts-lenders/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "英国のPRAとFCAが証券化規制を見直し、証券化債務の発行コスト低減と投資家による取得の容易化を図る。",
-      "当局は10年間で約1億6,800万ポンドのコスト削減を見込み、デューデリジェンスと情報開示の簡素化、リスク保有要件の柔軟化、単純な再証券化の限定的容認を盛り込んだ。",
-      "オルタナ系貸し手の資金調達余地が広がる一方、恩恵を受けるには資産の質やデータ・業務基盤の強さを示す必要があるとの指摘が出ている。"
-    ],
-    "collected_at": "2026-11-26T13:25:19-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Xeneta Weekly Ocean Container Shipping Market Update: US shippers still feeling the most pain despite further rate increases expected into Europe in December",
-    "title_ja": "Xeneta、12月に地中海向けスポット運賃10〜15%の追加上昇を予想",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/xeneta-weekly-ocean-container-shipping-market-update-us-shippers-still-feeling-the-most-pain-despite-further-rate-increases-expected-into-europe-in-december/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "Xeneta は12月初めに極東発・地中海向けのスポット運賃がさらに10〜15%上昇し、北欧州向けも上向くとの見通しを示した。",
-      "地中海向け運賃は10月14日以降すでに27%上昇しており、欧州向けと米国向けで明暗が分かれている。",
-      "チーフアナリストの Peter Sand 氏は、米国向け極東発航路は欧州向けと対照的な動きで、米国の荷主が引き続き最も厳しい状況にあるとしている。"
-    ],
-    "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "ICTSI faces licence threat in Durban as DGT orders straddle carriers",
-    "title_ja": "ICTSI、ダーバン港で3カ月の改善期限、荷役機12台を発注",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/11/ictsi-faces-licence-threat-in-durban-as-dgt-orders-straddle-carriers/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "ICTSI はダーバンのターミナル運営について、荷役実績の改善を求められ3カ月の期限を課された。",
-      "運営主体の Durban Gateway Terminal（Transnet と ICTSI の合弁）は、Konecranes にハイブリッド式ストラドルキャリア12台を発注した。",
-      "同発注は2026年9月に成約し初回納入は2027年6月予定で、コンテナ4段積みに対応し、滞留が続く同港の機材能力を補う。"
-    ],
-    "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "Ukraine plans another 15% rail freight tariff increase from 2027",
-    "title_ja": "ウクライナ、2027年から鉄道貨物運賃を15%再引き上げへ",
-    "source": "RailFreight.com",
-    "url": "https://www.railfreight.com/railfreight/2026/11/26/ukraine-plans-another-15-rail-freight-tariff-increase-from-2027/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "ウクライナ運輸省が、2027年1月1日から国内鉄道貨物運賃の係数を15%引き上げる政令案を公表した。",
-      "国鉄 Ukrainian Railways（UZ）の通常事業収入が輸送コストを賄えていないことを、引き上げの根拠としている。",
-      "引き上げは輸送量の減少局面での措置で、2025年の貨物輸送量は1億6,130万トン、前年から1,360万トン（7.8%）減った。"
-    ],
-    "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "ABF market reaches “new equilibrium” after shocks",
-    "title_ja": "ABF市場、混乱を経て「新たな均衡」、資金供給は選別的",
-    "source": "Alternative Credit Investor",
-    "url": "https://alternativecreditinvestor.com/2026/11/26/abf-market-reaches-new-equilibrium-after-shocks/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "英コンサルの Broadstone がまとめた報告書「A New Baseline」は、アセットベースファイナンス（ABF）市場が混乱期を経て「新たな均衡」に達したとした。",
-      "貸し手・ファンダー・投資家の幹部への聞き取りに基づき、信頼感の回復、デューデリジェンスの厳格化、選別的な資金供給、自動化の両面性という4つの潮流を挙げている。",
-      "Broadstone の John Barbour 氏は、市場は痛みを伴う教訓を得たが貸し出しと資金供給の能力は失っていないと述べた。"
-    ],
-    "collected_at": "2026-11-27T06:24:29-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Wascosa supports PJM‘s Automatic Brake Test",
-    "title_ja": "Wascosa、PJMの自動ブレーキ試験の採用を支持",
-    "source": "Railvolution",
-    "url": "https://www.railvolution.net/news/wascosa-supports-pjm-s-automatic-brake-test",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "約22,000両の貨車を保有・管理するスイスのリース会社Wascosaが、PJMの自動ブレーキ試験（ABT）の採用支持を表明した。",
-      "500〜700メートル編成で30〜40分を要した出発前ブレーキ試験が、タブレット操作により数分に短縮され、係員が編成を歩く必要がなくなる。",
-      "同装置は従来のねじ式連結器でもデジタル自動連結器（DAC）でも使用でき、準備時間の短縮と運用コスト低減を支持理由に挙げている。"
-    ],
-    "collected_at": "2026-11-28T06:23:13-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Aiga Capital eyes year-end first close for $500m sophomore fund",
-    "title_ja": "Aiga Capital、2号インフラファンドで年内1stクローズを目標",
-    "source": "Infrastructure Investor",
-    "url": "https://www.infrastructureinvestor.com/aiga-capital-eyes-year-end-first-close-for-500m-sophomore-fund/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "北米のサステナブル・インフラに投資する Aiga Capital Partners が、目標規模5億ドルの2号ファンドについて年末までのファーストクローズを目指していると報じられた。",
-      "足元の案件組成パイプラインは最大4.7億ドル規模とされ、LPへのコ・インベストメント機会も用意する方針と伝えられている。",
-      "1号ファンド（Aiga Climate Fund I）は2024年9月に7社のLPから2.4億ドル超のコミットメントでクローズしており、2号は規模をほぼ倍増させる計画となる。"
-    ],
-    "collected_at": "2026-11-28T13:26:01-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Copenhagen Malmö Port begins relocation to new container terminal",
-    "title_ja": "Copenhagen Malmö Port、新コンテナターミナルへ移転開始",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/11/copenhagen-malmo-port-begins-relocation-to-new-container-terminal/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "Copenhagen Malmö Port（CMP）が、コペンハーゲンの Ydre Nordhavn に整備した新コンテナターミナルへの移転を開始し、初のコンテナトラックが構内に入ったと報じられた。",
-      "既存の Levantkaj ターミナル（約14万平方メートル）から段階的に機能を移し、新ターミナルは完成時に約16万5,000平方メートルで水深は現行より2.5メートル深く、事業費は約8億デンマーククローネとされる。",
-      "空いた Levantkaj は住宅地として再開発され、CMP の本社機能も新ターミナル隣接の Harbour House へ移る予定で、北欧のコンテナ取扱拠点が市中心部から外側へ移る動きとなる。"
-    ],
-    "collected_at": "2026-11-29T06:25:59-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Hutchison Ports marks completion of Laem Chabang Terminal D",
-    "title_ja": "Hutchison Ports、タイLaem ChabangのTerminal D完成",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/11/hutchison-ports-marks-completion-of-laem-chabang-terminal-d/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "Hutchison Ports Thailandは11月26日、タイのLaem Chabang港でTerminal Dの完成を記念する式典を開催した。",
-      "同ターミナルの年間取扱能力は350万TEUとされ、投資額は約200億バーツ、全長1,700メートルの岸壁に岸壁クレーン17基を備える。",
-      "すでにMSC、Ocean Network Express（ONE）、OOCLが運航する大型船を扱っており、タイ発着の基幹航路でのコンテナ機材の回転改善につながる可能性がある。"
-    ],
-    "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "Rail groups urge 40-tonne cap on conventional cross-border trucks in EU",
-    "title_ja": "欧州鉄道6団体、越境トラックの40トン上限維持を要求",
-    "source": "Railway Supply",
-    "url": "https://www.railway.supply/rail-groups-urge-40-tonne-cap-on-conventional-cross-border-trucks-in-eu/",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "CER・ERFA・UNIFE・UIP・UIRR・AERRLの6団体が11月26日にブリュッセルで共同声明を出し、道路単独の越境輸送では従来型トラックの重量上限を40トンに据え置くよう求めた。",
-      "2024年のd-fine調査を引用し、44トン車の越境利用が広がれば鉄道貨物の最大21%、複合輸送の16%が道路に流出しうると主張している。",
-      "複合輸送の端末輸送やゼロエミッション車への例外は容認する一方、重量・寸法指令の改正を複合輸送指令の見直しと整合させるよう要求しており、三者協議では未決着とされる。"
-    ],
-    "collected_at": "2026-11-30T13:22:36-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Tariffs return to haunt box shipping",
-    "title_ja": "米国の新たな関税措置、最短1月発動の可能性",
-    "source": "Seatrade Maritime",
-    "url": "https://www.seatrade-maritime.com/containers/tariffs-return-to-haunt-box-shipping",
-    "published_at": "2026-11-26",
-    "summary_ja": [
-      "Seatrade Maritimeは、米国の新たな輸入関税が最短で2027年1月に発動される可能性があり、コンテナ輸送を再び混乱させうると報じた。",
-      "これらの関税は米国際通商裁判所（CIT）で係争中で、先の「Liberation Day」関税と同様に違法と判断されるとの見方も紹介されている。",
-      "追加コストは当初米国の輸入者が負担するとみられ、発動前の前倒し輸送が再開すればスポット運賃と機材需要を一時的に押し上げる可能性がある。"
-    ],
-    "collected_at": "2026-12-01T06:25:33-08:00"
   }
 ]
