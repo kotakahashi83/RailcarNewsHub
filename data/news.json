@@ -31,6 +31,21 @@
   },
   {
     "category": "container_leasing",
+    "kind": "news",
+    "title": "US chem tanker freight rates to remain strong while Asia-US container rates should fall, but volatility remains",
+    "title_ja": "アジア発米国向けコンテナ運賃、2027年は軟化との見通し",
+    "source": "Hellenic Shipping News",
+    "url": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
+    "published_at": "2026-12-27",
+    "summary_ja": [
+      "2027年のアジア発米国向けコンテナ運賃は、旧正月前の短期的な上昇を挟みつつ総じて下落するとの見通しが示された。",
+      "下落後も運賃は紛争前の水準を上回って推移するとされ、一方で米国湾岸発の液体ケミカルタンカー運賃はホルムズ海峡閉鎖と船腹の構造的な逼迫から高止まりが続くとみられている。",
+      "強いエルニーニョ現象下でパナマ運河の通航状況を船社が注視しており、航路選択と荷動きの振れが続けばコンテナ機材の配置や稼働にも影響が及ぶ可能性がある。"
+    ],
+    "collected_at": "2026-12-28T06:17:55-08:00"
+  },
+  {
+    "category": "container_leasing",
     "kind": "personnel",
     "title": "Global Ship Lease announces board changes as Ian Webber retires",
     "title_ja": "Global Ship Lease、Ian Webber取締役が年末退任",
@@ -4573,35 +4588,5 @@
       "運賃はコンテナ単位で当面の間適用され、インド発の貨物は適用日をコンテナのゲートイン日で判定するため、機材の手配タイミングが荷主のコストに影響する。"
     ],
     "collected_at": "2026-11-30T06:25:39-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "House members introduce bill to ban use of remote-control locomotives outside of yards",
-    "title_ja": "米下院議員2人、ヤード外でのRCL使用禁止法案を提出",
-    "source": "Trains",
-    "url": "https://www.trains.com/pro/freight/house-members-introduce-bill-to-ban-use-of-remote-control-locomotives-outside-of-yards/",
-    "published_at": "2026-11-28",
-    "summary_ja": [
-      "ニューヨーク州選出の下院議員2人が、鉄道ヤード外での遠隔操作機関車（RCL）の使用を禁止する法案 H.R. 9409 を提出した。",
-      "違反には1日あたり100万ドル、または企業の年間収入の1%のいずれか高い方という重い罰金を課す内容。",
-      "提案者は危険物輸送時の安全確保を理由に挙げ、2024年7月にナイアガラフォールズでRCLが行き止まりを越えて脱線した事例を引用している。"
-    ],
-    "collected_at": "2026-11-28T06:23:13-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "GT Lines joins CU Lines’ China–Gulf Express as service goes weekly",
-    "title_ja": "GT Lines、CU Linesの中国〜湾岸航路に参画し週1便化",
-    "source": "Container News",
-    "url": "https://container-news.com/gt-lines-joins-cu-lines-china-gulf-express-as-service-goes-weekly/",
-    "published_at": "2026-11-28",
-    "summary_ja": [
-      "Gulftainerのコンテナ船部門GT Linesが、CU Linesの中国〜湾岸航路CGXに参画し、自社ではKCX5として販売する。",
-      "配船は23日に1便から週1便へ増便され、従来は8,600TEUと10,100TEUの2隻で運航されていた。",
-      "新ローテーションではオマーンのDuqm寄港を取りやめ、11月に報じられた同港の追加を元に戻す形となる。"
-    ],
-    "collected_at": "2026-11-28T06:23:13-08:00"
   }
 ]
