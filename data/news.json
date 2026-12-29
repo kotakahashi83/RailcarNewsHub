@@ -1,6 +1,66 @@
 [
   {
     "category": "railcar_leasing",
+    "kind": "news",
+    "title": "Trainsmission targets commercial battery deployment",
+    "title_ja": "Trainsmission、電力輸送用バッテリー貨車の商用化へ前進",
+    "source": "RailFreight.com",
+    "url": "https://www.railfreight.com/railfreight/2026/12/29/trainsmission-targets-commercial-battery-deployment/",
+    "published_at": "2026-12-29",
+    "summary_ja": [
+      "SunTrainから改称した米カリフォルニア州のTrainsmissionが、電力を鉄道で運ぶ「バッテリートレイン」で初の商用導入に近づいていると表明した。",
+      "2027年にバッテリー貨車の小規模編成を投入し、プロジェクトファイナンス確保後に長大編成へ移行する計画で、現在550万ドルの資金調達ラウンドを進めている。",
+      "基本特許の取得、製造体制の確立、規制当局と鉄道会社からの必要な承認を既に済ませており、送電網のボトルネック解消という新たな貨車需要の可能性を示す事例となる。"
+    ],
+    "collected_at": "2026-12-29T13:16:27-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "How shipping lines turned global disruption into pricing power",
+    "title_ja": "船社、2026年の地政学混乱を世界的な運賃支配力に転換",
+    "source": "The Loadstar",
+    "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/",
+    "published_at": "2026-12-29",
+    "summary_ja": [
+      "The Loadstarによる2026年コンテナ市況レビュー第2弾は、船社がホルムズ海峡をめぐる地域紛争を世界的な運賃上昇に転換した経緯を分析している。",
+      "Xenetaのデータでは8月12日時点の極東→米東岸スポット運賃が40フィート当たり10,249ドルと2月末比287%上昇、米西岸も271%高の6,965ドルに達した。",
+      "10月には米西岸が紛争前比343%高と2022年のピークまで14%に迫る水準となり、新造コンテナの調達コストや機材の再配置判断に影響しうる運賃環境が続いたとされる。"
+    ],
+    "collected_at": "2026-12-29T13:16:27-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Shandong Port Group breaks 50m TEU mark",
+    "title_ja": "山東港湾集団、年間取扱量が初の5,000万TEU突破",
+    "source": "WorldCargo News",
+    "url": "https://www.worldcargonews.com/news/2026/12/shandong-port-group-breaks-50m-teu-mark/",
+    "published_at": "2026-12-29",
+    "summary_ja": [
+      "青島を拠点とする国有港湾運営会社Shandong Port Groupが、2026年のネットワーク全体のコンテナ取扱量が5,000万TEUを超えたと明らかにした。",
+      "同社として過去最高の水準で、海上航路の拡充と内陸物流網の強化を進めた結果としている。",
+      "中国北部の輸出拠点としての集荷力を示す数字であり、アジア発の機材需要や空コンテナの配置計画に影響しうる。"
+    ],
+    "collected_at": "2026-12-29T13:16:27-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "YILPORT challenges Taranto Port Authority over concession termination proceedings",
+    "title_ja": "YILPORT、タラント港のコンセッション解除手続きに反論",
+    "source": "Container News",
+    "url": "https://container-news.com/yilport-challenges-taranto-port-authority-over-concession-termination-proceedings/",
+    "published_at": "2026-12-29",
+    "summary_ja": [
+      "イオニア海港湾システム公社が12月22日、YILPORT傘下のSan Cataldo Container Terminal（SCCT）によるタラント港のコンセッション解除手続きの開始を決定した。",
+      "公社はコンテナ取扱量と投資コミットメントの未達を理由に挙げたが、YILPORTは12月24日付の声明でこれを否定している。",
+      "同社は公社が契約第8条で2021年末までに完了するとした浚渫工事に未着手で、大型コンテナ船の寄港や積替え事業の拡大が制約されたと主張しており、地中海のトランシップ能力をめぐる争いとなっている。"
+    ],
+    "collected_at": "2026-12-29T13:16:27-08:00"
+  },
+  {
+    "category": "railcar_leasing",
     "kind": "regulatory",
     "title": "Hazardous Materials: Harmonization With International Standards",
     "title_ja": "PHMSA、危険物規則を国際基準に整合させる最終規則",
@@ -1320,6 +1380,21 @@
     "collected_at": "2026-12-28T13:18:27-08:00"
   },
   {
+    "category": "alt_investment",
+    "kind": "news",
+    "title": "ELFA: Equipment Finance Industry Confidence Dips in December",
+    "title_ja": "ELFA景況指数、12月は53.2へ低下し約1年半ぶり低水準",
+    "source": "MonitorDaily",
+    "url": "https://www.monitordaily.com/elfa-equipment-finance-industry-confidence-dips-in-december/",
+    "published_at": "2026-12-18",
+    "summary_ja": [
+      "米Equipment Leasing and Finance Association（ELFA）が12月17日に公表した月次景況指数（MCI）は53.2と、11月の60.0から低下した。",
+      "2025年5月以来の低い水準で、事業環境が横ばいで推移すると見る経営者の比率は前月の85.7%から70%へ縮小した。",
+      "資金調達環境が悪化すると見る回答が10.5%と6カ月ぶりに現れており、貨車・コンテナを含む設備リース向けファイナンスの需要減速を示唆する内容となっている。"
+    ],
+    "collected_at": "2026-12-29T13:16:27-08:00"
+  },
+  {
     "category": "rail_industry",
     "kind": "news",
     "title": "Pennsylvania DOT awards $44 million for rail infrastructure projects",
@@ -2563,6 +2638,21 @@
       "増配は8年連続で、2024年の投資家向け説明会で示した資本配分方針に沿った措置と位置づけられている。"
     ],
     "collected_at": "2026-12-21T13:16:08-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Class I outlook: Volume growth has been strong this year, and Class I leaders believe demand will remain robust in 2027",
+    "title_ja": "Class I各社首脳、2027年も貨物需要は堅調との見方",
+    "source": "Progressive Railroading",
+    "url": "https://www.progressiverailroading.com/rail_industry_trends/article/Class-I-outlook-Volume-growth-has-been-strong-this-year-and-Class-I-leaders-believe-demand-will-remain-robust-in-2027--78226",
+    "published_at": "2026-12-10",
+    "summary_ja": [
+      "Progressive Railroadingの年次アウトルックで、Class I各社の首脳が2026年の輸送量の好調は2027年も続くとの見方を示した。",
+      "BNSFのKatie Farmer社長兼CEOは過去5年で経験のない水準の輸送量を扱っているとし、データセンター関連需要と国内インターモーダルを牽引役に挙げ、第4四半期は2026年で最も強い四半期になる見通しとした。",
+      "一方Norfolk Southernは燃料高とトラック供給逼迫によるモーダルシフトの追い風が一時的な可能性を指摘しており、CPKCは石炭の新規契約やインターモーダル・穀物の増加で成長継続を見込むなど、貨車需要の前提となる荷動き観は総じて強気とされる。"
+    ],
+    "collected_at": "2026-12-29T13:16:27-08:00"
   },
   {
     "category": "rail_industry",
