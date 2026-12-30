@@ -1,5 +1,65 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "AAR: North American Rail Volume Up Through Week 51",
+    "title_ja": "AAR週次輸送量、12月26日週は6.1%増",
+    "source": "Railway Age",
+    "url": "https://www.railwayage.com/freight/class-i/aar-north-american-rail-volume-up-through-week-51-2/",
+    "published_at": "2026-12-30",
+    "summary_ja": [
+      "AAR によると、12月26日までの週の米 Class I 輸送量は貨車とインターモーダルの合計で41万6,075件、前年同週比6.1%増となり、15週連続の増加となった。",
+      "内訳は在来貨車が18万8,465件でほぼ横ばい、コンテナ・トレーラーが22万7,610件で11.8%増。品目別では金属鉱石・金属が17.6%増と最大の伸びを示した一方、石炭は9.1%減、穀物は9.0%減だった。",
+      "北米全体では57万2,301件で6.6%増、第51週までの累計でも北米3.9%増・米国4.3%増と、年末にかけて貨車需要の底堅さが続いている。"
+    ],
+    "collected_at": "2026-12-30T13:16:55-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Container freight rates rise ahead of year-end",
+    "title_ja": "コンテナ運賃、年末にかけて主要指標が上昇",
+    "source": "Container News",
+    "url": "https://container-news.com/container-freight-rates-rise-ahead-of-year-end/",
+    "published_at": "2026-12-30",
+    "summary_ja": [
+      "中国系の3指数と Freightos Baltic Index（FBX）がそろって上昇し、2026年末にかけてコンテナ運賃の強含みが続いた。",
+      "SCFI は12月25日時点で3,881.20ポイントと前週比1.79%上昇して5週連続の上昇、NCFI は0.73%高の2,630.45、CCFI は3.80%高の1,960.81と前回の下落から反転した。",
+      "NYSHEX 運賃指数（NYFI）はアジア〜北欧州で上昇が加速しアジア〜米西岸も回復した一方、アジア〜米東岸は軟調が続いており、航路間で機材需給の方向感が分かれている。"
+    ],
+    "collected_at": "2026-12-30T13:16:55-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Schedule reliability edges up in November",
+    "title_ja": "11月の定時運航率、小幅な改善にとどまる",
+    "source": "WorldCargo News",
+    "url": "https://www.worldcargonews.com/news/2026/12/schedule-reliability-edges-up-in-november/",
+    "published_at": "2026-12-30",
+    "summary_ja": [
+      "Sea-Intelligence の最新データとして、11月のコンテナ船の定時運航率はごくわずかな改善にとどまったと報じられた。",
+      "船舶の遅延には一部改善がみられたものの、港湾混雑とネットワークの混乱、複雑化する地政学要因が重なり、定時入港の達成は引き続き困難な状況が続いている。",
+      "10月の定時運航率は前月比3.7ポイント低下の46.6%と低水準だったため、今回の改善は低い水準からの小幅な戻りにすぎず、コンテナ機材の回転悪化が長引く可能性がある。"
+    ],
+    "collected_at": "2026-12-30T13:16:55-08:00"
+  },
+  {
+    "category": "eu_railcar_leasing",
+    "kind": "news",
+    "title": "GATX signs wagon sale-and-leaseback deal with F. Leitner Mineralöle",
+    "title_ja": "GATX、F. Leitnerと貨車のセール&リースバック契約",
+    "source": "RAILMARKET.com",
+    "url": "https://railmarket.com/news/business/68609-gatx-signs-wagon-sale-and-leaseback-deal-with-f-leitner-mineraloele",
+    "published_at": "2026-12-30",
+    "summary_ja": [
+      "GATX Rail Europe が、オーストリアの石油製品流通会社 F. Leitner Mineralöle と貨車のセール&リースバック契約を締結したと報じられた（両数・金額は非開示）。",
+      "対象は石油製品輸送用のタンク貨車で、オーストリア・スロベニア・ハンガリーでの輸送に用いられているとされる。",
+      "両社は中欧の鉄道貨物物流で既に協業関係にあり、今回の取引はその関係を延長・拡大するものと位置づけられている。"
+    ],
+    "collected_at": "2026-12-30T13:16:55-08:00"
+  },
+  {
     "category": "railcar_leasing",
     "kind": "news",
     "title": "Trainsmission targets commercial battery deployment",
@@ -2008,6 +2068,21 @@
       "日程はUPの反論書提出を2027年11月1日、BNSFの再反論を2028年2月28日としており、審理の長期化が見込まれる。"
     ],
     "collected_at": "2026-12-20T13:16:35-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Rail Rates Up 10%? The 2027 Freight Market Warning",
+    "title_ja": "2027年の鉄道契約運賃、8〜10%上昇の見通し",
+    "source": "FreightWaves",
+    "url": "https://www.freightwaves.com/news/rail-rates-up-10-the-2027-freight-market-warning",
+    "published_at": "2026-12-15",
+    "summary_ja": [
+      "FreightWaves は、鉄道運賃交渉を助言する David Correll 氏の分析として、2027年の鉄道契約運賃が8〜10%上昇するとの見通しを伝えた。",
+      "根拠として、Class I の cost-to-serve 資料で燃料除きの総合指数が既に8%上昇していること、農産物タリフが上昇し始めていること、鉄道側が一律10%の引き上げで交渉を開始している例があることを挙げている。",
+      "近年の通例である年2〜4%を大きく上回る水準で、インターモーダルのトラック対比コスト優位が約30%と高水準にあるモーダルシフトが背景にあるとされ、同氏は2027年6月前後をサービス悪化の転換点になりうる時期として挙げている。"
+    ],
+    "collected_at": "2026-12-30T13:16:55-08:00"
   },
   {
     "category": "rail_industry",
