@@ -1,5 +1,20 @@
 [
   {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "2026 in review: The Union Pacific-Norfolk Southern merger",
+    "title_ja": "UP-NS合併、2026年はSTB審査が難航した1年に",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/class-i/2026-in-review-the-union-pacific-norfolk-southern-merger/",
+    "published_at": "2027-01-02",
+    "summary_ja": [
+      "Trains が、850億ドル規模の Union Pacific・Norfolk Southern 合併について2026年の審査経過を振り返る年末レビューを公開した。",
+      "STB は1月16日に申請を不完全として却下し、市場シェア予測を含むシステム全体の影響分析や合併契約全文の欠落を指摘するなど、年間を通じて複数の決定が審査を難航させた。",
+      "4月29日には BNSF、CPKC、Teamsters 鉄道部門、American Chemistry Council、American Farm Bureau Federation などが参加する反対連合 Stop the Rail Merger Coalition が発足している。"
+    ],
+    "collected_at": "2027-01-02T06:18:31-08:00"
+  },
+  {
     "category": "container_leasing",
     "kind": "news",
     "title": "The Middle East freight premium: A new reality for container shipping in 2027?",
@@ -13,6 +28,21 @@
       "紅海迂回の長期化に加え、追加サーチャージや内陸物流の制約が航路ごとの運賃格差を広げており、コンテナ機材の配置・回転効率にも地域差が生じやすい状況が続く。"
     ],
     "collected_at": "2027-01-01T13:19:24-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Ohio, Pennsylvania reach agreements with NS to address East Palestine derailment",
+    "title_ja": "NS、East Palestine脱線でオハイオ州と1.6億ドルの合意",
+    "source": "Trains",
+    "url": "https://www.trains.com/pro/freight/class-i/ohio-pennsylvania-reach-agreements-with-ns-to-address-east-palestine-derailment/",
+    "published_at": "2027-01-01",
+    "summary_ja": [
+      "オハイオ州とペンシルベニア州の司法長官は12月31日、2023年2月の East Palestine 脱線事故を巡り Norfolk Southern と健康被害等への対応で合意したと発表した。",
+      "オハイオ州との合意は総額1億6,000万ドルで、うち1億1,100万ドル以上を長期健康モニタリングや医療費償還を含む医療プログラムに、900万ドルを初動対応要員の訓練に充てる。",
+      "医療基金は最長30年間または資金が尽きるまで運用される予定で、残余資金は州議会の指示のもとで修復・環境再生事業などに配分される。"
+    ],
+    "collected_at": "2027-01-02T06:18:31-08:00"
   },
   {
     "category": "rail_industry",
@@ -118,6 +148,36 @@
       "将来的には同基金による債券発行・起債も検討対象とされており、実現すれば線路使用料や改良工事の予見性が高まり、ポーランドを走る貨車・機関車の運用環境にも影響しうる。"
     ],
     "collected_at": "2027-01-01T13:19:24-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "World Container Index assessed by Drewry - 31 Dec 2026",
+    "title_ja": "Drewry世界コンテナ運賃指数、7%高の4,924ドルに",
+    "source": "Drewry",
+    "url": "https://www.drewry.co.uk/supply-chain-advisors/world-container-index-assessed-by-drewry",
+    "published_at": "2026-12-31",
+    "summary_ja": [
+      "Drewry の World Container Index（WCI）は12月31日時点の評価で前週比7%上昇し、40フィートコンテナ当たり4,924ドルと2024年9月以来の高水準をつけた。",
+      "航路別では上海－ロッテルダムが9%高の5,331ドル、上海－ジェノバが7%高の7,120ドル、上海－ニューヨークが6%高の8,132ドル、上海－ロサンゼルスが7%高の6,735ドルと主要航路がそろって上昇した。",
+      "Drewry は翌週も運賃の上昇が続くとみており、1月の欠便設定と旧正月前の出荷需要が重なるなか、コンテナ機材の需給も引き締まりやすい地合いが続きそうだ。"
+    ],
+    "collected_at": "2027-01-02T06:18:31-08:00"
+  },
+  {
+    "category": "container_leasing",
+    "kind": "news",
+    "title": "Colombo crosses 9m TEU as expansion race intensifies",
+    "title_ja": "コロンボ港、2026年に初の900万TEU超えを記録",
+    "source": "WorldCargo News",
+    "url": "https://www.worldcargonews.com/cargo-handling-equipment/2026/12/colombo-crosses-9m-teu-as-expansion-race-intensifies/",
+    "published_at": "2026-12-31",
+    "summary_ja": [
+      "スリランカのコロンボ港が2026年の年間取扱量で初めて900万TEUを突破し、過去最高を更新したことが12月31日に発表された。",
+      "700万TEUから800万TEUまでに約7年を要したのに対し、800万から900万TEUへの到達はわずか1年で、前年からの増加は70万8,800TEU超（8.5%以上）に達した。",
+      "数値は JCT・SAGT・CICT・ECT・CWIT の5ターミナル合計で、政府は2028年までに年間取扱能力を1,400万TEUへ引き上げる方針を示しており、南アジア拠点の積み替え能力拡大が続く。"
+    ],
+    "collected_at": "2027-01-02T06:18:31-08:00"
   },
   {
     "category": "rail_industry",
@@ -343,6 +403,21 @@
       "最終航海日や切り替え時期は公表されておらず、ONE は2026年8月の西インド〜北米航路の再編、12月の AIM 航路からのジェベルアリ・ムンドラ除外など、インド関連網の見直しを続けている。"
     ],
     "collected_at": "2027-01-01T13:19:24-08:00"
+  },
+  {
+    "category": "rail_industry",
+    "kind": "news",
+    "title": "Bennet, Neguse Demand Federal Officials Address Uinta Basin Railway's Threats to Colorado's Water Supply, Wildfire Risk",
+    "title_ja": "コロラド州選出議員、STBにUinta Basin鉄道の追加審査を要求",
+    "source": "Office of U.S. Senator Michael Bennet",
+    "url": "https://www.bennet.senate.gov/2026/12/29/bennet-neguse-demand-federal-officials-address-uinta-basin-railways-threats-to-colorados-water-supply-wildfire-risk/",
+    "published_at": "2026-12-29",
+    "summary_ja": [
+      "コロラド州選出の Bennet 上院議員と Neguse 下院議員は12月29日、STB の Patrick Fuchs 委員長宛に書簡を送り、Uinta Basin Railway 計画について次の判断を下す前の面談と説明を求めた。",
+      "書簡は12月8日付の STB 環境分析室（OEA）の覚書と連邦野生生物当局の生物学的意見書を対象とし、コロラド州で深刻化する干ばつと山火事リスクの評価が不十分だと指摘している。",
+      "両議員は2026年1月にも包括的審査を要請しており、今回も公衆意見募集を伴う補足環境影響評価書（SEIS）の作成をあらためて求めた。原油輸送用タンク車需要に直結する計画だけに、審査長期化は機材計画にも影響し得る。"
+    ],
+    "collected_at": "2027-01-02T06:18:31-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -853,6 +928,21 @@
       "記録的な作柄を背景に対象輸送量は前年比9.2%増（Railway Ageは約5,348万トンと報告）で、CNの上限超過は2022-23年度以来、CPKCは前身のCanadian Pacificを含め5年連続となる。"
     ],
     "collected_at": "2026-12-28T13:18:27-08:00"
+  },
+  {
+    "category": "railcar_leasing",
+    "kind": "regulatory",
+    "title": "Certain Railway Tank Cars and Subassemblies Thereof from Mexico: Postponement of Preliminary Determination in the Countervailing Duty Investigation",
+    "title_ja": "米商務省、メキシコ製タンク車のCVD仮決定を3月19日に延期",
+    "source": "Federal Register (U.S. Department of Commerce)",
+    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26093/certain-railway-tank-cars-and-subassemblies-thereof-from-mexico-postponement-of-preliminary",
+    "published_at": "2026-12-23",
+    "summary_ja": [
+      "米商務省は、メキシコ製の鉄道用タンク車および部分組立品に対する相殺関税（CVD）調査の仮決定期限を延期する通知を12月23日付官報に掲載した。",
+      "仮決定の期限は当初の2027年1月13日から2027年3月19日へと約2カ月後ろ倒しとなり、申立人が12月14日に提出した延期要請を受けた措置とされる。",
+      "本件は Union Tank Car（UTLX）の申立てに基づく調査で、USITC は12月初めに国内産業への損害の合理的兆候を認定済み。北米のタンク車調達コストを左右し得る案件の決着が先送りされた形となる。"
+    ],
+    "collected_at": "2027-01-02T06:18:31-08:00"
   },
   {
     "category": "railcar_leasing",
@@ -4213,320 +4303,5 @@
       "VTGは欧州インターモーダル需要の低迷を理由に6月に閉鎖を公表していたが、自社貨車の保守は欧州の工場網と外部パートナーで継続するとしている。"
     ],
     "collected_at": "2026-12-16T06:17:19-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Rail congestion worsens at America's busiest container gateway",
-    "title_ja": "LA/LB港、鉄道待ちの輸入コンテナが4.2万本超",
-    "source": "Splash247",
-    "url": "https://splash247.com/rail-congestion-worsens-at-americas-busiest-container-gateway/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "ロサンゼルス・ロングビーチ両港で鉄道待ちの輸入コンテナが4万2,000本を超え、滞留が悪化していると報じられた。",
-      "最も長く滞留しているコンテナの約4分の3はBNSFの列車向けで、クリスマス前にさらに悪化する見通しという。",
-      "関税を見越した輸入の前倒し、鉄道機材の不足、10月下旬にBNSF網を襲った洪水の影響が重なったとされる。"
-    ],
-    "collected_at": "2026-12-03T06:25:17-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "regulatory",
-    "title": "US shipping regulator launches probe into MSC-Zim VSA",
-    "title_ja": "FMC、MSCとZIMの船腹共有協定に調査を開始",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/us-shipping-regulator-launches-probe-into-msc-zim-vsa/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "米連邦海事委員会（FMC）が、MSCとZIMの船腹共有協定（VSA）について未届出の協定で運航していた疑いがあるとして調査を開始した。",
-      "当該協定は2024年11月にFMCへ届け出られ2025年初から発効し、アジア－北米間の6サービスを対象としている。",
-      "FMCは協定に付随する監視要件の履行も完全・適時でなかった可能性を指摘しており、北米航路のアライアンス運営への監督強化につながりうる。"
-    ],
-    "collected_at": "2026-12-03T13:22:55-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Suez Canal container ship traffic hits post-crisis high in October",
-    "title_ja": "スエズ運河のコンテナ船通航、10月に危機後最高水準",
-    "source": "WorldCargo News",
-    "url": "https://www.worldcargonews.com/news/2026/12/suez-canal-container-ship-traffic-hits-post-crisis-high-in-october/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "スエズ運河のコンテナ船通航容量が2026年10月に合計340万TEUに達し、8月の2倍超と紅海危機後の最高水準となった。",
-      "全船種の通航は1,490隻で前年同月比32%増、純トン数は86%増の8,800万トン、収入は94%増の7億2,400万ドルとスエズ運河庁が示した。",
-      "1万6,000TEU以上の大型船70隻超（うちメガマックス21隻）が通航したが、2023年10月の約550万TEUという危機前水準には届いていない。"
-    ],
-    "collected_at": "2026-12-03T13:22:55-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Same ports, different delays: What Asia’s container queues reveal",
-    "title_ja": "アジア主要港の滞船時間、港と船社で大きな開き",
-    "source": "Hellenic Shipping News",
-    "url": "https://www.hellenicshippingnews.com/same-ports-different-delays-what-asias-container-queues-reveal/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "Kplerのデータでは2026年9月のアジア5港におけるHapag-Lloyd船の待機時間中位値は約51時間で、CMA CGM船の約16時間の3倍以上だった。",
-      "港別では上海が8月に約82時間、寧波が9月に約74時間まで上昇した一方、シンガポールは2026年を通じて10時間以下に収まった。",
-      "ターミナル構成や入港パターンの差が影響するため効率の優劣は断定できないが、混雑が広域か特定ゲートウェイ固有かの見極めが機材回転の判断を左右する。"
-    ],
-    "collected_at": "2026-12-03T13:22:55-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Josef Meyer Rail takes over VTG’s Großräschen wagon workshop, preventing closure",
-    "title_ja": "VTG、Großräschenの貨車整備工場をJosef Meyer Railへ売却",
-    "source": "RAILMARKET.com",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb25BOVl5aktaSFlKVUNfQkVYNjVjYU9UZ19fdWVyUzRBRHhFaWFIZWx2ZlVfRjh4VC1TcEJoTjlkZkpOZEFrVmJOMk9Fb2VseUJVNjRBMkY3Ukp5YUk1c1NiQVFGQjJlVXZ5VDluQmliX3F5T1JIaU94ZGVRQ1RFR0I5MFFkZDJMZlFQYkJyT2Q5azZnbnpYQ1BnUmF5VkxuQjVjWWxTdmx6OW1MeEh2dU9FbEd4ZVhPYWpFWnB3Qm9pdw?oc=5",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "VTGが12月1日、Großräschen（ブランデンブルク州）の貨車整備工場を運営する子会社VTG Maintenance Assets GmbHをJOSEF MEYER Railへ売却すると発表した。",
-      "同工場は2026年6月に同年末での閉鎖が決まっていたが、今回の売却で操業と従業員が維持される見通しとなった。",
-      "買い手のJOSEF MEYER RailはRheinfelden・ハンブルク・ベルリンに拠点を持ちECM 1〜4の認証を保有し、VTG顧客の整備は従来の欧州工場網と外部パートナーで継続される。"
-    ],
-    "collected_at": "2026-12-03T13:22:55-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "Switzerland drops unilateral wagon wheel rules in favour of European regime",
-    "title_ja": "スイス、独自の貨車車輪規則を撤回し欧州規制へ移行",
-    "source": "Railway Gazette",
-    "url": "https://www.railwaygazette.com/news/2026/12/03/switzerland-drops-own-wagon-wheel-rules-and-backs-european-regime/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "スイス連邦運輸局（BAV）が貨車車輪に関する独自の安全規則を断念し、欧州共通の措置を可能な限り早期に導入するよう事業者に求める方針へ転じた。",
-      "12月1日の円卓会議で新たな国内指令を出さないと業界に伝えたもので、2025年規則は欧州の貨車保有者による異議申立てを受け8月に連邦行政裁判所が取り消していた。",
-      "一連の規則は2023年のゴッタルドベーストンネル脱線を受けた措置で、同事故はトンネル2本のうち1本を1年以上使用不能にし、欧州の貨車リース業界に広く影響を及ぼしていた。"
-    ],
-    "collected_at": "2026-12-03T13:22:55-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "regulatory",
-    "title": "USITC Votes to Continue Investigations On Railway Tank Cars and Parts Thereof from Mexico",
-    "title_ja": "USITC、メキシコ製タンク車の調査継続を全会一致で決定",
-    "source": "USITC",
-    "url": "https://www.usitc.gov/press_room/news_release/2026/er1203_69601.htm",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "USITCは12月3日、メキシコ製鉄道タンク車と同部品の輸入が米国内産業に損害を与えている合理的な兆候があると全会一致で予備判定した。",
-      "調査番号は701-TA-809および731-TA-1810で、申立人は9月30日に申立てたUTLX Manufacturing、対象はDOT・AAR基準に適合する圧力式・非圧力式タンク車と関連部品。",
-      "今回は予備判定で関税は発生せず、商務省の予備判定（CVDは2026年末〜2027年1月とされる）を経て最終局面に進む。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Trump signs permitting reform bill backed by rail and intermodal groups",
-    "title_ja": "トランプ大統領、鉄道業界が支持する許認可改革法に署名",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "トランプ大統領は12月3日、エネルギー・インフラ事業の許認可手続きを簡素化する超党派法案（BAAJA）に署名し成立させた。",
-      "同法案は下院が12月1日に249対176で、上院は11月に62対33で可決していた。",
-      "ATAなど貨物輸送業界団体は、事業が手続きで長期間遅延すれば建設コスト増を招くとして法案を支持してきた。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "regulatory",
-    "title": "FMC chair promises clampdown on ‘egregious charges’ by liners",
-    "title_ja": "FMC委員長、船社の不当課金への取り締まり強化を表明",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/fmc-chair-promises-clampdown-on-egregious-charges-by-liners/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "米連邦海事委員会（FMC）のLaura Di Bella委員長は、米国で事業を行う船社やターミナルに規則を全面適用する姿勢を示した。",
-      "コロナ期の課金慣行をめぐり不公正請求の申立てが相次いだことを踏まえ、「不当な課金」を標的に執行を強めるとした。",
-      "同委員長は執行が「かなり強硬」になっていると認めつつ、規制対象事業者は米国で事業を行う以上規制を受けることに同意しているとの立場を示した。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Chile approves Hapag’s Zim takeover, but higher hurdles remain",
-    "title_ja": "チリ当局、Hapag-LloydによるZim買収を無条件承認",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/chile-approves-hapags-zim-takeover-but-higher-hurdles-remain/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "チリの競争当局FNEは、Hapag-Lloydによる42億ドルのZim買収を無条件で承認したと発表した。",
-      "一部の南米航路で集中度の基準値を超えたものの、コンテナ輸送市場の競争を実質的に減じないと結論づけた。",
-      "Hapag-Lloydは買収完了時期を2027年第1四半期後半に後ろ倒ししており、チリのCSAVはKühne系と並ぶ同社の筆頭株主（30%）。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "container_leasing",
-    "kind": "news",
-    "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
-    "title_ja": "英Liverpool港、主要港の混雑で臨時寄港が急増",
-    "source": "The Loadstar",
-    "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "Felixstowe、London Gateway、Southamptonの混雑が続き、船社が代替港を求めて西岸のLiverpool港への臨時寄港を増やしている。",
-      "先週はHapag-Lloydの13,300TEU型「Al Riffa」がGemini協業のインド〜北欧州航路で、欧州側の初寄港地としてLiverpoolに寄港した。",
-      "港湾を運営するPeel Portsは、混雑が船腹スケジュールとサプライチェーンを圧迫する中で船社に代替能力を提供していると説明した。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "news",
-    "title": "Germany finalises 2027 rail budget amid mounting concern over track access charges",
-    "title_ja": "ドイツ、2027年鉄道予算を確定も線路使用料に懸念残る",
-    "source": "Railway Gazette International",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWS1hc2gtaGhpRy1TSWtkUWpyNFhLOVpLVUNFSms4RjQtM0ZfbFVLLWJNaWNXbndRcWl0cEFPcUR2akdGd3IyRU1WdEtOV3ZsRzZqaVhCbHRFdkdaeWtxdVdrMFloLUIxbFp3dkpUN1FEM1phVG1HSjFiQkc2NHBmbUV6SHJHamJyak1kT29jRlF5UTdCX0RlMkgwNW1MdUNQTzk4MGtid0hkT0hOMTF0dlg1clFzZndvUmdZWlFzdUhmZC1YX0dYbXdR?oc=5",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "ドイツは2027年の鉄道予算を確定させたが、貨物向け線路使用料をめぐる業界の懸念は解消していない。",
-      "DB InfraGOの2027年の貨物線路使用料は約12.9%引き上げられる見込みで、予算では使用料支援が約6,500万ユーロ削減されるとされてきた。",
-      "貨車保有者団体VPIは、使用料制度の改革が実現しない限り既存の支援を削減すべきでないと主張している。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "PEAC Solutions Closes Record $735.3M Securitization",
-    "title_ja": "PEAC Solutions、過去最大7.35億ドルの設備リースABSを完了",
-    "source": "Industry Analysts",
-    "url": "https://industryanalysts.com/peac-solutions-closes-record-735-3m-securitization/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "設備リースのPEAC Solutionsは11月24日、同プラットフォーム6本目で最大規模となる7億3,530万ドルのABSを完了した。",
-      "発行体はPEAC Solutions Receivables 2026-2 LLCで、FitchがF1+/AAA、KBRAがK1+/AAAを付与した。",
-      "裏付資産はオフィス機器・産業機械・医療機器のリース債権で、新規投資家の参加もあり募集超過となった。"
-    ],
-    "collected_at": "2026-12-04T06:23:18-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "news",
-    "title": "Savage, Cedar AI Partner to Support RMS Customers",
-    "title_ja": "Savage、貨車管理ソフトRMSのサポートをCedar AIに移管",
-    "source": "Railway Age",
-    "url": "https://www.railwayage.com/cs/savage-cedar-ai-partner-to-support-rms-customers/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "Savage は、産業荷主向け貨車追跡ソフト Railcar Management System（RMS）の日常サポートを Cedar AI に移管する提携を発表した。",
-      "1997年に RMS を開発し鉄道業界で30年超の経験を持つ Jim Dalrymple が Cedar AI に移り、移行を主導する。",
-      "RMS 利用者は次世代プラットフォーム ARMS への移行も選択でき、同基盤は運賃タリフ・滞留料請求や AI による入換最適化（Optiswitch）も扱う。"
-    ],
-    "collected_at": "2026-12-04T13:20:49-08:00"
-  },
-  {
-    "category": "eu_railcar_leasing",
-    "kind": "regulatory",
-    "title": "Eleven EU member states call for successor to Europe's Rail",
-    "title_ja": "EU11カ国、Europe's Rail後継枠組みの創設を要求",
-    "source": "International Railway Journal",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWE9IcDBUd0NMT0JTN1FfVUxtMkRONDRoLTNCMWVvUGtrWkJGZlNfTV9lcVJzSGp6WWZ",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "EU加盟11カ国が11月30日の運輸通信エネルギー理事会（TTE）で、鉄道研究開発パートナーシップ Europe's Rail の後継枠組みの創設を求めた。",
-      "各国は次期多年度財政枠組み（MFF）と第10次研究枠組み計画（FP10）の設計に鉄道パートナーシップの継続を織り込むよう欧州委員会に要請している。",
-      "CERやUNIFEなど業界団体は後継組織に最低30億ユーロのR&I予算を求めており、DAC（デジタル自動連結器）など貨車側の技術開発の資金的裏付けに関わる。"
-    ],
-    "collected_at": "2026-12-05T06:24:19-08:00"
-  },
-  {
-    "category": "alt_investment",
-    "kind": "news",
-    "title": "Blackstone to seek fresh European fund capital after €4bn of deals – exclusive",
-    "title_ja": "Blackstone、欧州インフラで新規ファンド資金の調達へ",
-    "source": "Infrastructure Investor",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbzNHWTFtYlV6MjYyNzlPSUhScXVwQTlnNWlpeVlGbUFWZDNDRmUycHNwWVhQSEVTWUZ0N0JSLVo4T0RReEF4UHZyTENpWE5WS1Jzc2pHeHRrdFhzSUFvcGV1cEFKVmU4MVVEU3pwM0w3X3VQSERrb1FLbGhWOUFCdGFyNUlwcUJlamo5Q2hnRWtOTExTblE5RnVtcEYxS1RSRE8wc3pkaVZ3WHRidkVjVWxmRVdXb2c?oc=5",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "Infrastructure Investorの独自報道によると、Blackstoneは欧州で約40億ユーロのインフラ案件を実行した後、新たなファンド資金の調達に動くとされる。",
-      "対象はオープンエンド型の欧州インフラ戦略 Blackstone Infrastructure Partners (BIP) Europe とみられ、同戦略は当初10億〜20億ユーロの調達を掲げていた。",
-      "欧州では他社も大型のインフラファンドを組成しており、実物資産への機関投資家マネーをめぐる調達競争が続いている。"
-    ],
-    "collected_at": "2026-12-05T06:24:19-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "CPKC sets new November grain records",
-    "title_ja": "CPKC、11月のカナダ産穀物輸送で過去最高",
-    "source": "PR Newswire (CPKC)",
-    "url": "https://www.newswire.ca/news-releases/cpkc-sets-new-november-grain-records-870486425.html",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "CPKCは11月のカナダ産穀物・穀物製品の輸送が304万トン・31,058車と、いずれも11月として過去最高を更新したと発表した。",
-      "従来記録の2020年11月を上回り、2026-27クロップイヤー開始以降4カ月連続の月間記録更新となった。",
-      "第17週までの累計は1,120万トン・115,746車で、カナダ・米国合計でも11月の月間記録を更新した。"
-    ],
-    "collected_at": "2026-12-05T13:25:29-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
-    "title_ja": "米鉄道輸送量、11月28日週は6.6%増でインターモーダルが牽引",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "AARによると、11月28日までの週の米国鉄道輸送量は前年同週比6.6%増となり、インターモーダルが伸びを主導した。",
-      "インターモーダルは10%増、カーロードは2.6%増で、10商品群のうち8群が増加（金属鉱石・金属27.7%増、自動車・部品14.7%増）した。",
-      "一方で穀物は14.8%減、石炭は4.8%減となり、年初47週累計の総輸送量は4%増となっている。"
-    ],
-    "collected_at": "2026-12-05T13:25:29-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Union Pacific CEO looking to make deals to help advance rail merger with Norfolk Southern",
-    "title_ja": "UP、NS合併審査を前に他社・荷主との合意を模索",
-    "source": "FreightWaves",
-    "url": "https://www.freightwaves.com/news/union-pacific-ceo-looking-to-make-deals-to-help-advance-rail-merger-with-norfolk-southern",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "Union PacificのJim Vena CEOが12月2日の投資家カンファレンスで、NS合併の審査を前に進めるため他の鉄道会社や荷主との「取引」を模索する考えを示した。",
-      "STBが設定した11月18日の期限までに、荷主・業界団体・地域コミュニティなど250を超える関係者が意見書や合併条件の要求を提出しており、UPはその内容を精査しているという。",
-      "UPはすでにCanadian Nationalとカンザスシティ周辺の懸念に対応する合意に達しており、顧客が抱える問題の緩和が審査の鍵になるとの立場を示した。"
-    ],
-    "collected_at": "2026-12-07T13:27:38-08:00"
-  },
-  {
-    "category": "rail_industry",
-    "kind": "news",
-    "title": "Class I Briefs: CPKC, NS",
-    "title_ja": "CPKC、11月のカナダ産穀物輸送で月間記録を更新",
-    "source": "Railway Age",
-    "url": "https://www.railwayage.com/freight/class-i/class-i-briefs-cpkc-ns-7/",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "CPKCは11月のカナダ産穀物・穀物製品の輸送が304万トン・31,058両に達し、11月の月間記録を更新したと12月3日に発表した。",
-      "2026-27穀物年度入り後は4カ月連続で月間記録を更新しており、前年度も過年度平均を大きく上回る水準で推移していた。",
-      "同欄ではNorfolk SouthernのCharlotte Roadway Shopが無災害100万労働時間を達成したことも報じられた。"
-    ],
-    "collected_at": "2026-12-08T06:23:17-08:00"
-  },
-  {
-    "category": "railcar_leasing",
-    "kind": "regulatory",
-    "title": "Buchanan Secures Win - U.S. International Trade Commission Preliminarily Determines Imports of Railway Tank Cars from Mexico Injured the Domestic Industry",
-    "title_ja": "メキシコ製タンク車、USITCが被害を仮認定し232条関税も適用",
-    "source": "PR Newswire (Buchanan Ingersoll & Rooney)",
-    "url": "https://www.prnewswire.com/news-releases/buchanan-secures-win---us-international-trade-commission-preliminarily-determines-imports-of-railway-tank-cars-from-mexico-injured-the-domestic-industry-302957245.html",
-    "published_at": "2026-12-03",
-    "summary_ja": [
-      "USITCは12月3日、メキシコからの鉄道タンク車輸入が米国内産業に実質的被害を与えている合理的な兆候があると委員6名の全会一致で仮認定し、商務省のAD/CVD調査が継続する（USITC Publication 5827、官報告示は12月9日）。",
-      "申立人側の法律事務所によると、CBPは11月17日のCSMS通知（#70460453）でタンク車がSection 232関税の対象になることを確認したとされる。",
-      "商務省のCVD仮決定は2027年1月14日ごろ、AD仮決定は3月30日ごろが期限で、肯定的な決定が出れば仮マージンに基づく現金担保の徴収が始まる見込み。"
-    ],
-    "collected_at": "2026-12-09T06:22:11-08:00"
   }
 ]
